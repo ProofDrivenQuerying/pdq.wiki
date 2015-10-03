@@ -47,4 +47,4 @@ How deal with the pdq-server compilation, and the logicblox dependencies:
 
 As a result, for the pdq-server, which depends on logicblox libraries, to build, one has to put those file there:
 
-	`mv logicblox/ ~/.m2/repository/`
+	mv logicblox/ ~/.m2/repository/
