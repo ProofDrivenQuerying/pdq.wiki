@@ -40,6 +40,7 @@ If you see one, post an issue about it: it should not be there.
 
   3.c There are other things Maven does, but I think this is enough for lesson 1 ;)
 
+## PDQ server and Logicblox dependency
 How deal with the pdq-server compilation, and the logicblox dependencies:
 * Logicblox is making a proprietary software, and does not publish their JARs for anyone to use
 * Logicblox does not use Maven, so there is no remote repository from where to download the LB libraries (see the guava example above)
