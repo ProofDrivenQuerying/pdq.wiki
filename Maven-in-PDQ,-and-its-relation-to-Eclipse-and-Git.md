@@ -1,12 +1,12 @@
 Git, Maven, Eclipse are serving completely orthogonal purposes in PDQ, and none of them are actually necessary/essential to PDQ.
 
 # Eclipse 
-Eclipse is an IDE, in other words an advanced text editor. In addition to syntax colouring, it integrates various development tools, such as git, maven, but also refactoring and plethora of plugins.
+Eclipse is an IDE, in other words an advanced text editor. In addition to syntax colouring, it integrates various development tools, such as git, maven, but also refactoring and a plethora of plugins.
 Note that *nothing* in PDQ depends on Eclipse. You can perfectly code in your favourite text editor.
 
 # Git
-Git is for tracking changes in the sources, with a differently philosophy from SVN which we used so far.
-I am not going to detail, again there is nothing in PDQ depending on git: one can download the file once (e.g. as a zip from github) and built without ever installing or using git.
+Git is for tracking changes in the sources, with a different philosophy than SVN which we used so far.
+I am not going to detail, but again there is *nothing* in PDQ depending on git: one can download the file once (e.g. as a zip from github) and built without ever installing or using git.
 
 # Maven
 Maven is an assembly tool, which we originally started to use mainly for dependency management but, provided you are not afraid of managing dependencies yourself, you can perfectly build and run the projects without Maven.
