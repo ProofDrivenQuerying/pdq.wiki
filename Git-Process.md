@@ -14,7 +14,8 @@ Grab a complete copy of a repository (general command),
 
 	git clone https://github.com/michaelbenedikt/pdq.git
 
-(this seems to get the master branch, not the complete copy of the repository!)
+(this gets the complete copy of the repository, but you will only see a branch if you
+switch to it using git checkout)
 
 
 For every branch x in the remote pdq repository, a corresponding local branch `origin/x` is created in your local repository.
