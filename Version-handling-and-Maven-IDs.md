@@ -2,8 +2,10 @@
 Up until now, we have been using [Semantic Versioning](http://semver.org/), for versioning the code.
 
 In addition to the 3-level version number, we append a flag at the end to denote which type of build is been done. The flag may be among:
-* SNAPSHOT: meaning the code is still under active development and not ready to be release.
-* BETA: meaning the code is already been released by considered unstable.
+ * SNAPSHOT: default flag used for daily builds, still under active development
+ * ALPHA:    not stable, experimental, should not be used for production
+ * BETA:     not stable, use for production at your own risk
+ * none:     stable
 
 All that information is stored in each individual POM (pom.xml) file at the root of a project.
 When building with Maven, the JARs built have following name pattern:
@@ -12,6 +14,9 @@ When building with Maven, the JARs built have following name pattern:
 	pdq-<subproject>-<version-number>-<flag>.one-jar.jar
 
 Either JARs can be used to run the corresponding library, but the second one, contains all dependencies as part of the JAR. This allows one to run without having to manually adjust the CLASSPATH to pointed to each individual dependency.
+
+Version numbers are typically upgraded after a merge of in to staging or master.
+When such an upgrade occurs, the corresponding branch should be *tagged* with the proper version number.
 
 # Maven ID management
 In addition to version, Maven needs certain identifiers to *name* projects and sub-projects:
