@@ -12,12 +12,13 @@ Grab a complete copy of a repository (general command),
 
 	git clone https://github.com/michael.benedikt/pdq.git
 
-For every branch x in the remote pdq repository, a corresponding local branch
-`origin/x` is created in your local repository.
+
+For every branch x in the remote pdq repository, a corresponding local branch `origin/x` is created in your local repository.
 
 Alternatively you can grab a specific branch e.g., the master using
 
 	git fetch origin master
+
 
 # Making a tiny fix that doesn't require a review (e.g. renaming)
 
@@ -36,14 +37,12 @@ Alternatively you can grab a specific branch e.g., the master using
 
 	git commit -m "<Commit message>"
 
-the commit message should not be empty
 
-4. After waiting at least one day for a response to the issue,
+   the commit message should not be empty
 
-push changes from the local branch (called origin by default) back to master
+4. After waiting at least one day for a response to the issue, push changes from the local branch (called origin by default) back to master
 
 	git push origin master
-
 
 
 # A typical bug fix on some branch (master or staging or other) that  needs a review
@@ -61,9 +60,11 @@ push changes from the local branch (called origin by default) back to master
 
 	git commit -m "<Commit message>"
 
+
 4. Push changes from the local branch to a new branch called bugfix-id
 
 	git push origin <bugfix-id> where id is the issue raised
+
 
 5. Create a pull request (This is easy from the web interface after you push
 your new branch, but it seems tricky to do form the command
