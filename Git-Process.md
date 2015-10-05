@@ -25,7 +25,7 @@ Alternatively you can grab a specific branch e.g., the master using
 
 2. Update local copy of master
 
-Switch locally to the master 
+   Switch locally to the master 
 
 	git checkout master  (flags that you are working locally with master)
 
@@ -61,8 +61,7 @@ push changes from the local branch (called origin by default) back to master
 
 	git commit -m "<Commit message>"
 
-4. Push changes from the local branch to a new branch called
-bugfix-id
+4. Push changes from the local branch to a new branch called bugfix-id
 
 	git push origin <bugfix-id> where id is the issue raised
 
@@ -74,9 +73,7 @@ but we are not sure which arguments)
 
 Reviewers do the following:
 
-5.a Fetch a pull request,
-
-Let bugfix-<id> be the branch where the pull request was issued.
+5.a Fetch a pull request, let bugfix-<id> be the branch where the pull request was issued.
 
 	// Get the id of the pull request issued in review branch
 	--git fetch origin pull/ID/head:<bugfix-<id>>
@@ -85,39 +82,32 @@ Let bugfix-<id> be the branch where the pull request was issued.
 	--git checkout bugfix-<id>
 
 
-5.b.  Add reviewer comments and issues via web interface (how?), via command line (how?).
-The review process is described in the pdq process document.
+5.b.  Add reviewer comments and issues via web interface (how?), via command line (how?). The review process is described in the pdq process document.
 
-5.c. Bug owner changes code in response to reviewer comments --
-we are not sure yet what this requies.
+5.c. Bug owner changes code in response to reviewer comments -- we are not sure yet what this requies.
 
 6. When review is complete, replace the branch-being-fixed with the fixed version.
-
-From the web interface just do a merge of this pull request.
-
-From the command line we are not sure.
-
+   From the web interface just do a merge of this pull request.
+   From the command line we are not sure.
 
 # Working on an experimental version (which may have many changes from the master, and need to be reviewed outside of a delta with the master).
 We recommend that this be created as a subproject.
 
 1. Checkout as in III, using two git checkout command, from the appropriate branch (e.g.) stage
 
-2. When editing, create a new subproject at the appropriate level (e.g. if it is mostly about planning, it would be a sibling of planner with a name
-`myexperimentalplanner_`
+2. When editing, create a new subproject at the appropriate level (e.g. if it is mostly about planning, it would be a sibling of planner with a name `myexperimentalplanner_`
 
 3. To add the new subdirectory use 
 
 	git add
 
-and then a commit.
+   and then a commit.
 
 4. Do a push to the server as part of the appropriate branch
 
 	git push origin staging
 
-
-Periodically we should have this subproject reviewed using a pull request, so that if we want to replace stable code with it we don't have so much work to do.
+   Periodically we should have this subproject reviewed using a pull request, so that if we want to replace stable code with it we don't have so much work to do.
 
 ---
 
