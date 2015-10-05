@@ -8,6 +8,8 @@ the code.
 
 # Initial commands to begin work with a repository.
 
+You can create a branch from the web interface (by selecting the dropdown for choosing a branch and then going to create new)
+
 Grab a complete copy of a repository (general command),
 
 	git clone https://github.com/michael.benedikt/pdq.git
@@ -19,6 +21,7 @@ Alternatively you can grab a specific branch e.g., the master using
 
 	git fetch origin master
 
+(maybe git fetch  https://github.com/michael.benedikt/pdq.git master)
 
 # Making a tiny fix that doesn't require a review (e.g. renaming)
 
