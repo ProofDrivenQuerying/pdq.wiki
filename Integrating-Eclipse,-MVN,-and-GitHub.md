@@ -11,3 +11,6 @@ http://stackoverflow.com/questions/4869815/importing-a-maven-project-into-eclips
 
 If you get an error installing the m2e-git connector, a possible way to correct it is here:
 http://stackoverflow.com/questions/20439376/maven-m2e-egit-install-failure-under-kepler
+
+
+To do number (2) above, after you switch to the JAVA view, you will have to refresh, clean, and build and your entire workspace.
