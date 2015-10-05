@@ -26,7 +26,7 @@ For packages, this requires an additional specific file called package-info.java
 # Code formatting
 To ease code comparison, it is good to all use the same code formatting conventions.
 What is used currently is the "Java Conventions", which comes as a built-in style in Eclipse.
-If it is not set so, you can do it from the Preferences menu: Java>Code Style>Formatter
+If it is not set so, you can do it from the Preferences menu: `Java>Code Style>Formatter`
 
-To format the code according to the style automatically (e.g. before a commit), right-click on the project, then Source > Format.
+To format the code according to the style automatically (e.g. before a commit), right-click on the project, then `Source > Format`.
 
