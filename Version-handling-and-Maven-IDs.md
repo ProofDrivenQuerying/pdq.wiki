@@ -11,7 +11,7 @@ All that information is stored in each individual POM (pom.xml) file at the root
 When building with Maven, the JARs built have following name pattern:
 
 	pdq-<subproject>-<version-number>-<flag>.jar
-	pdq-<subproject>-<version-number>-<flag>.one-jar.jar
+	pdq-<subproject>-<version-number>-<flag>-jar-with-dependencies.jar
 
 Either JARs can be used to run the corresponding library, but the second one, contains all dependencies as part of the JAR. This allows one to run without having to manually adjust the CLASSPATH to pointed to each individual dependency.
 
