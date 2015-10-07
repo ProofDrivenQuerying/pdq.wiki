@@ -30,3 +30,13 @@ If it is not set so, you can do it from the Preferences menu: `Java>Code Style>F
 
 To format the code according to the style automatically (e.g. before a commit), right-click on the project, then `Source > Format`.
 
+# Obselete and unused code
+
+Code that is not used should be kept in the repository only if:
+
+its purpose is clear, its fit in the architecture, its documentation and tests are being maintained,
+
+Other code should be deleted. It can be restored via version control.
+
+This also applies to tests.
+
