@@ -75,3 +75,19 @@ There are cases where one wants to ensure an argument is not null. For this, the
 This is not a huge things, but it can create problems in UTs. I recommend the latter, which I find more informative (when this is thrown, we known right away, i.e. from the StackTrace, there is something wrong with the way the method is called). I prefer to reserve the former to check for null pointer inside the body of a method, for instance in a loop.
 
 *Bottom line:* we should use assertions preferentially in CPU/IO intensive code to factor them out more easily in experiments (e.g. in the chase, explorers, runtime iterators), and reserve the guava-style preconditions for non-intensive, interactive, and user-facing code.
+
+# Message logging
+There are two types of logging in PDQ. On the one hand, logging that it is used for coding, maintenance and debugging purpose and which is based on the Log4j library. On the other hand, performance logging specifically for collecting experiments results. 
+This paragraph only addresses the former.
+
+Committed code should only every use `System.out` for functional reasons (not debugging). Likewise, the use on log messages should reflect the purpose of messages (e.g. `log.info()` in the code, which should really be `log.debug()`). The main reason for this is that log4j always pretty fine-grained configuration of what gets logged, where and when. This can be tuned in each `log4j2.xml` in each project's `main/src/resources/`. Any message logged directly through a `System.out.println` by-passes that and can also interfere with the performance logging mechanism.
+
+
+Log messages have a CPU/IO cost even when not actually printed anywhere, so they should be avoided when not absolutely necessary, especially on parts of the code that is CPU-intensive (e.g. planner).
+Here is a set of simple rules:
+ - `log.fatal`: use for message printing right before something known to cause a crash
+ - `log.error`: use for problems (e.g. `Exception`s and `Error`s) that threaten the stability or consistency of the application (e.g. trustworthiness of experiments results)
+ - `log.warning`: use for problems (e.g. `Exception`) that can be worked around at runtime, but should be brought to the user's attention
+ - `log.info`: use for messages that are always useful, e.g. events marking the beginning and the end of a important tasks.
+ - `log.debug`: use for messages that carrying more details than `log.info`, that is useful for debugging but typically to detailed for common use.
+ - `log.trace`: use for very fine-grained printing, e.g. what people would usually use `System.out.println` for. These should basically not be committed.
