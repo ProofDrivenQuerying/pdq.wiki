@@ -1,0 +1,1 @@
+Conflicts create files with both the versions. The files contain annotations to mark the segments of code that belong to each one of the conflicting versions. There are many gui tools to make this easier. Specifically for eclipse watch this video https://www.youtube.com/watch?v=ZK20jVt7XEc
