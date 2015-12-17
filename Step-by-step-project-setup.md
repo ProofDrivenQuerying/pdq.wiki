@@ -24,47 +24,47 @@ To work in command line, you are done. For further help and git and our internal
 From Eclipse menu bar, open `File > Import`. 
 Then, on the popup window, choose `Git > Projects from Git`
 
-image1
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image1.png)
 
 From the following window, we can either import from the local repo we just created or directly from github.
 We will do the former now, and the latter in the next section.
 
 Choose `Existing local repository`, 
 
-image2
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image2.png)
 
 then `Add`. Now you get to select where your repository is stored locally.
 Tick the box corresponding to `/path/to/git/folder/pdq/.git`,
 press `Finish`, then select `pdq`
 
-image3
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image3.png)
 
 Then next window, lets you decide which level of the project hierarchy you want to import into Eclipse.
 Choose the top level (Working tree...), and `Import as general project`.
 
-image4
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image4.png)
 
 Then next windows, will ask how you want to name the project in Eclipse.
 
-image5
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image5.png)
 
 Leave it to `pdq` and press `Finish`.
 Now in Eclipse, you should have something like this:
 
-image6
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image6.png)
 
 Now go back to the Eclipse menu bar's `File > Import`, and choose `Maven > Existing Maven Projects`
 
-image7
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image7.png)
 
 In the next windows, set the `Root directory` to `/path/to/git/folder/pdq`,
 then check all PDQ sub-projects, 
 
-image8
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image8.png)
 
 Voila. You are done. This is what your workspace should look like.
 
-image9
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image9.png)
 
 Note that, the process was done on the whole tree, whose root is currently `master`.
 `master` does not yet have a `reasoning` project, so you will have to reimport the
@@ -78,7 +78,7 @@ can import the project directly from github into Eclipse.
 For this, proceed as before skipping the first section, 
 and choosing `Clone URI` instead of `Existing local repository`, in the second step.
 
-image 10
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image10.png)
 
 After that you will have to input the project github URI, with credential, 
 and tell the system when to pdq the local repository, 
@@ -97,9 +97,6 @@ and tell which branch you want to switch to. This will switch branch for all the
 The import process described in Section 2 does not pull all remote branch by default, 
 so Eclipse might you to checkout the remote branch locally the first time you switch to it.
 
-image11
-
-
-
+![](https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image11.png)
 
 
