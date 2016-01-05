@@ -91,6 +91,32 @@ For web-service-based relations, the configuration is as follows:
 
 where `file` is the relative path to some external web services definition.
 
+Web services definition files have there own syntax, but most importantly, provides a list of *services*, which are essentially `relations` with their attributes and access-methods defined as above.
+
+When a `schema` refers to a relation defined in a `services` file, it *imports* it by `name`, inheriting the relation's attributes and access method. The attributes list cannot be overridden, thus it does not need to be respecified in the `schema` file. However, the `schema` file can be used to only *expose a subset* of the available access method, possible overriding cost information on the way.
+
+For example, the following relations imports the `city` relation from the `geonames` web services:
+
+	<relation name="cities" source="geonames">
+		<!--
+		<attribute name="id"  type="java.lang.Integer" />
+		<attribute name="name" type="java.lang.String"/>
+		<attribute name="country" type="java.lang.Integer"/>
+		-->
+		<access-method name="getById"/>
+		<access-method name="getByCountry"   cost="1000000" />
+		<!-- 
+		<access-method type="LIMITED" name="getByName" inputs="2"   cost="1.0" />
+		<access-method type="LIMITED" name="getByNameCountry" inputs="2,3"   cost="1.0" />
+		 -->
+	</relation>
+ 
+The attributes of the relation are actually defined in the external source definition, thus redundant and only left here, commented out for the sake of the explanation.
+
+The service comes with four access methods, however in this example, we only imported two of them by name, leaving the remaining comment out. This mean that PDQ will only "see" those two access methods when running.
+
+Additionally, we added an arbitrarily high cost to the second method, overriding which even cost information was provided by the external source.
+
 ##### Schema composition
 The ability to specify multiple sources in a single schema file give the ability to *compose* schema with relation from various origins as well as virtual relation. For instance, the following schema definition puts together a relation from a local database, a remote web service and a virtual relation not bound to any source.
 
