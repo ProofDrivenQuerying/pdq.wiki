@@ -19,6 +19,10 @@ The individual parameters may also be overridden from command line directly, fro
 
 will force the time to be 10 second, whichever value was specified in the given parameter file.
 
+To list all parameter available to a given project, one may use the following command line:
+
+    java /path/to/jar [-h|--help]
+
 
 ## Input files
 
