@@ -1,4 +1,4 @@
-Git, Maven, Eclipse are serving completely orthogonal purposes in PDQ, and none of them are actually necessary/essential to PDQ.
+Git, Maven, Eclipse are serving completely orthogonal purposes in PDQ, and none of them are actually necessary/essential to PDQ. Integrating them should make our life easier, i.e. one can use all the functionalities provided by both maven and git, seemlessly within Eclipse *and* in command-line. 
 
 # Eclipse 
 Eclipse is an IDE, in other words an advanced text editor. In addition to syntax colouring, it integrates various development tools, such as git, maven, but also refactoring and a plethora of plugins.
