@@ -3,6 +3,7 @@
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
   - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
+  - [Collaboration (Github)](https://github.com/michaelbenedikt/pdq/wiki/Use-of-github)
 
 * Tools
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
