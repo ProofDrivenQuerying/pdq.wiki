@@ -99,3 +99,12 @@ so Eclipse might you to checkout the remote branch locally the first time you sw
 
 <img src="https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image11.png" width="800">
 
+## External resources.
+
+You can find further explanations here:
+http://stackoverflow.com/questions/4869815/importing-a-maven-project-into-eclipse-from-git
+
+If you get an error installing the m2e-git connector, a possible way to correct it is here:
+http://stackoverflow.com/questions/20439376/maven-m2e-egit-install-failure-under-kepler
+
+To do number (2) above, after you switch to the JAVA view, you will have to refresh, clean, and build and your entire workspace.
