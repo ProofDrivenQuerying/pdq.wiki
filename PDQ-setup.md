@@ -13,15 +13,16 @@ The default location of the file is the execution directory, but an alternate lo
 
 Only one parameter file is read per execution, so it should contain parameters for the project itself all other project it depends on. For instance, running the planner project independently, the properties file may include parameters specific to `common`, `cost` and `reasoning`, which `planner` depends on.
 
-The individual parameters may also be overridden from command line directly, from command line. For example,
+To list all parameters available to a given project, use the following command line:
+
+    java /path/to/jar [-h|--help]
+
+
+Individual parameters may also be overridden from command line directly, from command line. For example,
 
     java /path/to/jar -c /path/to/parameter/file -Dtimeout=10000
 
 will force the time to be 10 second, whichever value was specified in the given parameter file.
-
-To list all parameter available to a given project, one may use the following command line:
-
-    java /path/to/jar [-h|--help]
 
 
 ## Input files
