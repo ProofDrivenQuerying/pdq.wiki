@@ -1,0 +1,10 @@
+* Development guidelines
+  - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
+  - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
+  - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
+  - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
+
+* Tools
+  - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
+  - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
+  - [Troubleshooting](https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-git-merge-with-Eclipse)
