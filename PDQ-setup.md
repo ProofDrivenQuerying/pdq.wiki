@@ -98,14 +98,14 @@ When a `schema` refers to a relation defined in a `services` file, it *imports* 
 For example, the following relations imports the `city` relation from the `geonames` web services:
 
 	<relation name="cities" source="geonames">
-		<!--
+		<!-- As defined in the service description file
 		<attribute name="id"  type="java.lang.Integer" />
 		<attribute name="name" type="java.lang.String"/>
 		<attribute name="country" type="java.lang.Integer"/>
 		-->
 		<access-method name="getById"/>
 		<access-method name="getByCountry"   cost="1000000" />
-		<!-- 
+		<!-- As defined in the service description file
 		<access-method type="LIMITED" name="getByName" inputs="2"   cost="1.0" />
 		<access-method type="LIMITED" name="getByNameCountry" inputs="2,3"   cost="1.0" />
 		 -->
