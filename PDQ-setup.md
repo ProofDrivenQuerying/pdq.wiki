@@ -91,7 +91,7 @@ For web-service-based relations, the configuration is as follows:
 
 where `file` is the relative path to some external web services definition.
 
-Web services definition files have there own syntax, but most importantly, provides a list of *services*, which are essentially `relations` with their attributes and access-methods defined as above.
+Web services definition files have their own syntax. A definition, importantly, provides a list of *services*, which are essentially `relations` with their attributes and access-methods defined as above.
 
 When a `schema` refers to a relation defined in a `services` file, it *imports* it by `name`, inheriting the relation's attributes and access method. The attributes list cannot be overridden, thus it does not need to be respecified in the `schema` file. However, the `schema` file can be used to only *expose a subset* of the available access method, possible overriding cost information on the way.
 
