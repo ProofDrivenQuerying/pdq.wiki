@@ -8,6 +8,12 @@ In addition to the 3-level version number, we append a flag at the end to denote
  * none:     stable
 
 All that information is stored in each individual POM (pom.xml) file at the root of a project.
+POM files can be created by hand, command line or wizards in Eclipse (they are simple XML file describing a project).
+
+
+Beside publishing stuff to the public, Maven uses group, artifact and versions, to organize dependencies locally.
+Maven stores all versions of libraries it needs in a single local repository, for *all maven projects* on your machine.
+
 When building with Maven, the JARs built have following name pattern:
 
 	pdq-<subproject>-<version-number>-<flag>.jar
