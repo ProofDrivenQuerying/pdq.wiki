@@ -21,8 +21,8 @@ When such an upgrade occurs, the corresponding branch should be *tagged* with th
 # Maven ID management
 In addition to version, Maven needs certain identifiers to *name* projects and sub-projects:
 * Group Id: is an ID that allows gathering components under a single umbrella. You can think of is as a namespace. The one we use in PDQ is `uk.ac.ox.cs.pdq`
-* Artifact If: is an ID for individual component, typically projects and sub-projects. In our case, the top level pdq project has Artifact Id `pdq`, and each individual sub-project `pdq-<sub-project-name>`
+* Artifact Id: is an ID for individual component, typically projects and sub-projects. In our case, the top level pdq project has Artifact Id `pdq`, and each individual sub-project `pdq-<sub-project-name>`
 
-These actually never need to be changed, but they important as they are used by Maven for (internal) dependency management. They will also be used as global identifier, if we want to have PDQ available on some public repository one day.
+These actually never need to be changed, but they  are important as they are used by Maven for (internal) dependency management. They will also be used as global identifier, if we want to have PDQ available on some public repository one day.
 
 
