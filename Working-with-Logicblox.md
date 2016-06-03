@@ -14,17 +14,17 @@ The communication part, from the (un)marshalling between message and objects, to
 Templates are defined by the client (LB) in dedicated files. When compiling these templates, stubs are produced in C++, Java, etc., which can then be used by any developer to form, send and receive messages.
 
 The LB built mechanism typically produced 5 files that needs to be defined as dependencies, if one want to interact with LB:
-	lb-common.jar
-	lb-common-protocol.jar
-	lb-compiler.jar
-	lb-compiler-protocol.jar
-	lb-connectblox.jar
+ - `lb-common.jar`
+ - `lb-common-protocol.jar`
+ - `lb-compiler.jar`
+ - `lb-compiler-protocol.jar`
+ - `lb-connectblox.jar`
 
 Since the JAR are proprietary and not available in the open, as other MAVEN libraries used in PDQ, one must manually make MAVEN of those JARs.
 
-Under $HOME/.m2/repository/logicblox/, you must have five folders with the same names as above (excluding the .jar extension). Under each of them, a version folder (e.g. 4.1.8), and inside each version folder, a JAR of the form: 	lb-common-4.1.8.jar.
+Under `$HOME/.m2/repository/logicblox/`, you must have five folders with the same names as above (excluding the .jar extension). Under each of them, a version folder (e.g. 4.1.8), and inside each version folder, a JAR of the form: 	`lb-common-4.1.8.jar`.
 
-If every thing is in other, the dependency can be declared in the appropriate POM (e.g. pdq-server/pom.xml) as follows:
+If every thing is in other, the dependency can be declared in the appropriate POM (e.g. `pdq-server/pom.xml`) as follows:
 
         <dependency>
             <groupId>logicblox</groupId>
