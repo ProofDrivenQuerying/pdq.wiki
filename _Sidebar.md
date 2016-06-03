@@ -12,3 +12,4 @@
 
 * PDQ documentation
   - [Configuration](https://github.com/michaelbenedikt/pdq/wiki/PDQ-setup)
+  - [Logicblox setup](https://github.com/michaelbenedikt/pdq/wiki/Working-with-Logicblox)
