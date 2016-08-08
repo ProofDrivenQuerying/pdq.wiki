@@ -41,9 +41,9 @@ Alternatively you can grab a specific branch e.g., the master using
 
 3. After editing locally,  commit changes locally 
 
-	git commit -m "<Commit message>"
+	git commit -m "Commit message"
 
-(or git comment -am "<Commit message>"???)
+(or git comment -am "Commit message"???)
 
    the commit message should not be empty
 
@@ -65,7 +65,7 @@ Alternatively you can grab a specific branch e.g., the master using
 
 3. Make bug fix locally,  commit changes locally 
 
-	git commit -m "<Commit message>"
+	git commit -m "Commit message"
 
 4. Push changes from the local branch to a new branch called bugfix-id
 
