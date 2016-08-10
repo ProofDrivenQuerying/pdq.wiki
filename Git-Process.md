@@ -43,7 +43,7 @@ Alternatively you can grab a specific branch e.g., the master using
 
 	git commit -m "Commit message"
 
-(or git comment -am "Commit message"???)
+(or git commit -am "Commit message"???)
 
    the commit message should not be empty
 
