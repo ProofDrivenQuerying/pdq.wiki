@@ -45,8 +45,8 @@ Alternatively you can grab a specific branch e.g., the master using
 
 4. After waiting at least one day for a response to the issue, push changes from the local branch (called origin by default) back to master
 
-	git push origin master
-
+	git push origin master 
+<br>
 5. Other project members should get the changes now by doing
 
         git pull 
@@ -72,8 +72,7 @@ from the command line
 
 4. Push changes from the local branch to a new branch called bugfix-id
 
-	git push origin <bugfix-id> where id is the issue raised
-
+	git push origin <bugfix-id> where id is the issue raised  
 
 5. Create a pull request (This is easy from the web interface after you push
 your new branch, but it seems tricky to do form the command
