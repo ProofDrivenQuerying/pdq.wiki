@@ -1,10 +1,6 @@
 The most reviewed copy of the code will be set to the master in github.
 
-A stable branch that has not yet been reviewed will be called stage, a
-child of master.
 
-We have not yet decided how to deal with different release versions of
-the code.
 
 # Initial commands to begin work with a repository.
 
@@ -52,7 +48,14 @@ Alternatively you can grab a specific branch e.g., the master using
 	git push origin master
 
 
-# A typical bug fix on some branch (master or staging or other) that  needs a review
+5. Other project members should get the changes now by dooing
+
+git pull 
+
+(or git pull origin master?)
+
+
+# This is the ideal process that we have discussed for a typical bug fix on some branch (master or staging or other) that  needs a review. We have not implemented it yet
 
 1. Raise an issue, github creates an id for it
 
