@@ -54,6 +54,14 @@ Alternatively you can grab a specific branch e.g., the master using
 
 from the command line
 
+# it would also be nice to include here information on how to revert changes locally and globally
+
+to revert local changes I have used 
+
+git reset --hard origin/master-branch-name (e.g. review)
+
+from the command line
+
 # This is the ideal process that we have discussed for a typical bug fix on some branch (master or staging or other) that  needs a review. We have not implemented it yet
 
 1. Raise an issue, github creates an id for it
