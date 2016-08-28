@@ -47,13 +47,13 @@ Alternatively you can grab a specific branch e.g., the master using
 
 	git push origin master
 
+5. Other project members should get the changes now by doing
 
-5. Other project members should get the changes now by dooing
-
-git pull 
+        git pull 
 
 (or git pull origin master?)
 
+from the command line
 
 # This is the ideal process that we have discussed for a typical bug fix on some branch (master or staging or other) that  needs a review. We have not implemented it yet
 
