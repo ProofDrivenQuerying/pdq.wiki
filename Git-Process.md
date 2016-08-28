@@ -40,7 +40,7 @@ Alternatively you can grab a specific branch e.g., the master using
 (or git commit -am "Commit message"???)
 
    the commit message should not be empty
-
+<br>
 4. After waiting at least one day for a response to the issue, push changes from the local branch (called origin by default) back to master
 
 	git push origin master 
