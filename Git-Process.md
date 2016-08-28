@@ -32,9 +32,7 @@ Alternatively you can grab a specific branch e.g., the master using
 
 	git checkout master  (flags that you are working locally with master)
 
-	git pull (gets the code)
-
-
+	git pull (gets the code) <br>
 3. After editing locally,  commit changes locally 
 
 	git commit -m "Commit message"
