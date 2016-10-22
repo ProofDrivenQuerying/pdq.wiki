@@ -26,7 +26,7 @@ will force the time to be 10 seconds, whichever value was specified in the given
 
 
 ## Input files
-Actual input to PDQ typically come in XML files. A `schema` file is *always* required, while a `query` or `plan` file may also be required depending on whether the `planner` or the `runtime` is used, respectively.
+Actual input to PDQ typically comes in XML files. A `schema` file is *always* required, while a `query` or `plan` file may also be required depending on whether the `planner` or the `runtime` is used, respectively.
 
 ### Schema
 Schema files have the following structure (brackets denote optional elements/attributes):
