@@ -1,4 +1,4 @@
-There are two primary ways to use PDQ: from the GUI (currently restricted to PODS-levels functionalities) and from configuration file. This section details the latter.
+There are two primary ways to use PDQ: from the GUI (currently restricted in functionality to ????) and from configuration file. This section details the latter.
 
 ## File structures
 PDQ's executables are run with two types of files: 
