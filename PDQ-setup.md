@@ -6,12 +6,12 @@ PDQ's executables are run with two types of files:
   - [input files](#input-files), which typically come in XML and include schemas, query (and optionally plans, data sources metadata)
 
 ## Parameter files
-Each project comes with its own `pdq-<project>.properties` files, read when the program starts up, and contains project-specific controls. 
+Each project comes with its own `pdq-<project>.properties` files, read when the program starts up, and which contains project-specific information. 
 The default location of the file is the execution directory, but an alternate location can be pass through command line to *override* the default:
 
     java /path/to/jar [-c|--config] /path/to/parameter/file
 
-Only one parameter file is read per execution, so it should contain parameters for the project itself all other project it depends on. For instance, running the planner project independently, the properties file may include parameters specific to `common`, `cost` and `reasoning`, which `planner` depends on.
+Only one parameter file is read per execution, so it should contain parameters for the project being executed and all other projects that the project depends on. For instance, running the planner project independently, the properties file may include parameters specific to `common`, `cost` and `reasoning`, which `planner` depends on.
 
 To list all parameters available to a given project, use the following command line:
 
