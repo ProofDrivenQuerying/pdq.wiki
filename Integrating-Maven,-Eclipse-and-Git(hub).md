@@ -13,8 +13,8 @@ Type the following commands after replacing [GitUserName] with your github user 
 	git clone https://[GitUserName]@github.com/michaelbenedikt/pdq.git
 
 (If you would like to use SSH instead of https, you type
+
 	git@github.com:michaelbenedikt/pdq.git
-  
 Note that for SSH you need to have your ssh key stored in your github account - details here: https://help.github.com/articles/connecting-to-github-with-ssh/)
 
 
