@@ -7,10 +7,10 @@ Any sort of branching/versioning experimental stuffs, can and should be done thr
 
 Choose a location of your drive where the PDQ project will be clone from github. Online tutorials recommend not to clone directly in your Eclipse workspace. This post follows the recommendation, however, if you have already clone PDQ into your workspace, it should not be a major issue.
 
-Type the following commands:
+Type the following commands after replacing [GitUserName] with your github user name:
 
 	cd /path/to/git/folder/
-	git clone git@github.com:michaelbenedikt/pdq.git
+	git clone https://[GitUserName]@github.com/michaelbenedikt/pdq.git
 
 Following this, you should have:
 
