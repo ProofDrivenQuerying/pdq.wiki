@@ -21,16 +21,13 @@ For every branch x in the remote pdq repository, a corresponding local branch `o
 
 You can check what branch you are currently associated with by:
 
-git branch
+         git branch
 
 All commands for modifying will be associated with that branch by default.
 
 
 [NOT SURE IF THIS WORKS: you can grab a specific branch e.g., the master using
-
-	git fetch origin master
-
-maybe git fetch  https://github.com/michaelbenedikt/pdq.git master)]
+git fetch origin master or maybe git fetch  https://github.com/michaelbenedikt/pdq.git master)]
 
 # Making a tiny fix that doesn't require a review (e.g. renaming)
 
