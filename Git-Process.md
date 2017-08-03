@@ -37,9 +37,12 @@ git fetch origin master or maybe git fetch  https://github.com/michaelbenedikt/p
 
    Switch locally to mybranch
 
-	git checkout mybranch  (flags that you are working locally with mybranch)
+	 git checkout mybranch  (flags that you are working locally with mybranch)
 
-	git pull (gets the code for mybranch from the server) <br>
+	  git pull    (gets the code for mybranch from the server) 
+
+<br>
+
 3. After editing locally,  commit changes locally 
 
 	git commit -m "Commit message"
