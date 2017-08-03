@@ -6,6 +6,9 @@ The most reviewed copy of the code will be set to the master in github.
 
 You can create a branch from the web interface (by selecting the dropdown for choosing a branch and then going to create new)
 
+Here the command line instructions are given; in eclipse it would be done via the git plugin, which would give
+access to git-related actions from the "team" menu.
+
 Grab a complete copy of a repository (general command),
 
 	git clone https://github.com/michaelbenedikt/pdq.git
@@ -16,23 +19,30 @@ switch to it using git checkout)
 
 For every branch x in the remote pdq repository, a corresponding local branch `origin/x` is created in your local repository.
 
-Alternatively you can grab a specific branch e.g., the master using
+You can check what branch you are currently associated with by:
+
+git branch
+
+All commands for modifying will be associated with that branch by default.
+
+
+[NOT SURE IF THIS WORKS: you can grab a specific branch e.g., the master using
 
 	git fetch origin master
 
-(maybe git fetch  https://github.com/michaelbenedikt/pdq.git master)
+maybe git fetch  https://github.com/michaelbenedikt/pdq.git master)]
 
 # Making a tiny fix that doesn't require a review (e.g. renaming)
 
 1. raise an issue associated with the master  e.g. via the web interface
 
-2. Update local copy of master
+2. Update local copy of some branch (e.g. mybranch)
 
-   Switch locally to the master 
+   Switch locally to mybranch
 
-	git checkout master  (flags that you are working locally with master)
+	git checkout mybranch  (flags that you are working locally with mybranch)
 
-	git pull (gets the code) <br>
+	git pull (gets the code for mybranch from the server) <br>
 3. After editing locally,  commit changes locally 
 
 	git commit -m "Commit message"
@@ -42,15 +52,20 @@ Alternatively you can grab a specific branch e.g., the master using
    the commit message should not be empty
 
 <br>
-4. After waiting at least one day for a response to the issue, push changes from the local branch (called origin by default) back to master
+4. After waiting at least one day for a response to the issue, push changes from the local branch (called origin by default) back to mybranch
 
-	git push origin master 
+	git push origin mybranch
+
+you can omit mybranch and it will be the default
+
+(it seems you can omit origin)
+
 <br>
 5. Other project members should get the changes now by doing
 
         git pull 
 
-(or git pull origin master?)
+(or git pull origin mybranch?)
 
 from the command line
 
