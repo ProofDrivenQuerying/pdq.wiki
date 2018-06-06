@@ -1,13 +1,16 @@
 The most reviewed copy of the code will be set to the master in github.
 
-
-
 # Initial commands to begin work with a repository.
+
+In eclipse this would be done via the git plugin, which would give
+access to git-related actions from the "team" menu.
+
+
 
 You can create a branch from the web interface (by selecting the dropdown for choosing a branch and then going to create new)
 
-Here the command line instructions are given; in eclipse it would be done via the git plugin, which would give
-access to git-related actions from the "team" menu.
+
+Here the command line instructions are given; 
 
 Grab a complete copy of a repository (general command),
 
@@ -26,10 +29,10 @@ You can check what branch you are currently associated with by:
 All commands for modifying will be associated with that branch by default.
 
 
-[NOT SURE IF THIS WORKS: you can grab a specific branch e.g., the master using
-git fetch origin master or maybe git fetch  https://github.com/michaelbenedikt/pdq.git master)]
+You can grab a specific branch e.g., the master using
+git fetch origin master or  with the full name, e.g. git fetch  https://github.com/michaelbenedikt/pdq.git master)]
 
-# Making a tiny fix that doesn't require a review (e.g. renaming)
+# A process for making a fix that doesn't require a review (e.g. renaming)
 
 1. raise an issue associated with the master  e.g. via the web interface
 
@@ -47,7 +50,7 @@ git fetch origin master or maybe git fetch  https://github.com/michaelbenedikt/p
 
 	git commit -m "Commit message"
 
-(or git commit -am "Commit message"???)
+or git commit -am "Commit message"
 
    the commit message should not be empty
 
@@ -65,11 +68,11 @@ you can omit mybranch and it will be the default
 
         git pull 
 
-(or git pull origin mybranch?)
+or git pull origin mybranch
 
 from the command line
 
-# it would also be nice to include here information on how to revert changes locally and globally
+# to revert changes locally 
 
 to revert local changes I have used 
 
