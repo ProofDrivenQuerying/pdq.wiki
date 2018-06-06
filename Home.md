@@ -1,7 +1,8 @@
 This is a place for us to share permanent information and documentation that does not go into the sources directly.
 
 
-TL;DR:
+
+[CURRENTLY THIS IS OBSELETE]
 
  1. `master` is the official, most stable version. No one works directly on it.
  2. `staging` is the *active* development branch gathering the changes, to be merged to `master`.
