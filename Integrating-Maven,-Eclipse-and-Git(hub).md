@@ -52,7 +52,6 @@ Choose the top level (Working tree...), and `Import as general project`.
 
 Then next windows, will ask how you want to name the project in Eclipse.
 
-<img src="https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image5.png" width="600">
 
 Leave it to `pdq` and press `Finish`.
 
@@ -62,9 +61,9 @@ Now go back to the Eclipse menu bar's `File > Import`, and choose `Maven > Exist
 
 
 In the next windows, set the `Root directory` to `/path/to/git/folder/pdq`,
-then check all PDQ sub-projects, 
+then check all PDQ sub-projects.
 
-<img src="https://staff.aist.go.jp/julien.leblay/share/pdq/dev-support/image8.png" width="600">
+
 
 Voila. You are done. This is what your workspace should look like.
 
