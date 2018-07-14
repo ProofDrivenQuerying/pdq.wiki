@@ -50,18 +50,18 @@ Assertions are Java's own mechanism for checking consistency. They take the foll
 
 At runtime, when the condition is not met, an `AssertionError` is thrown.
 
-The use of assertions have both pros and cons:
- - Pros: they can be turned-off at compilation time to improve performances
+The use of assertions has both pros and cons:
+ - Pros: they can be turned-off at compilation time to improve performance
  - Cons: they throw Errors rather than Exceptions, which cannot be caught without compromising the consistency of the JVM.
 
 ## Guava's Precondition
-These are static method to they allow to check certain properties are any given time, and throw a RuntimeException is the conditions are not met.
+These are static methods to allow l e to check certain properties are any given time, and throw a RuntimeException if the conditions are not met.
 For instance:
  * `Preconditions.checkNotNull(bla)`: throws a NullPointerException if bla is null
  * `Preconditions.checkArgument(arg >= 0)`: throws an IllegalArgumenException is arg is negative.
  * `Preconditions.checkState(arg >= 0)`: throws an IllegalStateException is arg is negative.
 
-Unlike assertions, preconditions cannot be "turned off". As pointed by George, in the libraries own documentation:
+Unlike assertions, preconditions cannot be "turned off".  As it states in the documentation:
 > The goal of this class is to improve readability of code, but in some circumstances this may come at a significant performance cost. Remember that parameter values for message construction must all be computed eagerly, and autoboxing and varargs array creation may happen as well, even when the precondition check then succeeds (as it should almost always do in production). In some circumstances these wasted CPU cycles and allocations can add up to a real problem. Performance-sensitive precondition checks can always be converted to the customary form:
 
 > if (value < 0.0) {
@@ -72,15 +72,15 @@ Unlike assertions, preconditions cannot be "turned off". As pointed by George, i
 There are cases where one wants to ensure an argument is not null. For this, there are two options:
  * `Preconditions.checkNotNull(arg)`
  * `Preconditions.checkArgument(arg != null)`.
-This is not a huge things, but it can create problems in UTs. I recommend the latter, which I find more informative (when this is thrown, we known right away, i.e. from the StackTrace, there is something wrong with the way the method is called). I prefer to reserve the former to check for null pointer inside the body of a method, for instance in a loop.
+This is not a huge thing, but it can create problems in unit tests. The second option is arguably more informative (when this is thrown, we known right away, i.e. from the StackTrace, there is something wrong with the way the method is called).  The suggestion is to reserve the firs option to check for null pointer inside the body of a method, for instance in a loop.
 
 *Bottom line:* we should use assertions preferentially in CPU/IO intensive code to factor them out more easily in experiments (e.g. in the chase, explorers, runtime iterators), and reserve the guava-style preconditions for non-intensive, interactive, and user-facing code.
 
 # Message logging
-There are two types of logging in PDQ. On the one hand, logging that it is used for coding, maintenance and debugging purpose and which is based on the Log4j library. On the other hand, performance logging specifically for collecting experiments results. 
+There are two types of logging in PDQ. On the one hand, there is logging that it is used for coding, maintenance and debugging purpose and which is based on the Log4j library. On the other hand, there is performance logging specifically for collecting experiments results. 
 This paragraph only addresses the former.
 
-Committed code should only every use `System.out` for functional reasons (not debugging). Likewise, the use on log messages should reflect the purpose of messages (e.g. `log.info()` in the code, which should really be `log.debug()`). The main reason for this is that log4j always pretty fine-grained configuration of what gets logged, where and when. This can be tuned in each `log4j2.xml` in each project's `main/src/resources/`. Any message logged directly through a `System.out.println` by-passes that and can also interfere with the performance logging mechanism.
+Committed code should only ever use `System.out` for functional reasons (not debugging). Likewise, the use of log messages should reflect the purpose of messages (e.g. `log.info()` in the code, which should really be `log.debug()`). The main reason for this is that log4j always stores fine-grained information of what gets logged, where and when. This can be tuned in each `log4j2.xml` file within each project's `main/src/resources/`. Any message logged directly through a `System.out.println` by-passes that and can also interfere with the performance logging mechanism.
 
 
 Log messages have a CPU/IO cost even when not actually printed anywhere, so they should be avoided when not absolutely necessary, especially on parts of the code that is CPU-intensive (e.g. planner).
