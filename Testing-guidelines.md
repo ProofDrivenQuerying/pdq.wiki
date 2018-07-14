@@ -1,4 +1,4 @@
-* JUnit, the framework we use for unit tests, requires to annotate types, fields and methods to indicate which tests are run.
+* JUnit, the framework we use for unit tests, requires us to annotate types, fields and methods to indicate which tests are run.
 When doing so, the tests can be run automatically within Eclipse, but most importantly, they are run as part of Maven's build process, so if a test fails, compilation aborts.
 
 * In each project, there is a main/src folder containing sources for the actual code, and a test/src containing unit tests.
