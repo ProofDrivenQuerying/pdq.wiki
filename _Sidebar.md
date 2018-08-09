@@ -12,4 +12,4 @@
 
 * PDQ documentation
   - [Configuration](https://github.com/michaelbenedikt/pdq/wiki/PDQ-setup)
-  - [Regression tests](https://github.com/michaelbenedikt/pdq/wiki/Regression-guidelines)
+  - [Running PDQ and regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-PDQ-and-regression-tests)
