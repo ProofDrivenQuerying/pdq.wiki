@@ -1,9 +1,9 @@
-Setup instructions for TPC-H in PostgreSQL on OSX:
+* Setup instructions for TPC-H in PostgreSQL on OSX:
 
 - Install Homebrew and update with $ brew update
 Make sure PostgreSQL is installed: $ brew install postgres
 
--Start PostgreSQL as a background service: $ brew services start postgresql
+- Start PostgreSQL as a background service: $ brew services start postgresql
 
 - Create the PGDATA environment variable in .bash_profile for the path to the PosgreSQL data directory: export PGDATA="/usr/local/var/postgres/"
 Creates a new PostgreSQL database cluster: $ initdb
