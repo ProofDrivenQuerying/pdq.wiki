@@ -1,4 +1,4 @@
-* Setup instructions for TPC-H in PostgreSQL on OSX:
+Setup instructions for TPC-H in PostgreSQL on OSX:
 
 - Install Homebrew and update with $ brew update
 Make sure PostgreSQL is installed: $ brew install postgres
