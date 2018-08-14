@@ -19,22 +19,39 @@ $ git clone https://github.com/electrum/tpch-dbgen.git
 $ cd tpch-dbgen
 $ make
 
-This makes the files dbgen and qgen. Run dbgen (with scale factor 1 for ~1GB of data):
+This makes the files dbgen and qgen. 
+
+- Run dbgen (with scale factor 1 for ~1GB of data):
+
 $ ./dbgen -v -s 1
+
 This produces 8 .tbl data files.
-Process the generated flat files to remove the trailing separator character on each line (and change the extension to .csv):
+
+- Process the generated flat files to remove the trailing separator character on each line (and change the extension to .csv):
+
 $ for i in `ls *.tbl`; do sed 's/|$//' $i > ${i/tbl/csv}; echo $i; done;
-Download this SQL script which builds the TPC-H database. Modify the paths so they point to the directory containing the .csv files.
-Login to the tpch database as (super)user admin:
+
+- Download this SQL script which builds the TPC-H database. Modify the paths so they point to the directory containing the .csv files.
+
+- Login to the tpch database as (super)user admin:
+
 $ psql -U admin -W tpch
+
 and call the (modified) SQL script:
+
 tpch=# \i ./tpch-build-db.sql
-Check that this all worked:
+
+- Check that this all worked:
 tpch=# \d+
+
 This should print a list of relations, 8 of Type table and 6 of Type sequence, all with Owner admin.
-Alter the admin role to remove superuser privileges:
+
+- Alter the admin role to remove superuser privileges:
+
 tpch=# ALTER ROLE admin WITH NOSUPERUSER;
+
 Confirm this with:
+
 tpch=# \du
 
 
