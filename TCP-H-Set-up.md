@@ -1,18 +1,24 @@
 Setup instructions for TPC-H in PostgreSQL on OSX:
 
-Install Homebrew and update with $ brew update
+- Install Homebrew and update with $ brew update
 Make sure PostgreSQL is installed: $ brew install postgres
-Start PostgreSQL as a background service: $ brew services start postgresql
-Create the PGDATA environment variable in .bash_profile for the path to the PosgreSQL data directory: export PGDATA="/usr/local/var/postgres/"
+
+-Start PostgreSQL as a background service: $ brew services start postgresql
+
+- Create the PGDATA environment variable in .bash_profile for the path to the PosgreSQL data directory: export PGDATA="/usr/local/var/postgres/"
 Creates a new PostgreSQL database cluster: $ initdb
-Create a new user (or “role”) named admin with superuser privileges and create a database named tpch with that user as owner:
+
+- Create a new user (or “role”) named admin with superuser privileges and create a database named tpch with that user as owner:
+
 $ createuser --pwprompt --superuser admin
 $ createdb --owner=admin tpch
 Note that only superusers can copy data to a db table. Later we’ll remove the superuser status from the admin user.
-Get the DBGEN script to generate db data for the TPC-H benchmark. We’ll need to compile DBGEN from source so first clone the repo:
+
+- Get the DBGEN script to generate db data for the TPC-H benchmark. We’ll need to compile DBGEN from source so first clone the repo:
 $ git clone https://github.com/electrum/tpch-dbgen.git
 $ cd tpch-dbgen
 $ make
+
 This makes the files dbgen and qgen. Run dbgen (with scale factor 1 for ~1GB of data):
 $ ./dbgen -v -s 1
 This produces 8 .tbl data files.
@@ -30,6 +36,8 @@ Alter the admin role to remove superuser privileges:
 tpch=# ALTER ROLE admin WITH NOSUPERUSER;
 Confirm this with:
 tpch=# \du
+
+
 Usage instructions:
 
 Log in:
