@@ -9,7 +9,7 @@
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
   - [Troubleshooting](https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-git-merge-with-Eclipse)
-  - [TPC-H](https://github.com/michaelbenedikt/pdq/wiki/TCP-H-Set-up)
+  - [TPC-H](https://github.com/michaelbenedikt/pdq/wiki/TCP-H-Set-up-and-Usage)
 
 * PDQ documentation
   - [Configuration](https://github.com/michaelbenedikt/pdq/wiki/PDQ-setup)
