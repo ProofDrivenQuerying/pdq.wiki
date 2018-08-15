@@ -21,7 +21,7 @@ $ createdb --owner=admin tpch
 
 Note that only superusers can copy data to a db table. Later we’ll remove the superuser status from the admin user.
 
-- Get the [DBGEN](https://github.com/electrum/tpch-dbgen) script to generate db data for the TPC-H benchmark. We’ll need to compile DBGEN from source so first clone the repo:
+- Get the [DBGEN](https://github.com/electrum/tpch-dbgen) script to generate db data for the TPC-H benchmark. We’ll need to compile DBGEN from source so first clone the repo: 
 $ git clone https://github.com/electrum/tpch-dbgen.git
 $ cd tpch-dbgen
 $ make
@@ -38,7 +38,7 @@ This produces 8 .tbl data files.
 
 $ for i in `ls *.tbl`; do sed 's/|$//' $i > ${i/tbl/csv}; echo $i; done;
 
-- Download[this SQL script](http://myfpgablog.blogspot.co.uk/2016/08/tpc-h-queries-on-postgresql.html) which builds the TPC-H database. Modify the paths so they point to the directory containing the .csv files.
+- Download [this SQL script](http://myfpgablog.blogspot.co.uk/2016/08/tpc-h-queries-on-postgresql.html) which builds the TPC-H database. Modify the paths so they point to the directory containing the .csv files.
 
 - Login to the tpch database as (super)user admin:
 
