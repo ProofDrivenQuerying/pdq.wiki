@@ -17,6 +17,7 @@ Creates a new PostgreSQL database cluster: $ initdb
 - Create a new user (or “role”) named admin with superuser privileges and create a database named tpch with that user as owner:
 
 $ createuser --pwprompt --superuser admin
+
 $ createdb --owner=admin tpch
 
 Note that only superusers can copy data to a db table. Later we’ll remove the superuser status from the admin user.
