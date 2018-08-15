@@ -23,8 +23,11 @@ $ createdb --owner=admin tpch
 Note that only superusers can copy data to a db table. Later we’ll remove the superuser status from the admin user.
 
 - Get the [DBGEN](https://github.com/electrum/tpch-dbgen) script to generate db data for the TPC-H benchmark. We’ll need to compile DBGEN from source so first clone the repo: 
+
 $ git clone https://github.com/electrum/tpch-dbgen.git
+
 $ cd tpch-dbgen
+
 $ make
 
 This makes the files dbgen and qgen. 
