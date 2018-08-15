@@ -1,17 +1,24 @@
 Setup instructions for TPC-H in PostgreSQL on OSX:
 
 - Install [Homebrew](https://brew.sh/) and update with $ brew update.
-Make sure PostgreSQL is installed: $ brew install postgres
+Make sure PostgreSQL is installed: 
+
+
+$ brew install postgres
 
 - Start PostgreSQL as a background service: $ brew services start postgresql
 
-- Create the PGDATA environment variable in .bash_profile for the path to the PosgreSQL data directory: export PGDATA="/usr/local/var/postgres/"
+- Create the PGDATA environment variable in .bash_profile for the path to the PosgreSQL data directory: 
+
+export PGDATA="/usr/local/var/postgres/"
+
 Creates a new PostgreSQL database cluster: $ initdb
 
 - Create a new user (or “role”) named admin with superuser privileges and create a database named tpch with that user as owner:
 
 $ createuser --pwprompt --superuser admin
 $ createdb --owner=admin tpch
+
 Note that only superusers can copy data to a db table. Later we’ll remove the superuser status from the admin user.
 
 - Get the [DBGEN](https://github.com/electrum/tpch-dbgen) script to generate db data for the TPC-H benchmark. We’ll need to compile DBGEN from source so first clone the repo:
