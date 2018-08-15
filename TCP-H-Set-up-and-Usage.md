@@ -1,6 +1,6 @@
 Setup instructions for TPC-H in PostgreSQL on OSX:
 
-- Install [Homebrew](https://brew.sh/) and update with $ brew update
+- Install [Homebrew](https://brew.sh/) and update with $ brew update.
 Make sure PostgreSQL is installed: $ brew install postgres
 
 - Start PostgreSQL as a background service: $ brew services start postgresql
