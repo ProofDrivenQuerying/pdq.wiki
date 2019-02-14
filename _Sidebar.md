@@ -1,3 +1,5 @@
+[Home](https://github.com/michaelbenedikt/pdq/wiki)
+
 * Development guidelines
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
