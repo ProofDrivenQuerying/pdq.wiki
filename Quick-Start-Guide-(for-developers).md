@@ -108,3 +108,11 @@ where `[sub-project-name]` is one of {`common`, `reasoning`, `cost`, `planner`, 
 
 ### Reference
 
+ - **Java** https://www.java.com
+ - **Apache Maven** https://maven.apache.org
+ - **PostgreSQL** https://www.postgresql.org
+ - **Master branch of PDQ** https://github.com/michaelbenedikt/pdq
+ - **GitHub Help** https://help.github.com
+ - **Roles of Maven, Eclipse and Git in PDQ** https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ
+ - **Integrating Maven, Eclipse and Git(hub)** https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub)
+ - **Resolving conficts after git merge with Eclipse** https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-git-merge-with-Eclipse [[there is a typo in the Title]]
