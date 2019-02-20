@@ -5,7 +5,7 @@ This guide explains how to set-up your device in order to have a fully-functiona
 
 ## Requirements
 This project requires the following products correctly installed and configured on your device:
- - [Java](https://www.java.com)<sup id="a1">[java](#ajava)</sup>
+ - [Java](https://www.java.com)
  - [Apache Maven](https://maven.apache.org)
  - [PostgreSQL](https://www.postgresql.org)
 
@@ -108,4 +108,3 @@ where `[sub-project-name]` is one of {`common`, `reasoning`, `cost`, `planner`, 
 
 ### Reference
 
- <b id="java">java</b> https://www.java.com [↩](#ajava)
