@@ -46,7 +46,7 @@ This was the easy one 😉
 
 
 The second one is the `tpch` database.  
-It can be created following these instructions in a shell (Win32 console, Terminal (macOS), Linux console, ...):
+It can be created following these instructions (after the ones of the `pdq` database) in a shell (Win32 console, Terminal (macOS), Linux console, ...):
  1. Run `createuser -U postgres --pwprompt --superuser admin` to create a new user (or "role") named `admin` with "superuser" privileges (and type `admin` as password)
  1. Extract the files provided by Gabor [[we should upload them somewhere, for instance in a "dependencies" release]]
  1. Change all the paths in `tpch-build-db.sql` specifying the full path of the `tpch` folder extracted in the previous point
