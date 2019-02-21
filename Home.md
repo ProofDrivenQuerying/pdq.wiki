@@ -1,5 +1,6 @@
 This is a place for us to share permanent information and documentation that does not go into the sources directly.
 
+## TOC
 
 ### User Guides
   - Download and Start PDQ
@@ -22,4 +23,6 @@ This is a place for us to share permanent information and documentation that doe
 ## Rules
 
  1. `master` is the official, most stable version. No one works directly on it.
+ 1. Do not put multiple problems in one issue. If a topic begins to diverge, form a new issue.
+
  
