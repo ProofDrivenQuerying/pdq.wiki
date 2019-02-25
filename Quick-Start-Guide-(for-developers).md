@@ -4,7 +4,7 @@ This guide explains how to set-up your device in order to have a fully-functiona
 
 
 ## Requirements
-This project requires the following products correctly installed and configured on your device:
+Building PDQ and passing all tests requires the following products correctly installed and configured on your device:
  - [Java](https://www.java.com)
  - [Apache Maven](https://maven.apache.org)
  - [PostgreSQL](https://www.postgresql.org)
