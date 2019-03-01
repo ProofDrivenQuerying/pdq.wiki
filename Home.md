@@ -7,13 +7,13 @@
 
 ## What is PDQ?
 
-**PDQ (Proof-Driven Querying)** is a platform for generating query plans over semantically-interconnected data sources with diverse access interfaces.
+**PDQ (Proof-Driven Querying)** is a platform for generating _query plans_ over semantically-interconnected data sources with diverse access interfaces.
 
 ## What is PDQ for?
 
 **PDQ** unifies a number of application scenarios involving such data sources.
 
-For example, **PDQ** can provide a solution for querying data available through Web-based APIs. For a given query there may be many Web-based sources which can be used to answer it, with the sources overlapping in their vocabularies, and differing in their access restrictions (required arguments) and cost. **PDQ** can determine if the query can be answered using the data sources, and if so can generate the optimal plan.
+For example, **PDQ** can provide a solution for querying data available through _Web-based APIs_. For a given query there may be many Web-based sources which can be used to answer it, with the sources overlapping in their vocabularies, and differing in their access restrictions (required arguments) and cost. **PDQ** can determine if the query can be answered using the data sources, and if so can generate the _optimal plan_.
 
 **PDQ** can also be applied to more traditional database scenarios, such as optimization of constraints in relational databases in the presence of integrity constraints and query optimization using materialized views.
 **PDQ** works by generating query plans from proofs that a query is answerable. The **PDQ** planner performs optimization via exploring a space of proofs, with each proof corresponding to a different plan.
@@ -26,7 +26,7 @@ For example, **PDQ** can provide a solution for querying data available through 
 
 Please choose your topic from the following list or from the sidebar on the right.
 
-| 💻 [User Guides](#user-guides) | 📃 [Development guidelines](#development-guidelines) | 👩‍💻 [Developer Guides](developer-guides) |
+| 💻 [User Guides](#user-guides) | 📃 [Development guidelines](#development-guidelines) | 👩‍💻 [Developer Guides](#developer-guides) |
 | :---------: | :---------: | :---------: |
 
 #### User Guides
