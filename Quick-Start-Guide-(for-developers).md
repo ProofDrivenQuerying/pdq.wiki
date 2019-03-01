@@ -106,7 +106,13 @@ mvn test -f [sub-project-name]
 where `[sub-project-name]` is one of {`common`, `reasoning`, `cost`, `planner`, `runtime`, `datasources`}
 
 
-### Reference
+## Rules
+
+ 1. `master` is the official, most stable version. No one works directly on it.
+ 1. Do not put multiple problems in one issue. If a topic begins to diverge, form a new issue.
+
+
+## Reference
 
  - **Java** https://www.java.com
  - **Apache Maven** https://maven.apache.org
