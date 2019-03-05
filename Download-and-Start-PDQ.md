@@ -1,0 +1,1 @@
+This guide explains step-by-step how to download and run **PDQ**.
