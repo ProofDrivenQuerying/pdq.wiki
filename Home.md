@@ -32,18 +32,18 @@ Please choose your topic from the following list or from the sidebar on the righ
 | 💻 [User Guides](#user-guides) | 📃 [Development guidelines](#development-guidelines) | 👩‍💻 [Developer Guides](#developer-guides) |
 | :---------: | :---------: | :---------: |
 
-#### User Guides
-  - Download and Start PDQ
+#### [User Guides](https://github.com/michaelbenedikt/pdq/wiki/User-Guides)
+  - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
   - [Command-line configuration files](https://github.com/michaelbenedikt/pdq/wiki/PDQ-setup)
   - The multiple components of PDQ
 
-#### Development guidelines
+#### [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
   - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
 
-#### Developer Guides
+#### [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
   - [Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
