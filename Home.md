@@ -18,6 +18,9 @@ For example, **PDQ** can provide a solution for querying data available through 
 **PDQ** can also be applied to more traditional database scenarios, such as optimization of constraints in relational databases in the presence of integrity constraints and query optimization using materialized views.
 **PDQ** works by generating query plans from proofs that a query is answerable. The **PDQ** planner performs optimization via exploring a space of proofs, with each proof corresponding to a different plan.
 
+Moreover, **PDQ** can also perform the chase algorithm on arbitrary dependencies.
+This allows for several applications in different contexts related to database systems.
+
 ## How does PDQ work?
 
 [[TO FILL]]
