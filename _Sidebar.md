@@ -1,7 +1,7 @@
 ### [Home](https://github.com/michaelbenedikt/pdq/wiki)
 
 ### [User Guides](https://github.com/michaelbenedikt/pdq/wiki/User-Guides)
-  - Download and Start PDQ
+  - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
   - [Command-line configuration files](https://github.com/michaelbenedikt/pdq/wiki/PDQ-setup)
   - The multiple components of PDQ
 
