@@ -71,7 +71,7 @@ There are `<OPTIONS>` common to all the `<MODULE>`:
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-h`, `--help`   | False | Displays an help message. |
+| `-h`<br />`--help` | False | Displays an help message. |
 | `-D`             | False | Dynamic parameters. Override values defined in the configuration files. |
 
 And other `<OPTIONS>` specific for each `<MODULE>`:
@@ -80,36 +80,36 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-s`, `--schema` | True  | Path to the input schema definition file. |
-| `-p`, `--plan`   | True  | Path to the input plan definition file. |
-| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
+| `-s`<br />`--schema` | True  | Path to the input schema definition file. |
+| `-p`<br />`--plan`   | True  | Path to the input plan definition file. |
+| `-c`<br />`--config` | False | Directory where to look for configuration files (default is the current directory). |
 
 #### Planner
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-s`, `--schema` | True  | Path to the input schema definition file. |
-| `-q`, `--query`  | True  | Path to the input query definition file. |
-| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
-| `-v`, `--verbose` | False | Activates verbose mode. |
+| `-s`<br />`--schema` | True  | Path to the input schema definition file. |
+| `-q`<br />`--query`  | True  | Path to the input query definition file. |
+| `-c`<br />`--config` | False | Directory where to look for configuration files (default is the current directory). |
+| `-v`<br />`--verbose` | False | Activates verbose mode. |
 
 #### Runtime
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-s`, `--schema` | True  | Path to the input schema definition file. |
-| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
-| `-v`, `--verbose` | False | Activates verbose mode. |
+| `-s`<br />`--schema` | True  | Path to the input schema definition file. |
+| `-c`<br />`--config` | False | Directory where to look for configuration files (default is the current directory). |
+| `-v`<br />`--verbose` | False | Activates verbose mode. |
 
 #### Reasoning
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-s`, `--schema` | True  | Path to the input schema definition file. |
-| `-f`, `--facts`  | False | Path to the folder containing [RelationName].csv files containing data for the given relation. |
-| `-q`, `--query`  | False | Path to the input query definition file. |
-| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
-| `-v`, `--verbose`| False | Activates verbose mode. |
+| `-s`<br />`--schema` | True  | Path to the input schema definition file. |
+| `-f`<br />`--facts`  | False | Path to the folder containing [RelationName].csv files containing data for the given relation. |
+| `-q`<br />`--query`  | False | Path to the input query definition file. |
+| `-c`<br />`--config` | False | Directory where to look for configuration files (default is the current directory). |
+| `-v`<br />`--verbose`| False | Activates verbose mode. |
 
 > Note that you must include either facts or a query.
 
@@ -117,8 +117,8 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-i`, `--input`  | True  | Path to the regression test case directories. |
-| `-m`, `--mode`   | True  | Run the planner, the runtime or an end-to-end test. |
+| `-i`<br />`--input`  | True  | Path to the regression test case directories. |
+| `-m`<br />`--mode`   | True  | Run the planner, the runtime or an end-to-end test. |
 
 
 ### Running via the GUI
