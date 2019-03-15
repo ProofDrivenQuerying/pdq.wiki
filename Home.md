@@ -48,5 +48,5 @@ Please choose your topic from the following list or from the sidebar on the righ
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
   - [Running regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-PDQ-and-regression-tests)
-
+  - [Utilities](https://github.com/michaelbenedikt/pdq/wiki/Utilities)
  
