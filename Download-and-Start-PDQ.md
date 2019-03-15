@@ -55,6 +55,9 @@ java -jar PDQ_v.X.X.X_full.jar [<MODULE> <OPTIONS>]
 
 Where `<MODULE>` is one of:
 
+
+- `cost`
+  + To estimate the cost
 - `planner`
   + To perform the planning
 - `runtime`
@@ -64,50 +67,58 @@ Where `<MODULE>` is one of:
 - `reasoning`
   + To perform the chase
 
-And the `<OPTIONS>` are specific for each `<MODULE>`:
+There are `<OPTIONS>` common to all the `<MODULE>`:
+
+| Option | Required | Description |
+|--------|:--------:|-------------|
+| `-h`, `--help`   | False | Displays an help message. |
+| `-D`             | False | Dynamic parameters. Override values defined in the configuration files. |
+
+And other `<OPTIONS>` specific for each `<MODULE>`:
+
+#### Cost
+
+| Option | Required | Description |
+|--------|:--------:|-------------|
+| `-s`, `--schema` | True  | Path to the input schema definition file. |
+| `-p`, `--plan`   | True  | Path to the input plan definition file. |
+| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
 
 #### Planner
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-h`, `--help`   | False | Displays an help message. |
 | `-s`, `--schema` | True  | Path to the input schema definition file. |
 | `-q`, `--query`  | True  | Path to the input query definition file. |
 | `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
 | `-v`, `--verbose` | False | Activates verbose mode. |
-| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
 
 #### Runtime
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-h`, `--help`   | False | Displays an help message. |
 | `-s`, `--schema` | True  | Path to the input schema definition file. |
 | `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
 | `-v`, `--verbose` | False | Activates verbose mode. |
-| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
 
 #### Reasoning
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-h`, `--help`   | False | Displays an help message. |
 | `-s`, `--schema` | True  | Path to the input schema definition file. |
-| `-q`, `--query`  | False | Path to the input query definition file.<br />**Either facts or a query is mandatory.** |
-| `-f`, `--facts`  | False | Path to the folder containing [RelationName].csv files containing data for the given relation.<br />**Either facts or a query is mandatory.** |
+| `-f`, `--facts`  | False | Path to the folder containing [RelationName].csv files containing data for the given relation. |
+| `-q`, `--query`  | False | Path to the input query definition file. |
 | `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
-| `-v`, `--verbose` | False | Activates verbose mode. |
-| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
+| `-v`, `--verbose`| False | Activates verbose mode. |
+
+> Note that you must include either facts or a query.
 
 #### Regression
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-h`, `--help`   | False | Displays an help message. |
 | `-i`, `--input`  | True  | Path to the regression test case directories. |
 | `-m`, `--mode`   | True  | Run the planner, the runtime or an end-to-end test. |
-| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
-
 
 
 ### Running via the GUI
