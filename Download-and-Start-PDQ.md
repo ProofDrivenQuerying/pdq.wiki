@@ -87,9 +87,9 @@ And the `<OPTIONS>` are specific for each `<MODULE>`:
 
 This is the initial screen of PDQ:
 
-[[Add screenshot]]
+![PDQ GUI](https://www.cs.ox.ac.uk/projects/pdq/Screenshot_PDQ.png)
 
 To make it appear, just double-click on the JAR file (if you have Java associated with JAR files, otherwise run it from command-line, [as explained above](#running-via-the-gui)).
 
-Then...
+Then follow [the video available in the PDQ webpage](https://www.cs.ox.ac.uk/projects/pdq#ui).
 
