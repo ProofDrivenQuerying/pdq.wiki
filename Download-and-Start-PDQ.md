@@ -55,10 +55,10 @@ java -jar PDQ_v.X.X.X_full.jar [<MODULE> <OPTIONS>]
 
 Where `<MODULE>` is one of:
 
-- `reasoning`
-  + To perform the chase
 - `planner`
   + To perform the planning
+- `reasoning`
+  + To perform the chase
 - `regression`
   + To perform the planning and/or running the plan
 - `plan-converter`
@@ -70,9 +70,9 @@ Where `<MODULE>` is one of:
 
 And the `<OPTIONS>` are specific for each `<MODULE>`:
 
-`reasoning`
-
 `planner`
+
+`reasoning`
 
 `regression`
 
@@ -85,11 +85,11 @@ And the `<OPTIONS>` are specific for each `<MODULE>`:
 
 ### Running via the GUI
 
-This is the initial screen of PDQ:
+This is the initial screen of **PDQ**:
 
 ![PDQ GUI](https://www.cs.ox.ac.uk/projects/pdq/Screenshot_PDQ.png)
 
 To make it appear, just double-click on the JAR file (if you have Java associated with JAR files, otherwise run it from command-line, [as explained above](#running-via-the-gui)).
 
-Then follow [the video available in the PDQ webpage](https://www.cs.ox.ac.uk/projects/pdq#ui).
+Then follow [the video available in the **PDQ** webpage](https://www.cs.ox.ac.uk/projects/pdq#ui).
 
