@@ -63,12 +63,6 @@ Where `<MODULE>` is one of:
   + To perform the planning and/or run the plan
 - `reasoning`
   + To perform the chase
-- `plan-converter`
-  + Utility to convert the plan
-- `schema-converter`
-  + Utility to convert the schema
-- `case-generator`
-  + Utility to generate cases
 
 And the `<OPTIONS>` are specific for each `<MODULE>`:
 
@@ -114,11 +108,6 @@ And the `<OPTIONS>` are specific for each `<MODULE>`:
 | `-m`, `--mode`   | True  | Run the planner, the runtime or an end-to-end test. |
 | `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
 
-#### Plan converter
-
-#### Schema converter
-
-#### Case generator
 
 
 ### Running via the GUI
