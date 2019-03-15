@@ -57,10 +57,12 @@ Where `<MODULE>` is one of:
 
 - `planner`
   + To perform the planning
+- `runtime`
+  + To run the plan
+- `regression`
+  + To perform the planning and/or run the plan
 - `reasoning`
   + To perform the chase
-- `regression`
-  + To perform the planning and/or running the plan
 - `plan-converter`
   + Utility to convert the plan
 - `schema-converter`
@@ -70,17 +72,53 @@ Where `<MODULE>` is one of:
 
 And the `<OPTIONS>` are specific for each `<MODULE>`:
 
-`planner`
+#### Planner
 
-`reasoning`
+| Option | Required | Description |
+|--------|:--------:|-------------|
+| `-h`, `--help`   | False | Displays an help message. |
+| `-s`, `--schema` | True  | Path to the input schema definition file. |
+| `-q`, `--query`  | True  | Path to the input query definition file. |
+| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
+| `-v`, `--verbose` | False | Activates verbose mode. |
+| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
 
-`regression`
+#### Runtime
 
-`plan-converter`
+| Option | Required | Description |
+|--------|:--------:|-------------|
+| `-h`, `--help`   | False | Displays an help message. |
+| `-s`, `--schema` | True  | Path to the input schema definition file. |
+| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
+| `-v`, `--verbose` | False | Activates verbose mode. |
+| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
 
-`schema-converter`
+#### Reasoning
 
-`case-generator`
+| Option | Required | Description |
+|--------|:--------:|-------------|
+| `-h`, `--help`   | False | Displays an help message. |
+| `-s`, `--schema` | True  | Path to the input schema definition file. |
+| `-q`, `--query`  | False | Path to the input query definition file.<br />**Either facts or a query is mandatory.** |
+| `-f`, `--facts`  | False | Path to the folder containing [RelationName].csv files containing data for the given relation.<br />**Either facts or a query is mandatory.** |
+| `-c`, `--config` | False | Directory where to look for configuration files (default is the current directory). |
+| `-v`, `--verbose` | False | Activates verbose mode. |
+| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
+
+#### Regression
+
+| Option | Required | Description |
+|--------|:--------:|-------------|
+| `-h`, `--help`   | False | Displays an help message. |
+| `-i`, `--input`  | True  | Path to the regression test case directories. |
+| `-m`, `--mode`   | True  | Run the planner, the runtime or an end-to-end test. |
+| `-D` | False | Dynamic parameters. Override values defined in the configuration files. |
+
+#### Plan converter
+
+#### Schema converter
+
+#### Case generator
 
 
 ### Running via the GUI
