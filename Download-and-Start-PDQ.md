@@ -71,7 +71,7 @@ There are `<OPTIONS>` common to all the `<MODULE>`:
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-h`<br />`--help` | False | Displays an help message. |
+| `-h`<br />`--help` | False | Displays an help message.<br />(list all parameters available to a given `<MODULE>`) |
 | `-D`             | False | Dynamic parameters. Override values defined in the configuration files. |
 
 And other `<OPTIONS>` specific for each `<MODULE>`:
