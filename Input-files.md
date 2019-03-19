@@ -1,29 +1,22 @@
-There are two primary ways to use PDQ: from the GUI (currently restricted in functionality to ????) and from the command line using a configuration file. This section details the latter.
+This guide explains the format of the input files of **PDQ**.
 
 ## File structures
+
 PDQ's executables are run with two types of files: 
-  - [parameter files](#parameter-files), which comes as JAVA properties (key=value) files, for controlling the programs behaviour.
-  - [input files](#input-files), which typically come in XML and include schemas, query (and optionally plans, data sources metadata)
+  - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the programs behaviour.
+  - [input files](#input-files), which typically come in _XML_ and include **schemas**, **query** (and optionally **plans** and **data sources metadata**)
 
 ## Parameter files
 Each project comes with its own `pdq-<project>.properties` files, read when the program starts up, and which contains project-specific information. 
-The default location of the file is the execution directory, but an alternate location can be pass through command line to *override* the default:
-
-    java /path/to/jar [-c|--config] /path/to/parameter/file
+The default location of the file is the execution directory, but an alternate location can be pass through command line to *override* the default (see [here](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ#running-via-command-line) for more details).
 
 Only one parameter file is read per execution, so it should contain parameters for the project being executed and all other projects that the project depends on. For instance, running the planner project independently, the properties file may include parameters specific to `common`, `cost` and `reasoning`, which `planner` depends on.
 
-To list all parameters available to a given project, use the following command line:
-
-    java /path/to/jar [-h|--help]
-
-
-Individual parameters may also be overridden from command line directly, from command line. For example,
-
-    java /path/to/jar -c /path/to/parameter/file -Dtimeout=10000
-
+Individual parameters may also be overridden from command line directly using the option `-D`. For example,
+```
+java -jar PDQ_v.X.X.X_full.jar <MODULE> -c /path/to/parameter/file -Dtimeout=10000
+```
 will force the time to be 10 seconds, whichever value was specified in the given parameter file.
-
 
 ## Input files
 Actual input to PDQ typically comes in XML files. A `schema` file is *always* required, while a `query` or `plan` file may also be required depending on whether the `planner` or the `runtime` is used, respectively.
@@ -57,7 +50,7 @@ The optional `source` attribute is used to link the relation to an existing one 
 The `attribute` list assigns named and typed attributes to the relation. It is *mutually exclusive* with the `source` attribute, i.e. if the relation is obtained from an external source, the `attribute` are already specified there. Currently, type must be specified as canonical java type names.
 The `access-method` list details which access methods will be available to the relation.
 
-An `access-method` may have one of three types: FREE, BOOLEAN and LIMITED, denoting respectively whether none, all or a subset of the relation's attributes must be bound to perform an access. In the latter case, the position are required inputs must also be specified.
+An `access-method` may have one of three types: `FREE`, `BOOLEAN` and `LIMITED`, denoting respectively whether none, all or a subset of the relation's attributes must be bound to perform an access. In the latter case, the position are required inputs must also be specified.
 If the list is empty, the relation will deemed inaccessible. 
 Other notable peculiarities of `access-method` configuration include:
   - it is possible to create *multiple access methods* under different names
@@ -81,7 +74,7 @@ Where the `name` is chosen freely and is meant to refers to the data source in t
 
 The `discoverer` attributes points to the PDQ's class that will be used to analyse the data source and extract relevant information from it (relations, attributes, indices, constraints, views, etc.) Currently, there are two such discovered implements: `MySQLSchemaDiscoverer` and `PostgresqlSchemaDiscoverer`.
 
-The remaining attributes defined the typically information required for establishing a JDBC connection. Note that the driver **must** be on the classpath.
+The remaining attributes defined the typically information required for establishing a JDBC connection. Note that the driver **must** be on the _classpath_.
 
 ##### Web services
 For web-service-based relations, the configuration is as follows:
