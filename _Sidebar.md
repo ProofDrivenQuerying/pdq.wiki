@@ -3,7 +3,7 @@
 ### [User Guides](https://github.com/michaelbenedikt/pdq/wiki/User-Guides)
   - [PDQ sub-projects](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects)
   - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
-  - [Command-line configuration files](https://github.com/michaelbenedikt/pdq/wiki/PDQ-setup)
+  - [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files)
 
 ### [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
@@ -16,4 +16,3 @@
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
   - [Running regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-PDQ-and-regression-tests)
-  - [Utilities](https://github.com/michaelbenedikt/pdq/wiki/Utilities)
