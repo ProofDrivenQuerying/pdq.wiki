@@ -23,7 +23,38 @@ This allows for several applications in different contexts related to database s
 
 ## How does PDQ work?
 
-[[TO FILL]]
+Some references that explain the details of several aspects of **PDQ**:
+
+- _Generating Low-cost Plans From Proofs_ - Michael Benedikt, Balder ten Cate and Efthymia Tsamoura<br/>PODS 2014 
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](http://www.cs.ox.ac.uk/projects/pdq/share/access.pdf)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Draft of Long Version, to appear in ACM TODS](http://www.cs.ox.ac.uk/projects/pdq/share/tods.pdf)
+    * [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> its electronic appendix](http://www.cs.ox.ac.uk/projects/pdq/share/elecapp.pdf)
+- _PDQ: Proof-driven Query Answering over Web-based Data_ - Michael Benedikt, Julien Leblay and Efthymia Tsamoura<br/>VLDB 2014 (demo)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](http://www.cs.ox.ac.uk/projects/pdq/share/p1029-benedikt.pdf)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+- _Querying with Access Patterns and Integrity Constraints_ -  Michael Benedikt, Julien Leblay and Efthymia Tsamoura<br/>VLDB 2015
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](http://www.cs.ox.ac.uk/projects/pdq/nshare/p549-benedikt.pdf)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+  + see also our [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/beaker.svg"/> experiments sites](http://www.cs.ox.ac.uk/projects/pdq/experiments)
+- _Interpolation with decidable fixpoint logics_ - Michael Benedikt, Balder ten Cate, and Michael Vanden Boom<br/>ICALP 2015 
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](https://www.cs.ox.ac.uk/people/michael.vandenboom/papers/LICS15-gnfpi-long.pdf)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides](https://www.cs.ox.ac.uk/people/michael.vandenboom/slides/LICS15-gnfpi-slides.pdf)
+- _Generating Plans from Proofs: The Interpolation-based Approach to Query Reformulation_ -  Michael Benedikt, Julien Leblay, Efthymia Tsamoura, and Balder ten Cate<br/>Book Published By Morgan Claypool 
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](http://www.morganclaypool.com/doi/10.2200/S00703ED1V01Y201602DTM043)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+- _Biological Web Services: Integration, Optimization, and Reasoning_ -  Michael Benedikt, Rodrigo Lopez-Serrano, and Efthymia Tsamoura<br/>IJCAI BAI 2016 
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](http://ceur-ws.org/Vol-1718/paper3.pdf)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+- _Reformulating Queries: Theory and Practice_ - Michael Benedikt, Egor Kostylev, Fabio Mogavero, and Efthymia Tsamoura<br/>IJCAI 2017 
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](https://ora.ox.ac.uk/objects/uuid:caac70b1-220f-4c82-b29e-1ea8f960c7c2)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+- _Characterizing Definability in Decidable Fixpoint Logics_ - Michael Benedikt and Pierre Bourhis and Michael Vanden Boom<br/>ICALP 2017 
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper]()
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+- _When Can We Answer Queries Using Result-bounded Data Interfaces_ - Antoine Amarilli and Michael Benedikt<br/>PODS 2018
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](https://arxiv.org/pdf/1706.07936.pdf)
+  + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
 
 ## Navigation
 
