@@ -208,30 +208,6 @@ Schema files have the following structure (brackets denote optional elements/att
 
 Each top-level block is self-explanatory, however note that `<sources>`, which defines where to find the data associated with each relation, is **optional**. Not providing any data sources has the effect of defining the relation purely in-memory, e.g. for data-oblivious planning purpose or to load data dynamically from the program itself.
 
-#### Relations
-Each relation is defined as follows:
-
-	<relation name="R" [source="src1"]>
-	[	<attribute name="a" type="java.lang.Integer" />
-		<attribute name="b" type="java.lang.String" />  ]
-	[	<access-method name="mt1" [type="FREE" [cost="10"]] />
-		<access-method name="mt2" [type="LIMITED" inputs="1"]  />
-		<access-method name="mt3" [type="BOOLEAN"]  />  ]
-	</relation>
-
-Typically, the relation has a name, a list of attributes and a list of access methods.
-
-The optional `source` attribute is used to link the relation to an existing one provided in an external data source file (e.g. an RDBMS table or web service). 
-
-The `attribute` list assigns named and typed attributes to the relation. It is *mutually exclusive* with the `source` attribute, i.e. if the relation is obtained from an external source, the `attribute` are already specified there. Currently, type must be specified as canonical java type names.
-The `access-method` list details which access methods will be available to the relation.
-
-An `access-method` may have one of three types: `FREE`, `BOOLEAN` and `LIMITED`, denoting respectively whether none, all or a subset of the relation's attributes must be bound to perform an access. In the latter case, the position are required inputs must also be specified.
-If the list is empty, the relation will deemed inaccessible. 
-Other notable peculiarities of `access-method` configuration include:
-  - it is possible to create *multiple access methods* under different names
-  - an optional `cost` attribute can provided, its semantics depends on which *cost model* is used
-  - in case the `source` attribute is specified, *only the name* of an `access-method` needs to be specified, referring to the access method defined in external sources.
 
 #### Data sources
 The `sources` block introducing the `schema` may contain an unbound list of external data sources.
@@ -308,6 +284,33 @@ The ability to specify multiple sources in a single schema file give the ability
 			</relation>
 		</relations>
 	</schema>
+
+
+
+#### Relations
+Each relation is defined as follows:
+
+	<relation name="R" [source="src1"]>
+	[	<attribute name="a" type="java.lang.Integer" />
+		<attribute name="b" type="java.lang.String" />  ]
+	[	<access-method name="mt1" [type="FREE" [cost="10"]] />
+		<access-method name="mt2" [type="LIMITED" inputs="1"]  />
+		<access-method name="mt3" [type="BOOLEAN"]  />  ]
+	</relation>
+
+Typically, the relation has a name, a list of attributes and a list of access methods.
+
+The optional `source` attribute is used to link the relation to an existing one provided in an external data source file (e.g. an RDBMS table or web service). 
+
+The `attribute` list assigns named and typed attributes to the relation. It is *mutually exclusive* with the `source` attribute, i.e. if the relation is obtained from an external source, the `attribute` are already specified there. Currently, type must be specified as canonical java type names.
+The `access-method` list details which access methods will be available to the relation.
+
+An `access-method` may have one of three types: `FREE`, `BOOLEAN` and `LIMITED`, denoting respectively whether none, all or a subset of the relation's attributes must be bound to perform an access. In the latter case, the position are required inputs must also be specified.
+If the list is empty, the relation will deemed inaccessible. 
+Other notable peculiarities of `access-method` configuration include:
+  - it is possible to create *multiple access methods* under different names
+  - an optional `cost` attribute can provided, its semantics depends on which *cost model* is used
+  - in case the `source` attribute is specified, *only the name* of an `access-method` needs to be specified, referring to the access method defined in external sources.
 
 
 
