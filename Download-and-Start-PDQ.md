@@ -1,10 +1,10 @@
 This guide explains step-by-step how to download and run **PDQ**.
 
-First of all, remember that **PDQ** is composed by 8 sub-projects that can be used independently:
+First of all, remember that **PDQ** is composed of 8 sub-projects that can be used independently:
 
-- `common`
+- `common` (only as library)
 - `cost`
-- `datasources`
+- `datasources` (only as library)
 - `gui`
 - `planner`
 - `reasoning`
@@ -18,12 +18,12 @@ First of all, remember that **PDQ** is composed by 8 sub-projects that can be us
 
 Go to [our Releases page on GitHub](https://github.com/michaelbenedikt/pdq/releases) and download the JAR file.
 
-You can choose to download the full project (`PDQ_v.X.X.X_full.jar`) or just one (or more) of the sub-projects (`PDQ_v.X.X.X_common.jar`, `PDQ_v.X.X.X_cost.jar`, `PDQ_v.X.X.X_datasources.jar`, `PDQ_v.X.X.X_gui.jar`, `PDQ_v.X.X.X_planner.jar`, `PDQ_v.X.X.X_reasoning.jar`, `PDQ_v.X.X.X_regression.jar`, `PDQ_v.X.X.X_runtime.jar`).
+You can choose downloading the full project (`PDQ_v.X.X.X_full.jar`) or just one (or more) of the sub-projects (`PDQ_v.X.X.X_common.jar`, `PDQ_v.X.X.X_cost.jar`, `PDQ_v.X.X.X_datasources.jar`, `PDQ_v.X.X.X_gui.jar`, `PDQ_v.X.X.X_planner.jar`, `PDQ_v.X.X.X_reasoning.jar`, `PDQ_v.X.X.X_regression.jar`, `PDQ_v.X.X.X_runtime.jar`).
 
 And they can even be used as libraries!
 
 > Note that we recommend to download the full project (`PDQ_v.X.X.X_full.jar`).  
-> Note that the JARs of the sub-projects overlap (for instance `runtime` contains also `common` and `datasources` since it depends from them)
+> Note that the JARs of the sub-projects overlap (for instance `runtime` contains also `common` and `datasources` since it depends on them)
 
 
 ## Installing
@@ -71,7 +71,7 @@ There are `<OPTIONS>` common to all the `<MODULE>`:
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
-| `-h`<br />`--help` | False | Displays an help message.<br />(list all parameters available to a given `<MODULE>`) |
+| `-h`<br />`--help` | False | Displays a help message.<br />(list all parameters available to a given `<MODULE>`) |
 | `-D`             | False | Dynamic parameters. Override values defined in the configuration files. |
 
 And other `<OPTIONS>` specific for each `<MODULE>`:
@@ -120,7 +120,7 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 | `-i`<br />`--input`  | True  | Path to the regression test case directories. |
 | `-m`<br />`--mode`   | True  | Run the `planner`, the `runtime` or an end-to-end test. |
 
-The format of the files mentioned above, is described in [a dedicated page](https://github.com/michaelbenedikt/pdq/wiki/Input-files).
+The format of the files mentioned above is described in [a dedicated page](https://github.com/michaelbenedikt/pdq/wiki/Input-files).
 
 
 ### Running via the GUI
