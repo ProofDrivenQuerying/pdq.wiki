@@ -10,6 +10,7 @@
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
   - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
+  - [GitHub](https://github.com/michaelbenedikt/pdq/wiki/GitHub)
 
 ### [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
   - [Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
