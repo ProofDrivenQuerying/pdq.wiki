@@ -99,6 +99,8 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 |--------|:--------:|-------------|
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-c`<br />`--config` | False | Directory where to look for configuration files.<br />(default is the current directory) |
+| `-p`<br />`--plan` | True  | The plan (in XML) to execute. |
+| `-a`<br />`--accesses` | True  | Directory where to look for executable access method descriptor XML files. |
 | `-v`<br />`--verbose` | False | Activates verbose mode. |
 
 #### Reasoning
