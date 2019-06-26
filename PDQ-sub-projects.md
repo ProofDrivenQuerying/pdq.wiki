@@ -11,7 +11,7 @@
  - the `runtime` takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
  - the `reasoning` has two modalities:
     + takes as input a **schema** and some **facts** and produces as output the **chase** of the input program and data
-    + takes as input a **schema** and a **query** and produces as output **if the query can be answered or not**
+    + takes as input a **schema** and a **query** and produces as output **the certain answers of the query**
  - the `regression` takes as input a **folder** and a **command** (_planner_, _runtime_ or _end-to-end_), executes the specific **command** and produces as output the specific output of the **command**
  - the `gui` runs the **PDQ** _Graphical User Interface_
 
