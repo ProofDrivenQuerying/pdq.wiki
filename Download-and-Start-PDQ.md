@@ -1,15 +1,6 @@
 This guide explains step-by-step how to download and run **PDQ**.
 
-First of all, remember that **PDQ** is composed of 8 sub-projects that can be used independently:
-
-- `common` (only as library)
-- `cost`
-- `datasources` (only as library)
-- `gui`
-- `planner`
-- `reasoning`
-- `regression`
-- `runtime`
+First of all, remember that **PDQ** is composed of [8 sub-projects that can be used independently](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects).
 
 
 ## Downloading
@@ -74,6 +65,13 @@ There are `<OPTIONS>` common to all the `<MODULE>`:
 | `-h`<br />`--help` | False | Displays a help message.<br />(list all parameters available to a given `<MODULE>`) |
 | `-D`             | False | Dynamic parameters. Override values defined in the configuration files. |
 
+There are `<OPTIONS>` common to all the `<MODULE>` except `regression`:
+
+| Option | Required | Description |
+|--------|:--------:|-------------|
+| `-c`<br />`--config` | False | Directory where to look for configuration files.<br />(default is the current directory) |
+| `-v`<br />`--verbose` | False | Activates verbose mode. |
+
 And other `<OPTIONS>` specific for each `<MODULE>`:
 
 #### Cost
@@ -82,7 +80,6 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 |--------|:--------:|-------------|
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-p`<br />`--plan`   | True  | Path to the input plan definition file. |
-| `-c`<br />`--config` | False | Directory where to look for configuration files.<br />(default is the current directory) |
 
 #### Planner
 
@@ -90,18 +87,14 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 |--------|:--------:|-------------|
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-q`<br />`--query`  | True  | Path to the input query definition file. |
-| `-c`<br />`--config` | False | Directory where to look for configuration files.<br />(default is the current directory) |
-| `-v`<br />`--verbose` | False | Activates verbose mode. |
 
 #### Runtime
 
 | Option | Required | Description |
 |--------|:--------:|-------------|
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
-| `-c`<br />`--config` | False | Directory where to look for configuration files.<br />(default is the current directory) |
 | `-p`<br />`--plan` | True  | The plan (in XML) to execute. |
 | `-a`<br />`--accesses` | True  | Directory where to look for executable access method descriptor XML files. |
-| `-v`<br />`--verbose` | False | Activates verbose mode. |
 
 #### Reasoning
 
@@ -110,8 +103,6 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-f`<br />`--facts`  | False | Path to the folder containing files with data for the given relation.<br />(the files must be named "[RelationName].csv") |
 | `-q`<br />`--query`  | False | Path to the input query definition file. |
-| `-c`<br />`--config` | False | Directory where to look for configuration files.<br />(default is the current directory) |
-| `-v`<br />`--verbose`| False | Activates verbose mode. |
 
 > Note that you must include either facts or a query.
 
