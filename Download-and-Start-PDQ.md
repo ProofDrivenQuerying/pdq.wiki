@@ -1,4 +1,4 @@
-This guide explains step-by-step how to download and run **PDQ**.
+<! -- This guide explains step-by-step how to download and run **PDQ**. -->
 
 First of all, remember that **PDQ** is composed of [8 sub-projects that can be used independently](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects).
 
