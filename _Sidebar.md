@@ -1,19 +1,19 @@
 ### [Home](https://github.com/michaelbenedikt/pdq/wiki)
 
-### [User Guides](https://github.com/michaelbenedikt/pdq/wiki/User-Guides)
+### 💻 [User Guides](https://github.com/michaelbenedikt/pdq/wiki/User-Guides)
   - [PDQ sub-projects](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects)
   - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
   - [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files)
   - [Output files](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
 
-### [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
+### 📃 [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
   - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
   - [GitHub](https://github.com/michaelbenedikt/pdq/wiki/GitHub)
 
-### [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
+### 👩‍💻 [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
   - [Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
