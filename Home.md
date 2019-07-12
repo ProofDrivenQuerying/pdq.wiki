@@ -5,11 +5,11 @@
  - [What is **PDQ** for?](#what-is-pdq-for)
  - [How does **PDQ** work?](#how-does-pdq-work)
 
-## What is PDQ?
+## What is **PDQ**?
 
 **PDQ (Proof-Driven Querying)** is a platform for generating _query plans_ over semantically-interconnected data sources with diverse access interfaces.
 
-## What is PDQ for?
+## What is **PDQ** for?
 
 **PDQ** unifies a number of application scenarios involving such data sources.
 
@@ -21,9 +21,26 @@ For example, **PDQ** can provide a solution for querying data available through 
 Moreover, **PDQ** can also perform the chase algorithm on arbitrary dependencies.
 This allows for several applications in different contexts related to database systems.
 
-## How does PDQ work?
+## How does **PDQ** work?
 
-Some references that explain the details of several aspects of **PDQ**:
+**PDQ** takes as inputa schema `S` that consists of relation descriptions (attributes and data types) and integrity constraints that are GTGDs or have terminating chase.
+Relations are endowed with _access methods_, each of which associates a relation with a set of required input attributes. Relations and access methods are assumed to carry cost information, such as selectivity and per-tuple access cost.
+The second input is a Select-Project-Join query `Q` (as in most prior work on view querying, we assume set semantics).
+Other inputs to **PDQ** include parameters to our search strategies and heuristics.
+
+The first step of the planning phase is to _augment_ the input schema `S` with new relations and with rules that tell how these new relations are related to the original ones.
+For each relation `R` in the original schema `S`, we have a relation `InferredAccR` that informally denotes all tuples which can be inferred to be in `R` using access methods and constraints. We also have a relation `accessible(x)` which holds all values that can be retrieved via accesses.
+In addition to the new relations, our augmented schema will have new integrity constraints, which we refer to as "accessibility axioms", that capture the informal semantics of relations of the form `InferredAccR`, and the relation `accessible`.
+
+A proof is a sequence of facts produced by firing either integrity constraint rules or accessibility axioms.
+The sequence of facts in the proof will be needed to determine whether a proof is successful and, if it is not yet successful, to determine what new rules could be applied to extend it.
+**PDQ**'s _proof-to-plan_ algorithm is in charge of producing a plan from a proof.
+This is achieved by looking at the sequence of accessibility axiom rule firings (and corresponding set of facts) that are contained in the proof.
+The full set of possible proofs forms a tree.
+_Proof search_ proceeds by exploring this tree, expanding one branch at a time. As a branch is expanded, the proof is checked to see if it is successful, a plan is generated from the proof and the cost of the plan is computed.
+The exploration of a branch stops when a successful proof is found or when the cost of the associated plans is too high. For a tree node that corresponds to a not-yet-successful proof, the accessibility axioms that can still be fired represent _candidates_ for extending the tree.
+
+For more details, here are some references that explain the details of several aspects of **PDQ**:
 
 - _Generating Low-cost Plans From Proofs_ - Michael Benedikt, Balder ten Cate and Efthymia Tsamoura<br/>PODS 2014 
   + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](http://www.cs.ox.ac.uk/projects/pdq/share/access.pdf)
