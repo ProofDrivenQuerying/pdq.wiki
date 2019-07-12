@@ -95,6 +95,7 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-p`<br />`--plan` | True  | The plan (in XML) to execute. |
 | `-a`<br />`--accesses` | True  | Directory where to look for executable access method descriptor XML files. |
+| `-o`<br />`--output` | False | Path to the output CSV file. |
 
 #### Reasoning
 
