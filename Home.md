@@ -11,21 +11,22 @@
 
 ## What is **PDQ** for?
 
-**PDQ** unifies a number of application scenarios involving such data sources.
+**PDQ** unifies a number of application scenarios involving querying in the presence of semantic information,
+where the semantic information can be integrity constraints on the data, or information about the relationship of stored data to accessible data.
 
+One application of **PDQ** is to a class of **plan synthesis** problems.
 For example, **PDQ** can provide a solution for querying data available through _Web-based APIs_. For a given query there may be many Web-based sources which can be used to answer it, with the sources overlapping in their vocabularies, and differing in their access restrictions (required arguments) and cost. **PDQ** can determine if the query can be answered using the data sources, and if so can generate the _optimal plan_.
 
-**PDQ** can also be applied to more traditional database scenarios, such as optimization of constraints in relational databases in the presence of integrity constraints and query optimization using materialized views.
+**PDQ** can also be applied to more traditional database planning scenarios, such as optimization of constraints in relational databases in the presence of integrity constraints and query optimization using materialized views.
 **PDQ** works by generating query plans from proofs that a query is answerable. The **PDQ** planner performs optimization via exploring a space of proofs, with each proof corresponding to a different plan.
 
-Moreover, **PDQ** can also perform the chase algorithm on arbitrary dependencies.
-This allows for several applications in different contexts related to database systems.
+The scenarios above require reasoning with queries and constraints. Included in  **PDQ** is a module for deriving logical consequences of a database under a set of integrity constraints, where the constraints take the form of logical formulas known as dependencies. This module can be used stand-alone, allowing **PDQ** to be utilized to solve other problems involving reasoning with dependencies, such as data exchange.
 
 ## How does **PDQ** work?
 
-**PDQ** takes as inputa schema `S` that consists of relation descriptions (attributes and data types) and integrity constraints that are GTGDs or have terminating chase.
+PDQ's planning module takes as input a schema `S` that consists of relation descriptions (attributes and data types) and integrity constraints that are dependencies.
 Relations are endowed with _access methods_, each of which associates a relation with a set of required input attributes. Relations and access methods are assumed to carry cost information, such as selectivity and per-tuple access cost.
-The second input is a Select-Project-Join query `Q` (as in most prior work on view querying, we assume set semantics).
+The second input is a Select-Project-Join query `Q`.
 Other inputs to **PDQ** include parameters to our search strategies and heuristics.
 
 The first step of the planning phase is to _augment_ the input schema `S` with new relations and with rules that tell how these new relations are related to the original ones.
