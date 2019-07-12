@@ -4,6 +4,7 @@
   - [PDQ sub-projects](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects)
   - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
   - [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files)
+  - [Output files](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
 
 ### [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
