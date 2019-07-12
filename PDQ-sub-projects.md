@@ -17,15 +17,16 @@
 
 ## ![Common](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg) Common
 
-[...]
+The `common` sub-project features the packages and classes used across the whole application.
+It features high-level interfaces and basic code for handling, FOL formulas, relation algebra, etc.
 
 ## ![Cost](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/dashboard.svg) Cost
 
-[...]
+The `cost` sub-project features the packages and classes for plan cost estimation
 
 ## ![Datasources](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/database.svg) Datasources
 
-[...]
+The `datasources` sub-project features the web services and dbms connector libraries.
 
 ## ![GUI](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg) GUI 
 
@@ -33,17 +34,19 @@
 
 ## ![Planner](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/list-ordered.svg) Planner 
 
-[...]
+The `planner` sub-project features classes and algorithm for planning purposes.
+Among other, the project currently hosts two families of planning algorithms, named linear and DAG planners respectively.
+This projects also contains reasoning and cost estimation-related code, although these may be moved to a separate project later on.
 
 ## ![Reasoning](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/light-bulb.svg) Reasoning 
 
-[...]
+The `reasoning` sub-project features classes and algorithm for reasoning purposes.
+Currently, the only implemented reasoning algorithm is the Chase.
 
 ## ![Regression](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/pulse.svg) Regression 
 
-[...]
+The `regression` sub-project features the packages and classes for detecting regressions in the code.
 
 ## ![Runtime](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/zap.svg) Runtime 
 
-[...]
-
+The `runtime` sub-project features packages and classes with runtime execution of queries and plans. This projects also contains schema and relation wrappers, to access underlying data sources such as RDBMSs and webservices.
