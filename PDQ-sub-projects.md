@@ -1,12 +1,12 @@
 **PDQ** is composed by 8 sub-projects:
 
-| &nbsp;&nbsp;&nbsp;&nbsp;[`common`](#common)&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`cost`](#cost)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [`datasources`](#datasources) | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`gui`](#gui)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;[`planner`](#planner)&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;[`reasoning`](#reasoning)&nbsp;&nbsp; | &nbsp;&nbsp;[`regression`](#regression)&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;[`runtime`](#runtime)&nbsp;&nbsp;&nbsp; |
+| &nbsp;&nbsp;&nbsp;&nbsp;[`common`](#-common)&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`cost`](#-cost)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [`datasources`](#-datasources) | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`gui`](#-gui)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;[`planner`](#-planner)&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;[`reasoning`](#-reasoning)&nbsp;&nbsp; | &nbsp;&nbsp;[`regression`](#-regression)&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;[`runtime`](#-runtime)&nbsp;&nbsp;&nbsp; |
 | :---------: | :---------: | :---------: | :---------: | :---------: | :---------: | :---------: | :---------: |
 | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg" width="100"/>](#common) | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/dashboard.svg" width="100"/>](#cost) | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/database.svg" width="100"/>](#datasources) | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg" width="100"/>](#gui) | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/list-ordered.svg" width="100"/>](#planner) | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/light-bulb.svg" width="100"/>](#reasoning) | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/pulse.svg" width="100"/>](#regression) | [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/zap.svg" width="100"/>](#runtime) |
 
 ### Overview
 
- - the `common` and the `datasources` can only be used as _libraries_
+ - the [`common`](#-common) and the `datasources` can only be used as _libraries_
  - the `planner` takes as input a **schema** and a **query** and produces as output a **plan**
  - the `runtime` takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
  - the `reasoning` has two modalities:
