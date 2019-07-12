@@ -6,14 +6,14 @@
 
 ### Overview
 
- - the [`common`](#-common) and the `datasources` can only be used as _libraries_
- - the `planner` takes as input a **schema** and a **query** and produces as output a **plan**
- - the `runtime` takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
- - the `reasoning` has two modalities:
+ - the [`common`](#-common) and the [`datasources`](#-datasources) can only be used as _libraries_
+ - the [`planner`](#-planner) takes as input a **schema** and a **query** and produces as output a **plan**
+ - the [`runtime`](#-runtime) takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
+ - the [`reasoning`](#-reasoning) has two modalities:
     + takes as input a **schema** and some **facts** and produces as output the **chase** of the input program and data
     + takes as input a **schema** and a **query** and produces as output **the certain answers of the query**
- - the `regression` takes as input a **folder** and a **command** (_planner_, _runtime_ or _end-to-end_), executes the specific **command** and produces as output the specific output of the **command**
- - the `gui` runs the **PDQ** _Graphical User Interface_
+ - the [`regression`](#-regression) takes as input a **folder** and a **command** (_planner_, _runtime_ or _end-to-end_), executes the specific **command** and produces as output the specific output of the **command**
+ - the [`gui`](#-gui) runs the **PDQ** _Graphical User Interface_
 
 ## ![Common](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg) Common
 
@@ -30,7 +30,7 @@ The `datasources` sub-project features the web services and dbms connector libra
 
 ## ![GUI](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg) GUI 
 
-[...]
+The `gui` sub-project contains the **PDQ** _Graphical User Interface_
 
 ## ![Planner](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/list-ordered.svg) Planner 
 
