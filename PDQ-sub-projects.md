@@ -18,7 +18,7 @@
 ## ![Common](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg) Common
 
 The `common` sub-project features the packages and classes used across the whole application.
-It features high-level interfaces and basic code for handling, FOL formulas, relation algebra, etc.
+It features high-level interfaces and basic code for handling FOL formulas, relation algebra, etc.
 
 ## ![Cost](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/dashboard.svg) Cost
 
@@ -49,4 +49,4 @@ The `regression` sub-project features the packages and classes for detecting reg
 
 ## ![Runtime](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/zap.svg) Runtime 
 
-The `runtime` sub-project features packages and classes with runtime execution of queries and plans. This projects also contains schema and relation wrappers, to access underlying data sources such as RDBMSs and webservices.
+The `runtime` sub-project features packages and classes with runtime execution of queries and plans. This project also contains schema and relation wrappers, to access underlying data sources such as RDBMSs and webservices.
