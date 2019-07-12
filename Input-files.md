@@ -8,7 +8,7 @@ PDQ's executables are run with two types of files:
 
 ## Parameter files
 Each project comes with its own `pdq-<project>.properties` files, read when the program starts up, and which contains project-specific information. 
-The default location of the file is the execution directory, but an alternate location can be pass through command line to *override* the default (see [here](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ#running-via-command-line) for more details).
+The default location of the file is the execution directory, but an alternate location can be passed through command line to *override* the default (see [here](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ#running-via-command-line) for more details).
 
 Only one parameter file is read per execution, so it should contain parameters for the project being executed and all other projects that the project depends on. For instance, running the planner project independently, the properties file may include parameters specific to `common`, `cost` and `reasoning`, which `planner` depends on.
 
@@ -16,7 +16,7 @@ Individual parameters may also be overridden from command line directly using th
 ```
 java -jar PDQ_v.X.X.X_full.jar <MODULE> -c /path/to/parameter/file -Dtimeout=10000
 ```
-will force the time to be 10 seconds, whichever value was specified in the given parameter file.
+will force the timeout to be 10 seconds, whichever value was specified in the given parameter file.
 
 ### Parameters values
 
