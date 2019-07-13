@@ -343,7 +343,7 @@ Note that `name` is optional for variables appearing only in the head or the bod
 
 
 ### Query
-The syntax for defining queries follows that of dependencies, expect the head, baring a name and no inner formula:
+The syntax for defining queries follows that of dependencies, except the head will just consist of a name and a sequence of variables:
 
 	<query>
 		<body>
