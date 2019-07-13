@@ -344,6 +344,7 @@ Note that `name` is optional for variables appearing only in the head or the bod
 
 ### Query
 The syntax for defining queries follows that of dependencies, except the head will just consist of a name and a sequence of variables:
+[Michael: what is <variable /> below?]
 
 	<query>
 		<body>
