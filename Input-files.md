@@ -339,12 +339,13 @@ Dependencies (currently purely conjunctive TGDs) are defined as follows:
 	</dependency>
 
 Note that `name` is optional for variables appearing only in the head or the body.
+**[Michael: I don't understand what it means when a variable in the body has no name]**
 
 
 
 ### Query
 The syntax for defining queries follows that of dependencies, except the head will just consist of a name and a sequence of variables:
-[Michael: what is <variable /> below?]
+**[Michael: what is the unnamed variable element in the second atom below?]**
 
 	<query>
 		<body>
