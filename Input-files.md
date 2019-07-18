@@ -219,7 +219,7 @@ A <relation> can also contain a list of **access method** elements, with each el
 optionally a string telling the input positions.
 
 
-Consider the following example schema:
+Consider the following example schema;
 
    <schema>
        <relations>
