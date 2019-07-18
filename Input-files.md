@@ -221,14 +221,14 @@ optionally a string telling the input positions.
 
 Consider the following example schema:
 
-<schema>
-    <relations>
-        <relation name="R">
+   <schema>
+       <relations>
+          <relation name="R">
             <attribute name="a" type="java.lang.Integer"/>
             <attribute name="b" type="java.lang.Integer"/>
             <attribute name="c" type="java.lang.Integer"/>
             <access-method name="m1"/>
-        </relation>
+          </relation>
         <relation name="S">
             <attribute name="b" type="java.lang.Integer"/>
             <attribute name="c" type="java.lang.Integer"/>
@@ -236,7 +236,7 @@ Consider the following example schema:
         </relation>
     </relations>
     <dependencies/>
-</schema>
+   </schema>
 
 It declares two relations, R with attributes a, b, and c, and S with attributes b and c.
 S has an access method m2 that takes as input position 0, which corresponds to attribute b.
