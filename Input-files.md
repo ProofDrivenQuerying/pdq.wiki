@@ -3,7 +3,7 @@ This guide explains the format of the input files of **PDQ**.
 ## File structures
 
 PDQ's executables are run with two types of files: 
-  - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the programs behaviour.
+  - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the program's behaviour.
   - [input files](#input-files), which typically come in _XML_ and include **schemas**, **query** (and optionally **plans** and **data sources metadata**)
 
 ## Parameter files
