@@ -195,122 +195,67 @@ The `reasoningType` can be one of:
 
 
 ## Input files
-Actual input to PDQ typically comes in XML files. A `schema` file is *always* required, while a `query` or `plan` file may also be required depending on whether the `planner` or the `runtime` is used, respectively.
+Description of inputs to PDQ  typically come in XML files, although in some cases an alternate
+text format is supported.
+
+ A `schema` file is *always* required for each PDQ subproject, while other files such as `query` or `plan` 
+ may also be required depending on the particular component. For example,  `planner` expects a query and a schema, outputting a plan, while `runtime` expects a plan and a schema, outputting data.
 
 ### Schema
-Schema files have the following structure (brackets denote optional elements/attributes):
+Schema files have the following structure;
 
     <schema>
-        [<sources>...</sources>]
         <relations>...</relations>
         <dependencies>...</dependencies>
     </schema>
 
-Each top-level block is self-explanatory, however note that `<sources>`, which defines where to find the data associated with each relation, is **optional**. Not providing any data sources has the effect of defining the relation purely in-memory, e.g. for data-oblivious planning purpose or to load data dynamically from the program itself.
+<relations> contain a sequence of elements that are either <relation> or <view> content.
+
+#### Relations and views
+<relation> contains a list of <attribute> elements, each listing an attribute name and type.
+The ordering of the attributes associates each attribute with a **position**, with the first
+attribute in the list associated with position 0.
+A <relation> can also contain a list of **access method** elements, with each element having a name and
+optionally a string telling the input positions.
 
 
-#### Data sources
-The `sources` block introducing the `schema` may contain an unbound list of external data sources.
-Two types are data sources are currently supported: **RDBMS** (over JDBC) and XML/JSON **web services**.
+Consider the following example schema:
 
-##### RDBMS
-The first kind is defined as follows:
+<schema>
+    <relations>
+        <relation name="R">
+            <attribute name="a" type="java.lang.Integer"/>
+            <attribute name="b" type="java.lang.Integer"/>
+            <attribute name="c" type="java.lang.Integer"/>
+            <access-method name="m1"/>
+        </relation>
+        <relation name="S">
+            <attribute name="b" type="java.lang.Integer"/>
+            <attribute name="c" type="java.lang.Integer"/>
+            <access-method name="m2" inputs="0"/>
+        </relation>
+    </relations>
+    <dependencies/>
+</schema>
 
-	<source name="src1"
-		discoverer="uk.ac.ox.cs.pdq.sql.MySQLSchemaDiscoverer"
-		driver="com.mysql.jdbc.Driver"
-		url="jdbc:mysql://localhost/" database="tpch_0001" username="root"
-		password="root" />
+It declares two relations, R with attributes a, b, and c, and S with attributes b and c.
+S has an access method m2 that takes as input position 0, which corresponds to attribute b.
+Informally, we can do use m2 to do a lookup on attribute S with a value for attribute b.
+Relation R has an access method m1 that requires no input -- thus invoking m1 will return the entire
+content of relation R.
+Note that these access method descriptions in the schema file are ``abstract'', in that they do not tell
+how the lookup is implemented. For planning purposes, the abstract description is all that is needed.
+For runtime purposes, we will require an additional data source description file that describes the ``concrete implementation'' of each access method.
 
-Where the `name` is chosen freely and is meant to refers to the data source in the relation definitions. 
 
-The `discoverer` attributes points to the PDQ's class that will be used to analyse the data source and extract relevant information from it (relations, attributes, indices, constraints, views, etc.) Currently, there are two such discovered implements: `MySQLSchemaDiscoverer` and `PostgresqlSchemaDiscoverer`.
-
-The remaining attributes defined the typically information required for establishing a JDBC connection. Note that the driver **must** be on the _classpath_.
-
-##### Web services
-For web-service-based relations, the configuration is as follows:
-
-	<source name="geonames" file="test/linear/demo/geonames-services.xml"
-		discoverer="uk.ac.ox.cs.pdq.services.ServiceReader" />
-
-where `file` is the relative path to some external web services definition.
-
-Web services definition files have their own syntax. A definition, importantly, provides a list of *services*, which are essentially `relations` with their attributes and access-methods defined as above.
-
-When a `schema` refers to a relation defined in a `services` file, it *imports* it by `name`, inheriting the relation's attributes and access method. The attributes list cannot be overridden, thus it does not need to be respecified in the `schema` file. However, the `schema` file can be used to only *expose a subset* of the available access method, possible overriding cost information on the way.
-
-For example, the following relations imports the `city` relation from the `geonames` web services:
-
-	<relation name="cities" source="geonames">
-		<!-- As defined in the service description file
-		<attribute name="id"  type="java.lang.Integer" />
-		<attribute name="name" type="java.lang.String"/>
-		<attribute name="country" type="java.lang.Integer"/>
-		-->
-		<access-method name="getById"/>
-		<access-method name="getByCountry"   cost="1000000" />
-		<!-- As defined in the service description file
-		<access-method type="LIMITED" name="getByName" inputs="2"   cost="1.0" />
-		<access-method type="LIMITED" name="getByNameCountry" inputs="2,3"   cost="1.0" />
-		 -->
-	</relation>
- 
-The attributes of the relation are actually defined in the external source definition, thus redundant and only left here, commented out for the sake of the explanation.
-
-The service comes with four access methods, however in this example, we only imported two of them by name, leaving the remaining comment out. This mean that PDQ will only "see" those two access methods when running.
-
-Additionally, we added an arbitrarily high cost to the second method, overriding which even cost information was provided by the external source.
-
-##### Schema composition
-The ability to specify multiple sources in a single schema file give the ability to *compose* schema with relation from various origins as well as virtual relation. For instance, the following schema definition puts together a relation from a local database, a remote web service and a virtual relation not bound to any source.
-
-	<schema>
-		<sources>
-			<source name="tpch"
-				discoverer="uk.ac.ox.cs.pdq.sql.MySQLSchemaDiscoverer"
-				driver="com.mysql.jdbc.Driver"
-				url="jdbc:mysql://localhost/" database="tpch_0001" username="root"
-				password="root" />
-			<source name="geonames" file="test/linear/demo/geonames-services.xml"
-				discoverer="uk.ac.ox.cs.pdq.services.ServiceReader" />
-		</sources>
-		<relations>
-			<relation name="customer" source="tpch"/>
-			<relation name="city" source="genonames"/>
-			<relation name="R" >
-				<attribute name="a" type="java.lang.Integer" />
-				<attribute name="b" type="java.lang.String" /> 
-			</relation>
-		</relations>
-	</schema>
+A view element is structured identically with a relation. The only difference between a view element
+and a relation is that a view element will have associated **view definition dependencies** in
+the <dependencies> list.
 
 
 
-#### Relations
-Each relation is defined as follows:
 
-	<relation name="R" [source="src1"]>
-	[	<attribute name="a" type="java.lang.Integer" />
-		<attribute name="b" type="java.lang.String" />  ]
-	[	<access-method name="mt1" [type="FREE" [cost="10"]] />
-		<access-method name="mt2" [type="LIMITED" inputs="1"]  />
-		<access-method name="mt3" [type="BOOLEAN"]  />  ]
-	</relation>
 
-Typically, the relation has a name, a list of attributes and a list of access methods.
-
-The optional `source` attribute is used to link the relation to an existing one provided in an external data source file (e.g. an RDBMS table or web service). 
-
-The `attribute` list assigns named and typed attributes to the relation. It is *mutually exclusive* with the `source` attribute, i.e. if the relation is obtained from an external source, the `attribute` are already specified there. Currently, type must be specified as canonical java type names.
-The `access-method` list details which access methods will be available to the relation.
-
-An `access-method` may have one of three types: `FREE`, `BOOLEAN` and `LIMITED`, denoting respectively whether none, all or a subset of the relation's attributes must be bound to perform an access. In the latter case, the position are required inputs must also be specified.
-If the list is empty, the relation will deemed inaccessible. 
-Other notable peculiarities of `access-method` configuration include:
-  - it is possible to create *multiple access methods* under different names
-  - an optional `cost` attribute can provided, its semantics depends on which *cost model* is used
-  - in case the `source` attribute is specified, *only the name* of an `access-method` needs to be specified, referring to the access method defined in external sources.
 
 
 
