@@ -221,7 +221,7 @@ optionally a string telling the input positions.
 
 Consider the following example schema;
 
-   <schema>
+>    <schema>
        <relations>
           <relation name="R">
             <attribute name="a" type="java.lang.Integer"/>
@@ -243,9 +243,9 @@ S has an access method m2 that takes as input position 0, which corresponds to a
 Informally, we can do use m2 to do a lookup on attribute S with a value for attribute b.
 Relation R has an access method m1 that requires no input -- thus invoking m1 will return the entire
 content of relation R.
-Note that these access method descriptions in the schema file are ``abstract'', in that they do not tell
+Note that these access method descriptions in the schema file are abstract, in that they do not tell
 how the lookup is implemented. For planning purposes, the abstract description is all that is needed.
-For runtime purposes, we will require an additional data source description file that describes the ``concrete implementation'' of each access method.
+For runtime purposes, we will require an additional data source description file that describes the `concrete implementation' of each access method.
 
 
 A view element is structured identically with a relation. The only difference between a view element
