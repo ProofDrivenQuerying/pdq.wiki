@@ -212,7 +212,7 @@ Schema files have the following structure;
 <relations> contain a sequence of elements that are either <relation> or <view> content.
 
 #### Relations 
-The <relations> element contains a list of <relation> and <view> elements. 
+The \<relations\> element contains a list of <relation> and <view> elements. 
 
 A \<relation\> element contains a list of <attribute> elements, each listing an attribute name and type.
 The ordering of the attributes associates each attribute with a **position**, with the first
