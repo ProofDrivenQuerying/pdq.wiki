@@ -214,10 +214,10 @@ Schema files have the following structure;
 #### Relations 
 The <relations> element contains a list of <relation> and <view> elements. 
 
-A <relation> element contains a list of <attribute> elements, each listing an attribute name and type.
+A \<relation\> element contains a list of <attribute> elements, each listing an attribute name and type.
 The ordering of the attributes associates each attribute with a **position**, with the first
 attribute in the list associated with position 0.
-A <relation> can also contain a list of **access method** elements, with each element having a name and
+A \<relation\> can also contain a list of **access method** elements, with each element having a name and
 optionally a string telling the input positions.
 
 
@@ -250,7 +250,7 @@ how the lookup is implemented. For planning purposes, the abstract description i
 For runtime purposes, we will require an additional data source description file that describes the `concrete implementation' of each access method.
 
 
-A <view> element is structured identically with a relation. The only difference between a view element
+A \<view\> element is structured identically with a relation. The only difference between a view element
 and a relation is that a view element will have associated **view definition dependencies** in
 the <dependencies> list.
 
