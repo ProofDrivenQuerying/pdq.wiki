@@ -211,8 +211,10 @@ Schema files have the following structure;
 
 <relations> contain a sequence of elements that are either <relation> or <view> content.
 
-#### Relations and views
-<relation> contains a list of <attribute> elements, each listing an attribute name and type.
+#### Relations 
+The <relations> element contains a list of <relation> and <view> elements. 
+
+A <relation> element contains a list of <attribute> elements, each listing an attribute name and type.
 The ordering of the attributes associates each attribute with a **position**, with the first
 attribute in the list associated with position 0.
 A <relation> can also contain a list of **access method** elements, with each element having a name and
@@ -248,7 +250,7 @@ how the lookup is implemented. For planning purposes, the abstract description i
 For runtime purposes, we will require an additional data source description file that describes the `concrete implementation' of each access method.
 
 
-A view element is structured identically with a relation. The only difference between a view element
+A <view> element is structured identically with a relation. The only difference between a view element
 and a relation is that a view element will have associated **view definition dependencies** in
 the <dependencies> list.
 
@@ -260,7 +262,52 @@ the <dependencies> list.
 
 
 #### Dependencies
-Dependencies (currently purely conjunctive TGDs) are defined as follows:
+Dependencies describe integrity constraints on the relations. 
+PDQ currently supports **Equality-Generating Dependencies (EGDs)** and
+**Tuple-generating Dependencies (TGDs)**.
+
+A TGD is a logical sentence of the form
+∀x1 ... xm [ A1(...) ∧ ... Aj(...) ➞ ∃ y1 ... yn (B1(...) ∧ ... Bj(...)]
+where each Ai and Bi is an **atom** (e.g. R(x1, x2, `joe') ).
+An example of a TGD is a referential constraint, saying that every entry in one relation
+matches a relation in another relation. For example if we have an Employee relation storing
+ids of employees and a WorksIn relation storing which employees work in which department, then
+
+∀ e n  [ Employee(e)  ➞ ∃ d WorksIn(e,d)] 
+
+is a TGD stating that every employee works in some department.
+The conjunction of atoms on the left side is called the **body** of the TGD, while the conjunction
+of atoms on the right hand side are called the **head** of the TGD.
+
+An EGD is a logical sentence of the form
+∀x1 ... xm [ A1(...) ∧ ... Aj(...) ➞ xi=xj
+where each Ai and Bi is an atom (e.g. R(x1, x2, `joe') ).
+An example of an EGD is a key constraint. For example, if we have an integrity constraint
+that every employee can only work in
+one department, we could express it as an EGD:
+
+∀e d [WorksIn(e, d) ∧ WorksIn(e, d') ➞ d=d']
+
+TGDs and EGDs are captured in XML in a straightforward way.
+For example, the TGD ∀ e n  [ Employee(e)  ➞ ∃ d WorksIn(e,d)] would be captured as:
+
+<dependency>
+		<body>
+			<atom name="Employee">
+				<variable name="e" />
+			</atom>
+		</body>
+		<head>
+			<atom name="WorksIn">
+				<variable name="e" />
+				<variable [name="d"]/>
+			</atom>
+		</head>
+	</dependency>
+
+As a convenience, we allow the name attribute to be omitted from a variable.
+This means that the variable is distinct from all other variables in the dependency.
+For example:
 
 	<dependency>
 		<body>
@@ -283,8 +330,11 @@ Dependencies (currently purely conjunctive TGDs) are defined as follows:
 		</head>
 	</dependency>
 
-Note that `name` is optional for variables appearing only in the head or the body.
-**[Michael: I don't understand what it means when a variable in the body has no name]**
+expresses the TGD:
+
+∀x y [R(x, y) ∧ S(z,1, y) ➞ S(y,2, z)]
+
+
 
 
 
