@@ -247,12 +247,12 @@ Relation R has an access method m1 that requires no input -- thus invoking m1 wi
 content of relation R.
 Note that these access method descriptions in the schema file are **abstract**, in that they do not tell
 how the lookup is implemented. For planning purposes, the abstract description is all that is needed.
-For runtime purposes, we will require an additional data source description file that describes the `concrete implementation' of each access method.
+For runtime purposes, we will require an additional data source description file that describes the 'concrete implementation' of each access method.
 
 
-A \<view\> element is structured identically with a relation. The only difference between a view element
+A \<view\> element is structured identically with a \<relation\>. The only difference between a view element
 and a relation is that a view element will have associated **view definition dependencies** in
-the <dependencies> list.
+the \<dependencies\> list.
 
 
 
@@ -325,17 +325,58 @@ For example:
 			<atom name="S">
 				<variable name="y" />
 				<constant type="java.lang.Integer" value="2"/>
-				<variable [name="z"]/>
+				<variable />
 			</atom>
 		</head>
 	</dependency>
 
 expresses the TGD:
 
-∀x y [R(x, y) ∧ S(z,1, y) ➞ S(y,2, z)]
+∀x y [R(x, y) ∧ S(z,1, y) ➞ ∃ z S(y,2, z)]
 
 
+Every \<view\> element declared in the \<relations\> content of the schema should have two dependencies
+corresponding to the view definition. For example, suppose the \<relations\> element contains:
 
+> 
+          <view name="ProjectR">
+            <attribute name="a" type="java.lang.Integer"/>
+            <attribute name="b" type="java.lang.Integer"/> 
+          <view>
+       
+and suppose we intend for ProjectR to be a view representing the projection of relation R on attributes a and b.
+Then we should have dependencies
+
+       <dependency>
+		<body>
+		<atom name="R">
+				<variable name="a" />
+				<variable name="b" />
+                                <variable name="c" />
+			</atom>
+		</body>
+		<head>
+			<atom name="ProjectR">
+				<variable name="a" />
+ 				<variable name="b" />
+ 			</atom>
+		</head>
+ 	</dependency>
+         <dependency>
+		<body>
+ 			<atom name="ProjectR">
+				<variable name="a" />
+				<variable name="b" />
+ 			</atom>
+		</body>
+ 		<head>
+			<atom name="R">
+				<variable name="a" />
+ 				<variable name="b" />
+                                 <variable name="c" />
+			</atom>
+		</head>
+ 	</dependency> 
 
 
 ### Query
