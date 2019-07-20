@@ -288,7 +288,8 @@ one department, we could express it as an EGD:
 
 ∀e d [WorksIn(e, d) ∧ WorksIn(e, d') ➞ d=d']
 
-TGDs and EGDs are captured in XML in a straightforward way.
+TGDs and EGDs are captured in XML in a straightforward way: we just list the body
+and the head, since the quantifiers and connectives can be inferred from these.
 For example, the TGD ∀ e n  [ Employee(e)  ➞ ∃ d WorksIn(e,d)] would be captured as:
 
 <dependency>
@@ -300,7 +301,7 @@ For example, the TGD ∀ e n  [ Employee(e)  ➞ ∃ d WorksIn(e,d)] would be ca
 		<head>
 			<atom name="WorksIn">
 				<variable name="e" />
-				<variable [name="d"]/>
+				<variable name="d" />
 			</atom>
 		</head>
 	</dependency>
@@ -332,7 +333,7 @@ For example:
 
 expresses the TGD:
 
-∀x y [R(x, y) ∧ S(z,1, y) ➞ ∃ z S(y,2, z)]
+∀x y [R(x, y) ∧ S(z,1, y) ➞ ∃ z S(y, 2, z)]
 
 
 Every \<view\> element declared in the \<relations\> content of the schema should have two dependencies
@@ -373,30 +374,40 @@ Then we should have dependencies
 			<atom name="R">
 				<variable name="a" />
  				<variable name="b" />
-                                 <variable name="c" />
+                                <variable name="c" />
 			</atom>
 		</head>
  	</dependency> 
 
 
 ### Query
-The syntax for defining queries follows that of dependencies, except the head will just consist of a name and a sequence of variables:
-**[Michael: what is the unnamed variable element in the second atom below?]**
+
+PDQ supports user queries that are Conjunctive Queries (CQs): logical expressions of the form
+
+**{ x1... xj | ∃ y1 ... yk A1(....) ∧ ..... Am(....) }**
+
+For example, the query asking for all employees who worked in the same department as employee with id number 22 would
+be written as a CQ 
+
+{ e  | ∃ d WorkedIn(22, d) ∧ WorkedIn(e,d) }
+
+PDQ's XML syntax for defining queries follows that of dependencies, except the head will just consist of a name for
+the query and a sequence of variables.
+The example above would be written in XML as:
 
 	<query>
 		<body>
-			<atom name="R">
-				<variable name="x" />
-				<variable name="y" />
+			<atom name="WorkedIn">
+                                <constant type="java.lang.Integer" value="22"/>
+				<variable name="d" />
 			</atom>
-			<atom name="S">
-				<variable name="x" />
-				<constant type="java.lang.Integer" value="1"/>
-				<variable />
+			<atom name="WorkedIn">
+				<variable name="e" />
+				<variable name="d" />
 			</atom>
 		</body>
-		<head name="S">
-			<variable name="y" />
+		<head name="Q">
+			<variable name="e" />
 		</head>
 	</query>
 
