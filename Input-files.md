@@ -384,7 +384,7 @@ Then we should have dependencies
 
 PDQ supports user queries that are Conjunctive Queries (CQs): logical expressions of the form
 
-**{ x1... xj | ∃ y1 ... yk A1(....) ∧ ..... Am(....) }**
+{ x1... xj | ∃ y1 ... yk A1(....) ∧ ..... Am(....) }
 
 For example, the query asking for all employees who worked in the same department as employee with id number 22 would
 be written as a CQ 
