@@ -3,7 +3,9 @@ PDQ's executables are run with two types of files:
   - [input files](#input-files), which typically come in _XML_ . There are different input files for describing **schemas**, **queries**, **plans**, and **data source metadata** .
 
 
-This guide guide explains the format of the parameter files
+This portion of the guide explains the format of the parameter files.
+
+
 Each project comes with its own `pdq-<project>.properties` files, read when the program starts up, and which contains project-specific information. 
 The default location of the file is the execution directory, but an alternate location can be passed through command line to *override* the default (see [here](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ#running-via-command-line) for more details).
 
