@@ -362,7 +362,7 @@ Then we should have dependencies
  				<variable name="b" />
  			</atom>
 		</head>
- 	 </dependency>
+ 	     </dependency>
          <dependency>
 		<body>
  			<atom name="ProjectR">
@@ -377,7 +377,7 @@ Then we should have dependencies
                                 <variable name="c" />
 			</atom>
 		</head>
- 	</dependency> 
+ 	    </dependency> 
 
 
 ### Query
