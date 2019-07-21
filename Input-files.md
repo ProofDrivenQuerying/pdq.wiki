@@ -411,4 +411,40 @@ The example above would be written in XML as:
 		</head>
 	</query>
 
-### Plan
+### Plans
+
+The PDQ planner module outputs a plan annotated with an expected cost. The PDQ runtime module will
+take as input a plan and execute it, assuming that every abstract access method in the plan has a
+corresponding implementation.
+
+
+```\<?xml version="1.0" encoding="UTF-8" standalone="yes"?\>\
+    <RelationalTermWithCost type="DependentJoinTerm"\>
+      <RelationalTerm type="RenameTerm">\
+          \<renamings name="c0" type="java.lang.String"/\>\
+          \<renamings name="c2" type="java.lang.String"/\>\
+          <RelationalTerm type="AccessTerm">\
+            <accessMethod name="m3"/>
+            <relation name="Udirectory"\>
+                <attribute name="employeeid" type="java.lang.String"/\>
+                <attribute name="lastname" type="java.lang.String"/\>\
+                <access-method name="m3"/\>\
+            </relation\>\
+        </RelationalTerm\>\
+    </RelationalTerm\>\
+    <RelationalTerm type="RenameTerm"\>\
+        <renamings name="c0" type="java.lang.String"/\>\
+        <renamings name="c1" type="java.lang.String"/\>\
+        <renamings name="c2" type="java.lang.String"/\>\
+        <RelationalTerm type="AccessTerm"\>
+            <accessMethod name="m2" inputs="0"/\>
+            <relation name="Profinfo"\>
+                <attribute name="employeeid" type="java.lang.String"/\>\
+                <attribute name="officenumber" type="java.lang.String"/>\
+                <attribute name="lastname" type="java.lang.String"/>\
+                <access-method name="m2" inputs="0"/>\
+            </relation\>\
+        </RelationalTerm\>\
+    </RelationalTerm\>\
+    <cost value="10.0" type="DoubleCost"/>
+</RelationalTermWithCost>```
