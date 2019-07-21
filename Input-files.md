@@ -348,7 +348,7 @@ corresponding to the view definition. For example, suppose the \<relations\> ele
 and suppose we intend for ProjectR to be a view representing the projection of relation R on attributes a and b.
 Then we should have dependencies
 
-       <dependency>
+         <dependency> 
 		<body>
 		<atom name="R">
 				<variable name="a" />
@@ -362,7 +362,7 @@ Then we should have dependencies
  				<variable name="b" />
  			</atom>
 		</head>
- 	</dependency>
+ 	 </dependency>
          <dependency>
 		<body>
  			<atom name="ProjectR">
