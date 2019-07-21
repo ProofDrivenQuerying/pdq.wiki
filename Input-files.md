@@ -282,4 +282,13 @@ accessed via web services.
 
 ### Data files
 
-Alternative syntax for schema and query information
+Schema and catalog files provide metadata for datasources. These sources could be virtual or accessible
+via web services or an SQL API. But data can also be described directly in PDQ's only input format.
+PDQ uses a straightforward CSV format for data: each line describes a row, and a row is described by listing
+the values of each attribute separated by commas.  
+
+
+### Alternative syntax for schema and query information
+
+The reasoning module of PDQ also supports a textual format for schemas and queries, arising
+from the **Chasebench** project.
