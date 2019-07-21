@@ -3,6 +3,7 @@
 ### 💻 [User Guides](https://github.com/michaelbenedikt/pdq/wiki/User-Guides)
   - [PDQ sub-projects](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects)
   - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
+  - [Parameter files](https://github.com/michaelbenedikt/pdq/wiki/Parameter-files)
   - [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files)
   - [Output files](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
 
