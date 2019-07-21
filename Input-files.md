@@ -380,7 +380,7 @@ Then we should have dependencies
  	    </dependency> 
 
 
-### Query
+### Queries
 
 PDQ supports user queries that are Conjunctive Queries (CQs): logical expressions of the form
 
@@ -415,14 +415,19 @@ The example above would be written in XML as:
 
 The PDQ planner module outputs a plan annotated with an expected cost. The PDQ runtime module will
 take as input a plan and execute it, assuming that every abstract access method in the plan has a
-corresponding implementation.
+corresponding implementation. The plans are written in a variation of relational algebra, built up 
+from basic accesses that use one of the access methods via renamings, joins, and projections.
+The relational algebra terms are encoded in XML in a straightforward way.
+For example, here is a plan annotated with a cost of 10. The plan does an access to a relation Udirectory
+using an access method that requires no input. The output of the access is a set of rows in Udirectory, which
+are renamed to be c0 and c2. This output is used to make an access to relation Profinfo, using an access method that requires a value for position 0 of Profinfo.
 
 
 ```\<?xml version="1.0" encoding="UTF-8" standalone="yes"?\>
     <RelationalTermWithCost type="DependentJoinTerm"\>
       <RelationalTerm type="RenameTerm">
-          \<renamings name="c0" type="java.lang.String"/>
-          \<renamings name="c2" type="java.lang.String"/>
+          <renamings name="c0" type="java.lang.String"/>
+          <renamings name="c2" type="java.lang.String"/>
           <RelationalTerm type="AccessTerm">
             <accessMethod name="m3"/>
             <relation name="Udirectory">
@@ -432,7 +437,7 @@ corresponding implementation.
             </relation>
         </RelationalTerm>
     </RelationalTerm>
-    <RelationalTerm type="RenameTerm"\>
+    <RelationalTerm type="RenameTerm">
         <renamings name="c0" type="java.lang.String"/>
         <renamings name="c1" type="java.lang.String"/>
         <renamings name="c2" type="java.lang.String"/>
@@ -440,9 +445,9 @@ corresponding implementation.
             <accessMethod name="m2" inputs="0"/>
             <relation name="Profinfo"\>
                 <attribute name="employeeid" type="java.lang.String"/>
-                <attribute name="officenumber" type="java.lang.String">
-                <attribute name="lastname" type="java.lang.String">
-                <access-method name="m2" inputs="0">
+                <attribute name="officenumber" type="java.lang.String"/>
+                <attribute name="lastname" type="java.lang.String"/>
+                <access-method name="m2" inputs="0"/>
             </relation>
         </RelationalTerm>
     </RelationalTerm>
