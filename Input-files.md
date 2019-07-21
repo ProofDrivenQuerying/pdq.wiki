@@ -280,6 +280,27 @@ But they do not contain any information about how to perform an access. PDQ has 
 that describe this, with different specifications supported for database-based relations and for relations
 accessed via web services.
 
+```
+<service
+		name="pdqWebappNationInput"
+		protocol="REST"
+		url="http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput" 
+		media-type="application/xml"
+		documentation=""
+		result-delimiter="nation"
+		service-group="service-group-1">
+
+		<policy name="1000_items_per_page" />
+
+		<access-method 						name="pdqWebappNationInput"  relation-name="Nation">
+			<attribute name="n_nationkey"  input="true"	output="true" type="Integer"    	relation-attribute="n_nationkey" path="n_nationkey" attribute-encoding="n_nationkey"/>
+			<attribute name="n_name"    			    output="true" type="String"    	relation-attribute="n_name" path="n_name"/>
+			<attribute name="n_regionkey"    			output="true" type="Integer"    	relation-attribute="n_regionkey" path="n_regionkey"/>
+			<attribute name="n_comment"    			    output="true" type="String"    	relation-attribute="n_comment" path="n_comment"/>
+		</access-method>
+</service>
+```
+
 ### Data files
 
 Schema and catalog files provide metadata for datasources. These sources could be virtual or accessible
