@@ -3,13 +3,12 @@
 
 PDQ's executables are run with two types of files: 
   - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the program's behaviour.
-  - [input files](#input-files), which typically come in _XML_ . There are different input files for describing **schemas**, **queries**, **plans**, and **data source metadata** .
+  - [input files](#input-files), which typically come in _XML_ format, although in some cases an alternate text format is also supported. There are different input files for describing **schemas**, **queries**, **plans**, and **data source metadata** .
 
 
-This guide guide explains the format of the input files.
+This portion of the guide explains the format of the input files.
 
-Description of inputs to PDQ  typically come in XML files, although in some cases an alternate
-text format is supported.
+
 
  A `schema` file is *always* required for each PDQ subproject, while other files such as `query` or `plan` 
  may also be required depending on the particular component. For example,  `planner` expects a query and a schema, outputting a plan, while `runtime` expects a plan and a schema, outputting data.
