@@ -452,7 +452,8 @@ are renamed to be c0 and c2. This output is used to make an access to relation P
         </RelationalTerm>
     </RelationalTerm>
     <cost value="10.0" type="DoubleCost"/>
-</RelationalTermWithCost>```
+</RelationalTermWithCost> 
+```
 
 ### Datasource catalog
 
@@ -460,7 +461,7 @@ For cost module estimates the cost of a plan; estimators for the cost of a plan 
 module. Estimators can make use of an addition input file, a **catalog** file, that has information about
 the estimated number of entry in a relation, or the number of values that will be returned by a particular access method.
 
-### Concrete access information
+### ## Concrete access information
 
 Recall that schema files give information about relations and about access methods available on a relation.
 But they do not contain any information about how to perform an access. PDQ has separate specification files
@@ -469,4 +470,4 @@ accessed via web services.
 
 ### Data files
 
-### Alternative syntax for schema and query information
+Alternative syntax for schema and query information
