@@ -13,7 +13,7 @@ This portion of the guide explains the format of the input files.
  A `schema` file is *always* required for each PDQ subproject, while other files such as `query` or `plan` 
  may also be required depending on the particular component. For example,  `planner` expects a query and a schema, outputting a plan, while `runtime` expects a plan and a schema, outputting data.
 
-### Schema
+## Schema
 Schema files have the following structure;
 
     <schema>
@@ -192,7 +192,7 @@ Then we should have dependencies
  	    </dependency> 
 
 
-### Queries
+## Queries
 
 PDQ supports user queries that are Conjunctive Queries (CQs): logical expressions of the form
 
@@ -223,7 +223,7 @@ The example above would be written in XML as:
 		</head>
 	</query>
 
-### Plans
+## Plans
 
 The PDQ planner module outputs a plan annotated with an expected cost. The PDQ runtime module will
 take as input a plan and execute it, assuming that every abstract access method in the plan has a
@@ -267,18 +267,56 @@ are renamed to be c0 and c2. This output is used to make an access to relation P
 </RelationalTermWithCost> 
 ```
 
-### Datasource catalog
+## Datasource catalog
 
 For cost module estimates the cost of a plan; estimators for the cost of a plan are utilised in the planning
 module. Estimators can make use of an addition input file, a **catalog** file, that has information about
 the estimated number of entry in a relation, or the number of values that will be returned by a particular access method.
 
-### Concrete access information
+## Concrete access information
 
 Recall that schema files give information about relations and about access methods available on a relation.
 But they do not contain any information about how to perform an access. PDQ has separate specification files
-that describe this, with different specifications supported for database-based relations and for relations
+that describe this, with different specifications supported for database-based relations, main-memory relations (data files that are read into memory) and for relations
 accessed via web services.
+
+
+
+###  Database datasource descriptions
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Access access-type="DB_ACCESS_METHOD" name="m1" relation-name="customer">
+    <attribute name="c_custkey" type="java.lang.Integer" input="false" mapsToRelationAttribute="c_custkey"/>
+    <attribute name="c_name" type="java.lang.String" input="false" mapsToRelationAttribute="c_name"/>
+    <attribute name="c_address" type="java.lang.String" input="false" mapsToRelationAttribute="c_address"/>
+    <attribute name="c_nationkey" type="java.lang.Integer" input="false" mapsToRelationAttribute="c_nationkey"/>
+    <attribute name="c_phone" type="java.lang.String" input="false" mapsToRelationAttribute="c_phone"/>
+    <attribute name="c_acctbal" type="java.math.BigDecimal" input="false" mapsToRelationAttribute="c_acctbal"/>
+    <attribute name="c_mktsegment" type="java.lang.String" input="false" mapsToRelationAttribute="c_mktsegment"/>
+    <attribute name="c_comment" type="java.lang.String" input="false" mapsToRelationAttribute="c_comment"/>
+    <dbProperties>
+        <entry>
+            <key xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">password</key>
+            <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">root</value>
+        </entry>
+        <entry>
+            <key xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">url</key>
+            <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">jdbc:postgresql://localhost:5432/</value>
+        </entry>
+        <entry>
+            <key xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">database</key>
+            <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">tpch</value>
+        </entry>
+        <entry>
+            <key xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">username</key>
+            <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">postgres</value>
+        </entry>
+    </dbProperties>
+</Access>
+```
+
+### Web services datasource descriptions
 
 ```
 <service
@@ -309,7 +347,7 @@ PDQ uses a straightforward CSV format for data: each line describes a row, and a
 the values of each attribute separated by commas.  
 
 
-### Alternative syntax for schema and query information
+## Alternative syntax for schema and query information
 
 The reasoning module of PDQ also supports a textual format for schemas and queries, arising
 from the **Chasebench** project.
