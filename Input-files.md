@@ -424,7 +424,7 @@ are renamed to be c0 and c2. This output is used to make an access to relation P
 
 
 ```\<?xml version="1.0" encoding="UTF-8" standalone="yes"?\>
-    <RelationalTermWithCost type="DependentJoinTerm"\>
+    <RelationalTermWithCost type="DependentJoinTerm">
       <RelationalTerm type="RenameTerm">
           <renamings name="c0" type="java.lang.String"/>
           <renamings name="c2" type="java.lang.String"/>
