@@ -84,7 +84,7 @@ which are defined in service-group-1.xml.
 
 **NEED TO FIGURE OUT WHAT THESE FILES MEAN**
 
-The service group file lists ways of enco
+```
 <service-groups>
 	<attribute-encoding name="apikey" type="url-param" value="AIzaSyDN1I2acLKglH3vjzVXeKbXDoSs_oNw6Jc"/>
 	<attribute-encoding name="format" type="path-element" template="&#038;format=json"/>
@@ -101,3 +101,20 @@ The service group file lists ways of enco
 			type="uk.ac.ox.cs.pdq.datasources.services.policies.URLAuthentication"
 			attribute-encoding="apikey"/>
 </service-groups>
+```
+### Main memory access descriptions. 
+
+An access can be implemented by reading in data from a data file. In this case the implementation description
+just gives the name of the file and a mapping of attribute names.
+In the example below, the access method m10 on relation nation is implemented by looking
+up in a file located at ./data/nation_m10.csv : 
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Access access-type="IN_MEMORY_ACCESS_METHOD" name="m10" relation-name="nation">
+    <attribute name="n_nationkey" type="java.lang.Integer" input="false" mapsToRelationAttribute="n_nationkey"/>
+    <attribute name="n_name" type="java.lang.String" input="false" mapsToRelationAttribute="n_name"/>
+    <attribute name="n_comment" type="java.lang.String" input="false" mapsToRelationAttribute="n_comment"/>
+    <attribute name="n_regionkey" type="java.lang.Integer" input="false" mapsToRelationAttribute="n_regionkey"/>
+    <data-scv-file>./data/nation_m10.csv</data-scv-file>
+</Access>
+```
