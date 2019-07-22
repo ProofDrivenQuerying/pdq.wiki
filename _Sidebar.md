@@ -6,7 +6,7 @@
   - [Parameter files](https://github.com/michaelbenedikt/pdq/wiki/Parameter-files)
   - [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files)
   - [Output files](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
-
+   - [Datasource files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files)
 ### 📃 [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
