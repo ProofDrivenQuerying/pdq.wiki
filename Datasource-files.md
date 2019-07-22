@@ -1,14 +1,24 @@
 
 
-Recall that schema files give information about relations and about access methods available on a relation.
-But they do not contain any information about how to perform an access. PDQ has separate specification files
+Schema files give high-level information about relations and access methods available on a relation.
+This is sufficient for the PDQ planning module.
+
+But they do not contain any information about how to perform an access at runtime. PDQ has separate specification files
 that describe this, with different specifications supported for database-based relations, main-memory relations (data files that are read into memory) and for relations
-accessed via web services.
+accessed via web services. These files would typically be written only once per datasource. Assuming
+datasource description files are available, PDQ users would not need to be aware of the details of these specifications.
+For each access method m contained in a schema.xml file, there should be a file m.xml that contains the datasource details needed to invoke m.
 
 
+###  Relational database concrete access method descriptions
 
-###  Database datasource descriptions
-
+A very simple datasource description describes a relation stored in a relational database.
+The data source description has some basic connectivity information for the DB (see the key-value
+pairs contained in \<dbproperties\> below); this is analogous to what
+one finds in JDBC or ODBC. It also describes mappings between attributes in the real DB and
+the attributes of the access method in the schema.xml file, allowing some renaming of attributes.
+Here is an example:
+ 
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Access access-type="DB_ACCESS_METHOD" name="m1" relation-name="customer">
@@ -41,7 +51,15 @@ accessed via web services.
 </Access>
 ```
 
-### Web services datasource descriptions
+### Web service concrete access descriptions
+
+For each access m implemented by a REST web service, we have two xml documents that describe how
+m is implemented. An access specific information file m.xml tells the URL where m can be invoked
+and how the input attributes and output attributes are encoded. A separate service-group file can
+describe common properties shared by a group of services.
+In the example below, an access method pdqWebappNationInput is described in a file pdqWbappNationInput.xml.
+The file references service-group-1.xml, which contains common properties. It also references some encodings
+which are defined in service-group-1.xml.
 
 ```
 <service
@@ -63,3 +81,23 @@ accessed via web services.
 		</access-method>
 </service>
 ```
+
+**NEED TO FIGURE OUT WHAT THESE FILES MEAN**
+
+The service group file lists ways of enco
+<service-groups>
+	<attribute-encoding name="apikey" type="url-param" value="AIzaSyDN1I2acLKglH3vjzVXeKbXDoSs_oNw6Jc"/>
+	<attribute-encoding name="format" type="path-element" template="&#038;format=json"/>
+	<attribute-encoding name="doubleslash" type="path-element" template="/{1}/{2}"/>
+	<attribute-encoding name="n_nationkey" type="url-param"/>
+
+	<usage-policy name="2000_request_per_day"
+			type="uk.ac.ox.cs.pdq.datasources.services.policies.RequestAllowance"
+			limit="2000" period="24h"/>
+	<usage-policy name="10_request_per_second"
+			type="uk.ac.ox.cs.pdq.datasources.services.policies.RequestAllowance"
+			limit="10" period="1s"/>
+	<usage-policy name="url_auth"
+			type="uk.ac.ox.cs.pdq.datasources.services.policies.URLAuthentication"
+			attribute-encoding="apikey"/>
+</service-groups>
