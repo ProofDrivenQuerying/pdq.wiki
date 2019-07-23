@@ -1,8 +1,12 @@
+DQ's executables are run with two types of files: 
+  - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the program's behaviour.
+  - [user-level input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files), which describe a scenario that a user would like to run -- e.g. finding a plan for a query, running a plan. These typically come in _XML_ . There are different input files for describing **schemas**, **queries**, **plans**
+  - [data source/access metadata input files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files) . The data source and access meta-data describe lower-level details of how to access source data. They are configured once per source, and are needed by the runtime module in order to execute plans.
 
+This part of the guide describes the data source and access metadata.
 
 Schema files give high-level information about relations and access methods available on a relation.
 This is sufficient for the PDQ planning module.
-
 But they do not contain any information about how to perform an access at runtime. PDQ has separate specification files
 that describe this, with different specifications supported for database-based relations, main-memory relations (data files that are read into memory) and for relations
 accessed via web services. These files would typically be written only once per datasource. Assuming
