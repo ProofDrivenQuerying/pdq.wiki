@@ -1,7 +1,8 @@
 DQ's executables are run with two types of files: 
   - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the program's behaviour.
-  - [user-level input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files), which describe a scenario that a user would like to run -- e.g. finding a plan for a query, running a plan. These typically come in _XML_ . There are different input files for describing **schemas**, **queries**, **plans**
-  - [data source/access metadata input files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files) . The data source and access meta-data describe lower-level details of how to access source data. They are configured once per source, and are needed by the runtime module in order to execute plans.
+  - [user-level input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files), which describe a scenario that a user would like to run -- e.g. finding a plan for a query, running a plan. These typically come in _XML_. There are different input files for describing **schemas**, **queries**, **plans**
+  - [data source/access metadata input files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files) . The  access meta-data describe lower-level details of how to access source data. They are are needed by the runtime module in order to execute plans. Statistical information on sources used in costing plans is stored
+in a catalog file: this is used by the cost and planner modules. These files are configured once per source.
 
 This part of the guide describes the data source and access metadata.
 
@@ -122,3 +123,25 @@ up in a file located at ./data/nation_m10.csv :
     <data-scv-file>./data/nation_m10.csv</data-scv-file>
 </Access>
 ```
+
+### Catalog files
+
+Each relation may also have a catalog.properties file giving some statistical information used to cost plans.
+For a relation that is stored in a database, PDQ can extract these files from reading the database manager's catalog
+automatically. But for web services there must be rewritten by hand.
+
+Here is an example catalog file for a web service:
+
+```
+
+RE:Profinfo				BI:m2		RT:5
+RE:Udirectory				BI:m3		RT:5
+RE:Profinfo		CA:0
+RE:Udirectory		CA:0
+
+```
+
+It says that the scenario deals with 2 relations. 
+
+**THIS EXAMPLE FROM REGRESSION MAKES NO SENSE.**
+**ALSO, WHY DIDN"T WE JUST USE KEY-VALUE PAIRS?**
