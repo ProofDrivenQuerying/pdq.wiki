@@ -12,6 +12,7 @@ As reported in the [Input files](https://github.com/michaelbenedikt/pdq/wiki/Inp
 ## Schema
 
 Schemas information are stored in `txt` files.
+
 For each scenario, there is one file for the source schema (usually ending in `.s-schema.txt`) and one for the target schema (usually ending in `.t-schema.txt`).
 
 For each relation in the schema, we have an item like this one:
@@ -74,6 +75,7 @@ Dependencies information are stored in `txt` files.
 Each query is stored in a separate file, usually named as the query predicate.
 
 For instance, the CQ:
+
 { e  | ∃ d WorkedIn(22, d) ∧ WorkedIn(e,d) }
 
 is straightforwardly expressed as:
