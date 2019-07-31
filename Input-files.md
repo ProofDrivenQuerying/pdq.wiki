@@ -285,4 +285,4 @@ the values of each attribute separated by commas.
 ## Alternative syntax for schema and query information
 
 The reasoning module of PDQ also supports a textual format for schemas and queries, arising
-from the **Chasebench** project. You can read about this [here](https://github.com/michaelbenedikt/pdq/wiki/ChaseBench-input-format)
+from the **Chasebench** project. You can read more about this [here](https://github.com/michaelbenedikt/pdq/wiki/ChaseBench-input-format).
