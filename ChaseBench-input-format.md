@@ -1,6 +1,7 @@
 # The ChaseBench input format
 
 This document reports the description of the [ChaseBench](https://github.com/dbunibas/chasebench) common format.
+Some of this information can also be found on the [chasebench format readme page] (https://github.com/dbunibas/chasebench/blob/master/utilities/parser/README.md).
 
 Note that this format is only relevant for the `reasoning` module.
 
