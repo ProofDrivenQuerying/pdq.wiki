@@ -81,7 +81,7 @@ The `cardinalityEstimationType` can be one of:
 |:---------------------:|------------------|:-------------:|
 | `maxIterations` | The maximum number of iterations to perform in planning.<br />(this may have different semantic depending of which planning algorithm is used) | `Integer.MAX_VALUE` |
 | `plannerType` | Type of planning algorithm to use |  |
-| `k_termination` | Number of rounds of the chase to perform, assuming k-terminating planner is used as the planner type |  |
+| `k_termination` | Number of rounds of the chase to perform, assuming LINEAR_KCHASE is used as the planner type |  |
 | `queryMatchInterval` | Number of exploration interval to wait for between query match checks.<br /> (use in linear planning algorithms only) |  |
 | `postPruningType` | Type of post-pruning. This is only used in optimizer linear planning |  |
 | `chaseInterval` | Number of intervals between which to run the chase |  |
