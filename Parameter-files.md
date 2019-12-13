@@ -169,7 +169,7 @@ The `iterativeExecutorType` can be one of:
 | `databaseUser` | Username for the internal database used by the reasoner |  |
 | `databasePassword` | Password for the internal database used by the reasoner |  |
 | `reasoningType` | Type of reasoning to use | `RESTRICTED_CHASE`  |
-| `terminationK` | Number of rounds of rule firings to perform, in a single application of the chase<br />(only applies to `KTERMINATION_CHASE` reasoning type) | `Integer.MAX_VALUE` |
+| `terminationK` | Number of rounds of rule firings to perform, in a single application of the chase<br />(only applies to `KTERMINATION_CHASE` reasoning type) | 10 |
 
 The `reasoningType` can be one of:
 
