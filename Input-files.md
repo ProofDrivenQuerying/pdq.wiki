@@ -1,4 +1,4 @@
-DQ's executables are run with two types of files: 
+PDQ's executables are run with two types of files: 
   - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the program's behaviour.
   - [user-level input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files), which describe a scenario that a user would like to run -- e.g. finding a plan for a query, running a plan. These typically come in _XML_. There are different input files for describing **schemas**, **queries**, and **plans**.
   - [data source/access metadata input files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files) . The  access meta-data describe lower-level details of how to access source data. They are are needed by the runtime module in order to execute plans. Statistical information on sources used in costing plans is stored
