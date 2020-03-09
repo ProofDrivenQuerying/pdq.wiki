@@ -6,14 +6,14 @@
 
 ### Overview
 
- - the [`common`](#-common) and the [`datasources`](#-datasources) can only be used as _libraries_
- - the [`planner`](#-planner) takes as input a **schema** and a **query** and produces as output a **plan**
- - the [`runtime`](#-runtime) takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
- - the [`reasoning`](#-reasoning) has two modalities:
+ - the [`common`](#-common) sub-project and the [`datasources`](#-datasources) can only be used as _libraries_
+ - the [`planner`](#-planner) sub-project takes as input a **schema** and a **query** and produces as output a **plan**
+ - the [`runtime`](#-runtime) sub-project takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
+ - the [`reasoning`](#-reasoning) sub-project has two modalities:
     + takes as input a **schema** and some **facts** and produces as output the **chase** of the input program and data
     + takes as input a **schema** and a **query** and produces as output **the certain answers of the query**
  - the [`regression`](#-regression) takes as input a **folder** and a **command** (_planner_, _runtime_ or _end-to-end_), executes the specific **command** and produces as output the specific output of the **command**
- - the [`gui`](#-gui) runs the **PDQ** _Graphical User Interface_
+ - the [`gui`](#-gui) sub-project runs the **PDQ** _Graphical User Interface_
 
 ## ![Common](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg) Common
 
@@ -40,12 +40,12 @@ This projects also contains reasoning and cost estimation-related code, although
 
 ## ![Reasoning](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/light-bulb.svg) Reasoning 
 
-The `reasoning` sub-project features classes and algorithm for reasoning purposes.
+The `reasoning` sub-project features classes and algorithms for reasoning purposes.
 Currently, the only implemented reasoning algorithm is the Chase.
 
 ## ![Regression](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/pulse.svg) Regression 
 
-The `regression` sub-project features the packages and classes for detecting regressions in the code.
+The `regression` sub-project features the packages and classes for regression testing in the code.
 
 ## ![Runtime](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/zap.svg) Runtime 
 
