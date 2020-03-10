@@ -26,3 +26,15 @@ Create a launch configuration in eclipse for the PDQApplication file. update the
 
 Do the same as above, but when executing you will need to specify the same vm arguments. 
 
+How to run the jar
+============================
+- the simplest is to doubleclick the jar. Without attributes it should start the gui. If you give the first argument as one of cost,planner,runtime,regression,reasoning then it will call the appropriate main with the remaining attributes.
+For example:
+./WhateverIsTheNameOfTheJar.jar planner -s ../regression/test/planner/linear/fast/demo/case_003a/schema.xml
+-q ../regression/test/planner/linear/fast/demo/case_003a/query.xml
+This should run the Planner.main with the schema and query attributes.
+
+
+
+
+
