@@ -30,11 +30,17 @@ How to run the jar
 ============================
 - the simplest is to doubleclick the jar. Without attributes it should start the gui. If you give the first argument as one of cost,planner,runtime,regression,reasoning then it will call the appropriate main with the remaining attributes.
 For example:
+
+-planner
 ./WhateverIsTheNameOfTheJar.jar planner -s ../regression/test/planner/linear/fast/demo/case_003a/schema.xml
 -q ../regression/test/planner/linear/fast/demo/case_003a/query.xml
 This should run the Planner.main with the schema and query attributes.
 
+-runtime
+./WhateverIsTheNameOfTheJar.jar runtime -s /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/schema.xml -p /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/expected-plan.xml -a /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/accesses
 
+-reasoner
+./WhateverIsTheNameOfTheJar.jar reasoner -s /home/gabor/git/pdq/regression/test/chaseBench/tgds/schema.xml -f /home/gabor/git/pdq/regression/test/chaseBench/tgds/data -o out.txt
 
 
 
