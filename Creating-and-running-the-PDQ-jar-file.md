@@ -37,7 +37,9 @@ For example:
 This should run the Planner.main with the schema and query attributes.
 
 -runtime
-./WhateverIsTheNameOfTheJar.jar runtime -s /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/schema.xml -p /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/expected-plan.xml -a /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/accesses
+./WhateverIsTheNameOfTheJar.jar runtime -s /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/schema.xml -p /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/expected-plan.xml -a /home/gabor/git/pdq/regression/test/runtime/simple/rest_002/accesses -v
+
+One can also add -o <outputfile> to redirect the output to a file.
 
 -reasoner
 ./WhateverIsTheNameOfTheJar.jar reasoner -s /home/gabor/git/pdq/regression/test/chaseBench/tgds/schema.xml -f /home/gabor/git/pdq/regression/test/chaseBench/tgds/data -o out.txt
