@@ -42,7 +42,9 @@ This should run the Planner.main with the schema and query attributes.
 One can also add -o <outputfile> to redirect the output to a file.
 
 -reasoner
-./WhateverIsTheNameOfTheJar.jar reasoner -s /home/gabor/git/pdq/regression/test/chaseBench/tgds/schema.xml -f /home/gabor/git/pdq/regression/test/chaseBench/tgds/data -o out.txt
+./WhateverIsTheNameOfTheJar.jar reasoner -s /home/gabor/git/pdq/regression/test/chaseBench/tgds/schema.xml -f /home/gabor/git/pdq/regression/test/chaseBench/tgds/data 
+
+This will create a csv file for each relation, representing its content in the chase.
 
 
 
