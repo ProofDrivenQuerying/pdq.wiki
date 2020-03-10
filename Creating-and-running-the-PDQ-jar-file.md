@@ -46,5 +46,17 @@ One can also add -o <outputfile> to redirect the output to a file.
 
 This will create a csv file for each relation, representing its content in the chase.
 
+Example run of the doctors chasebench test with a query:
+
+gabor@gabor-ThinkPad-T550:~/git$ ./mypdq2020_test.jar reasoning -s /home/gabor/git/pdq/regression/test/chaseBench/doctors/schema/doctors.s-schema.txt -q /home/gabor/git/pdq/regression/test/chaseBench/doctors/queries/10k/q01.txt -v
+ERROR StatusLogger Could not search jar file 'rsrc:log4j-core-2.0-rc1.jar' for classes matching criteria: annotated with @Plugin file not found
+Reasoning starts on /home/gabor/git/pdq/regression/test/chaseBench/doctors/schema/doctors.s-schema.txt
+Reasoning finished, processing results.
+doctor(c0,c1,c2,c3,c4)
+prescription(c9,c10,c0,c11)
+targethospital(c1,c5,c6,c7,c8)
+Reasoning results generated in 0.131 sec.
+Found 3 amount of tuples.
+
 
 
