@@ -58,55 +58,26 @@ Here is an example:
 
 ### Web service concrete access descriptions
 
-For each access m implemented by a REST web service, we have two xml documents that describe how
-m is implemented. An access specific information file m.xml tells the URL where m can be invoked
-and how the input attributes and output attributes are encoded. A separate service-group file can
-describe common properties shared by a group of services.
-In the example below, an access method pdqWebappNationInput is described in a file pdqWbappNationInput.xml.
-The file references service-group-1.xml, which contains common properties. It also references some encodings
-which are defined in service-group-1.xml.
+For each access m implemented by a REST web service, we have an XML document describing how m is implemented.
+In the example below, an access method XML_WEB_ACCESS_METHOD is described in a file myaccess.xml.
+The file describes the attributes returned by the service and their mapping to attributes in the relation.
+It also describes which attributes are inputs -- in this case, it is only nationkey.
+The template or the post-parameter can be used to describe how the input values are passed.
+The different inputs are referred to by their index; in the example there is only one input, with index 0, and it is passed as a value through post.
 
 ```
-<service
-		name="pdqWebappNationInput"
-		protocol="REST"
-		url="http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput" 
-		media-type="application/xml"
-		documentation=""
-		result-delimiter="nation"
-		service-group="service-group-1">
-
-		<policy name="1000_items_per_page" />
-
-		<access-method 						name="pdqWebappNationInput"  relation-name="Nation">
-			<attribute name="n_nationkey"  input="true"	output="true" type="Integer"    	relation-attribute="n_nationkey" path="n_nationkey" attribute-encoding="n_nationkey"/>
-			<attribute name="n_name"    			    output="true" type="String"    	relation-attribute="n_name" path="n_name"/>
-			<attribute name="n_regionkey"    			output="true" type="Integer"    	relation-attribute="n_regionkey" path="n_regionkey"/>
-			<attribute name="n_comment"    			    output="true" type="String"    	relation-attribute="n_comment" path="n_comment"/>
-		</access-method>
-</service>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Access access-type="XML_WEB_ACCESS_METHOD" name="mt_4" relation-name="TestRelation1">
+    <attribute name="n_name" type="java.lang.String" input="false" mapsToRelationAttribute="name"/>
+    <attribute name="n_nationkey" type="java.lang.Integer" input="true" mapsToRelationAttribute="key"/>
+    <attribute name="n_comment" type="java.lang.String" input="false" mapsToRelationAttribute="comment"/>
+    <attribute name="n_regionkey" type="java.lang.Integer" input="false"/>
+    <url-template>http://pdq-webapp.cs.ox.ac.uk:80/webapp/servlets/servlet/NationInput</url-template>
+    <post-parameter name="n_nationkey" value="{0}"/>
+</Access>
 ```
 
-**NEED TO FIGURE OUT WHAT THESE FILES MEAN**
 
-```
-<service-groups>
-	<attribute-encoding name="apikey" type="url-param" value="AIzaSyDN1I2acLKglH3vjzVXeKbXDoSs_oNw6Jc"/>
-	<attribute-encoding name="format" type="path-element" template="&#038;format=json"/>
-	<attribute-encoding name="doubleslash" type="path-element" template="/{1}/{2}"/>
-	<attribute-encoding name="n_nationkey" type="url-param"/>
-
-	<usage-policy name="2000_request_per_day"
-			type="uk.ac.ox.cs.pdq.datasources.services.policies.RequestAllowance"
-			limit="2000" period="24h"/>
-	<usage-policy name="10_request_per_second"
-			type="uk.ac.ox.cs.pdq.datasources.services.policies.RequestAllowance"
-			limit="10" period="1s"/>
-	<usage-policy name="url_auth"
-			type="uk.ac.ox.cs.pdq.datasources.services.policies.URLAuthentication"
-			attribute-encoding="apikey"/>
-</service-groups>
-```
 ### Main memory access descriptions. 
 
 An access can be implemented by reading in data from a data file. In this case the implementation description
@@ -136,12 +107,9 @@ Here is an example catalog file for a web service:
 
 RE:Profinfo				BI:m2		RT:5
 RE:Udirectory				BI:m3		RT:5
-RE:Profinfo		CA:0
-RE:Udirectory		CA:0
+RE:Profinfo		CA:1
+RE:Udirectory		CA:3
 
 ```
 
 It says that the scenario deals with 2 relations. 
-
-**THIS EXAMPLE FROM REGRESSION MAKES NO SENSE.**
-**ALSO, WHY DIDN"T WE JUST USE KEY-VALUE PAIRS?**
