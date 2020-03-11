@@ -13,7 +13,7 @@
   - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
   - [GitHub](https://github.com/michaelbenedikt/pdq/wiki/GitHub)
-  - [how to create executable jar file](https://github.com/michaelbenedikt/pdq/wiki/Creating-and-running-the-PDQ-jar-file)
+  - [Creating and running the executable jar file](https://github.com/michaelbenedikt/pdq/wiki/Creating-and-running-the-PDQ-jar-file)
   - [Architecture and deployment](https://github.com/michaelbenedikt/pdq/wiki/Architecture-and-deployment)
 
 ### 👩‍💻 [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
