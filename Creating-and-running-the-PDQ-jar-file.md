@@ -48,8 +48,8 @@ This will create a csv file for each relation, representing its content in the c
 
 Example run of the doctors chasebench test with a query:
 
-gabor@gabor-ThinkPad-T550:~/git$ ./mypdq2020_test.jar reasoning -s /home/gabor/git/pdq/regression/test/chaseBench/doctors/schema/doctors.s-schema.txt -q /home/gabor/git/pdq/regression/test/chaseBench/doctors/queries/10k/q01.txt -v
-ERROR StatusLogger Could not search jar file 'rsrc:log4j-core-2.0-rc1.jar' for classes matching criteria: annotated with @Plugin file not found
+$ ./mypdq2020_test.jar reasoning -s /home/gabor/git/pdq/regression/test/chaseBench/doctors/schema/doctors.s-schema.txt -q /home/gabor/git/pdq/regression/test/chaseBench/doctors/queries/10k/q01.txt -v
+
 Reasoning starts on /home/gabor/git/pdq/regression/test/chaseBench/doctors/schema/doctors.s-schema.txt
 Reasoning finished, processing results.
 doctor(c0,c1,c2,c3,c4)
