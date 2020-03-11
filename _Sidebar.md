@@ -14,7 +14,7 @@
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
   - [GitHub](https://github.com/michaelbenedikt/pdq/wiki/GitHub)
   - [Creating and running the executable jar file](https://github.com/michaelbenedikt/pdq/wiki/Creating-and-running-the-PDQ-jar-file)
-  - [PDQ WebApp architecture and deployment](https://github.com/michaelbenedikt/pdq/wiki/Architecture-and-deployment)
+  - [PDQ WebApp architecture and deployment](https://github.com/michaelbenedikt/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)
 
 ### 👩‍💻 [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
   - [Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
