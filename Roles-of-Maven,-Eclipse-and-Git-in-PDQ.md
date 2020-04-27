@@ -35,12 +35,3 @@ If you see one, post an issue about it: it should not be there.
     2. Once all the dependencies are available locally, the sources are compiled, the unit tests are run, and a JAR is put under the project's `target/` directory with the version specified in the pom. When you went to have a newer version of PDQ, you update the pom, and JARs will be built under a new name, in the `target/`.
     2. There are other things Maven does, but I think this is enough for lesson 1 😉
 
-## PDQ server and Logicblox dependency [[is this still relevant?]]
-How deal with the pdq-server compilation, and the logicblox dependencies:
-* Logicblox is making a proprietary software, and does not publish their JARs for anyone to use
-* Logicblox does not use Maven, so there is no remote repository from where to download the LB libraries (see the guava example above)
-
-As a result, for the pdq-server, which depends on logicblox libraries, to build, one has to put those file there:
-```
-	mv logicblox/ ~/.m2/repository/
-```
