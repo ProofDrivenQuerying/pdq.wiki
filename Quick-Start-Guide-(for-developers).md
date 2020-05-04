@@ -51,7 +51,10 @@ Two databases are relevant to PDQ.
 The first one is the `pdq` database that can be used to store the results of PDQ's reasoning process.
 PDQ can store these results either in in-memory or using the external DBMS postgres. When reasoning with
 large amounts of data you will probably want to use the external DBMS. If you use PDQ only for planning it probably suffices to use the in-memory DBMS.
-[SAY SOMETHING ABOUT HOW THIS CHOICE IS CONFIGURED, MAYBE POINTING TO PARAMETER FILE WIKI]
+Note that whether or not the in-memory database is used or not is controlled by a parameter, `useInternalDatabaseManager` which defaults to true (i.e. use the in-memory by default).
+See
+https://github.com/michaelbenedikt/pdq/wiki/Parameter-files
+
 
 The external DBMS can be created following these instructions in a shell (Win32 console, Terminal (macOS), Linux console, ...):
  1. Set (the specific command depends on the OS used) the variable `PGDATA` to the path where to store the data (for instance `pdq`)
