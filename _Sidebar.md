@@ -20,5 +20,5 @@
   - [Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
-  - [Running regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-PDQ-and-regression-tests)
+  - [Running regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-regression-tests)
   - [PDQ software dependencies](https://github.com/michaelbenedikt/pdq/wiki/Dependencies)
