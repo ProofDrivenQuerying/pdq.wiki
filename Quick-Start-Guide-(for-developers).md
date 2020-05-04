@@ -53,7 +53,7 @@ PDQ can store these results either in in-memory or using the external DBMS postg
 large amounts of data you will probably want to use the external DBMS. If you use PDQ only for planning it probably suffices to use the in-memory DBMS.
 Note that whether or not the in-memory database is used or not is controlled by a parameter, `useInternalDatabaseManager` which defaults to true (i.e. use the in-memory by default).
 See
-https://github.com/michaelbenedikt/pdq/wiki/Parameter-files
+https://github.com/michaelbenedikt/pdq/wiki/Parameter-files .
 
 
 The external DBMS can be created following these instructions in a shell (Win32 console, Terminal (macOS), Linux console, ...):
