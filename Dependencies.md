@@ -19,8 +19,8 @@ Those that are struck through do not appear to be needed:
 - ~~jgrapht 0.8.3~~
 - ~~commons-io 2.4~~
 - ~~javax.annotation-api 1.3.2~~
-- ~~jaxb-api 2.4.0-b180725.0427~~
-- jaxb-runtime 2.4.0-b180725.0644 (I suspect the two above this may be dependencies of this)
+- jaxb-api 2.4.0-b180725.0427
+- jaxb-runtime 2.4.0-b180725.0644
 
 ## pdq-planner
 
