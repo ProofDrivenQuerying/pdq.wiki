@@ -49,7 +49,7 @@ And [here](https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-
 Two databases are relevant to PDQ.
 
 The first one is the `pdq` database that can be used to store the results of PDQ's reasoning process.
-The set-up of this database is described in the ** user start guide ** https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ
+The set-up of this database is described in the [user start guide](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ).
 
 There is an additional database that might be relevant for developers,  the `tpch` database.
 This is only a test database used in some of the PDQ regression tests.
