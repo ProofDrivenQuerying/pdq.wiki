@@ -5,9 +5,9 @@ This guide explains how to set-up your device in order to have a fully-functiona
 
 ## Requirements
 Building PDQ and passing all tests requires the following products correctly installed and configured on your device:
- - [Java](https://www.java.com)
+ - [Java 11 or newer](https://www.java.com)
  - [Apache Maven](https://maven.apache.org)
- - [PostgreSQL](https://www.postgresql.org)
+ - [PostgreSQL](https://www.postgresql.org) needed for full functionality of unit and integration tests
 
 We refer the users to the guides of the manufacturers for the specific instructions.
 
@@ -17,7 +17,20 @@ We refer the users to the guides of the manufacturers for the specific instructi
 ### Download the source code
 Using the functionalities provided by GitHub, clone or download the sources of the project from [the master branch](https://github.com/michaelbenedikt/pdq).
 
-More information on this, can be found at https://help.github.com
+For example, from the command line,
+```
+$ git clone https://github.com/michaelbenedikt/pdq
+```
+More information at https://help.github.com.
+
+We will refer to the location of this `pdq` directory as `$PDQ_HOME` in the remainder of this guide.
+
+At this point you can test that your Java and Maven are working correctly: from `$PDQ_HOME` run
+
+```
+$ mvn compile
+```
+This will compile all components of PDQ and, if you have Java and Maven installed correctly, you will see information finishing with `BUILD SUCCESSFUL` printed to the console. Not all of the unit tests will pass yet, so we will move on to configuring the databases. 
 
 ### Set-up the tools
 
