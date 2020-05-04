@@ -17,13 +17,28 @@ And they can even be used as libraries!
 > Note that the JARs of the sub-projects overlap (for instance `runtime` contains also `common` and `datasources` since it depends on them)
 
 
-## Installing
+## Database set-up
 
-**_Super-easy!_**
 
-There is nothing to install, it is a Java application. You just need Java on your machine.
+The only relevant installation after downloading the software is if you are using PDQ with a large enough dataset
+that you require external storage. Internally PDQ makes use of a database that stores the results of PDQ's reasoning process. By default 
+PDQ stores all data in-memory, and if you use PDQ only for planning it probably suffices to use the in-memory DBMS.
+Alternatively, PDQ can use the external DBMS postgres. When reasoning with
+large amounts of data you will probably want to use the external DBMS. 
 
-**PDQ** runs on any Operating System and any device where Java is available.
+Note that whether or not the in-memory database is used or not is controlled by a parameter, `useInternalDatabaseManager` which defaults to true (i.e. use the in-memory by default).
+See
+https://github.com/michaelbenedikt/pdq/wiki/Parameter-files 
+
+If you do want the external database, you will need to set up the database in Postgres.
+SAY SOMETHING ABOUT VERSION OF POSTGRES
+It can be created following these instructions in a shell (Win32 console, Terminal (macOS), Linux console, ...):
+ 1. Set (the specific command depends on the OS used) the variable `PGDATA` to the path where to store the data (for instance `pdq`)
+ 1. Run `initdb -U postgres -A trust` to initialize the DB
+ 1. Run `pg_ctl -l logfile start` to start the a PostgreSQL server (if it is not already running)
+ 1. Run `createdb -U postgres pdq`
+
+
 
 ## Running
 
