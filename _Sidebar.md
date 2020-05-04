@@ -17,7 +17,7 @@
   - [PDQ WebApp architecture and deployment](https://github.com/michaelbenedikt/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)
 
 ### 👩‍💻 [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
-  - [Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
+  - [Developer Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
   - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Step-by-step Eclipse setup](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub))
   - [Running regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-regression-tests)
