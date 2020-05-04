@@ -49,23 +49,10 @@ And [here](https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-
 Two databases are relevant to PDQ.
 
 The first one is the `pdq` database that can be used to store the results of PDQ's reasoning process.
-PDQ can store these results either in in-memory or using the external DBMS postgres. When reasoning with
-large amounts of data you will probably want to use the external DBMS. If you use PDQ only for planning it probably suffices to use the in-memory DBMS.
-Note that whether or not the in-memory database is used or not is controlled by a parameter, `useInternalDatabaseManager` which defaults to true (i.e. use the in-memory by default).
-See
-https://github.com/michaelbenedikt/pdq/wiki/Parameter-files .
+The set-up of this database is described in the user start guide.
 
-
-The external DBMS can be created following these instructions in a shell (Win32 console, Terminal (macOS), Linux console, ...):
- 1. Set (the specific command depends on the OS used) the variable `PGDATA` to the path where to store the data (for instance `pdq`)
- 1. Run `initdb -U postgres -A trust` to initialize the DB
- 1. Run `pg_ctl -l logfile start` to start the a PostgreSQL server (if it is not already running)
- 1. Run `createdb -U postgres pdq`
-
-This was the easy one 😉 
-
-
-The second one is the `tpch` database, which is only a test database used in some of the PDQ regression tests.
+There is an additional database that might be relevant for developers,  the `tpch` database.
+This is only a test database used in some of the PDQ regression tests.
   
 It can be created following these instructions (after the ones of the `pdq` database) in a shell (Win32 console, Terminal (macOS), Linux console, ...):
  1. Run `createuser -U postgres --pwprompt --superuser admin` to create a new user (or "role") named `admin` with "superuser" privileges (and type `admin` as password)
