@@ -34,14 +34,15 @@ The `gui` sub-project contains the **PDQ** _Graphical User Interface_
 
 ## ![Planner](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/list-ordered.svg) Planner 
 
-The `planner` sub-project features classes and algorithm for planning purposes.
-Among other, the project currently hosts two families of planning algorithms, named linear and DAG planners respectively.
-This projects also contains reasoning and cost estimation-related code, although these may be moved to a separate project later on.
+The `planner` sub-project features classes and algorithms for planning purposes.
+The project has a number of of planning algorithms.
+
 
 ## ![Reasoning](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/light-bulb.svg) Reasoning 
 
-The `reasoning` sub-project features classes and algorithms for reasoning purposes.
-Currently, the only implemented reasoning algorithm is the Chase.
+The `reasoning` sub-project features classes and algorithms for reasoning purposes, particularly getting the answers to a conjunctive query that are entailed by a dataset and constraints.
+Currently, the only constraints supported are tuple-generating dependencies,
+and the only implemented reasoning algorithm is the Chase.
 
 ## ![Regression](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/pulse.svg) Regression 
 
