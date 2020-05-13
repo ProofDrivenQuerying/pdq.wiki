@@ -2,7 +2,7 @@
 
 ## common
 
-The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/common/pom.xml).
+The following are listed in [`common/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/common/pom.xml).
 Those that are struck through have been removed from the `ci` branch:
 
 - jcommander 1.35
@@ -24,7 +24,7 @@ Those that are struck through have been removed from the `ci` branch:
 
 ## datasources
 
-The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/datasources/pom.xml).
+The following are listed in [`datasources/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/datasources/pom.xml).
 Those that are struck through have been removed from the `ci` branch:
 
 - pdq-common 1.0.0-Beta
@@ -39,7 +39,7 @@ Those that are struck through have been removed from the `ci` branch:
 
 ## reasoning
 
-The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/reasoning/pom.xml).
+The following are listed in [`reasoning/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/reasoning/pom.xml).
 Those that are struck through have been removed from the `ci` branch:
 
 - pdq-common 1.0.0-Beta
@@ -49,14 +49,14 @@ Those that are struck through have been removed from the `ci` branch:
 
 ## cost
 
-The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/reasoning/pom.xml) and are all necessary:
+The following are listed in [`cost/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/cost/pom.xml) and are all necessary:
 
 - pdq-common 1.0.0-Beta
 
 
 ## planner
 
-The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/planner/pom.xml) and are all necessary:
+The following are listed in [`planner/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/planner/pom.xml). Those that are struck through have been removed from the `ci` branch:
 
 - pdq-common 1.0.0-Beta
 - pdq-cost 1.0.0-Beta
@@ -65,3 +65,13 @@ The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/b
 
 In addition the following was required, that was removed from `common`
 - jgrapht 0.8.3
+
+## runtime
+
+The following are listed in [`runtime/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/runtime/pom.xml). Those that are struck through have been removed from the `ci` branch:
+
+- pdq-common 1.0.0-Beta
+- pdq-cost 1.0.0-Beta
+- pdq-datasources 1.0.0-Beta
+- ~~jcs 1.3~~
+- ~~jcommander 1.35~~
