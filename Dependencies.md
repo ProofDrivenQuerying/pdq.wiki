@@ -47,7 +47,11 @@ Those that are struck through have been removed from the `ci` branch:
 - ~~jcommander 1.35~~
 - ~~mysql-connector-java 5.1.30~~
 
+## cost
 
+The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/reasoning/pom.xml) and are all necessary:
+
+- pdq-common 1.0.0-Beta
 
 
 ## pdq-planner
