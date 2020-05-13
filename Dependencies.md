@@ -54,6 +54,14 @@ The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/b
 - pdq-common 1.0.0-Beta
 
 
-## pdq-planner
+## planner
 
-This requires the `jgrapht` that was removed from `common`
+The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/planner/pom.xml) and are all necessary:
+
+- pdq-common 1.0.0-Beta
+- pdq-cost 1.0.0-Beta
+- pdq-reasoning 1.0.0-Beta
+- ~~jcommander 1.35~~
+
+In addition the following was required, that was removed from `common`
+- jgrapht 0.8.3
