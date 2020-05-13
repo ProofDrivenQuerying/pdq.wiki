@@ -3,7 +3,7 @@
 ## common
 
 The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/common/pom.xml).
-Those that are struck through do not appear to be needed:
+Those that are struck through have been removed from the `ci` branch:
 
 - jcommander 1.35
 - ~~mysql-connector-java 5.1.30~~
@@ -21,6 +21,24 @@ Those that are struck through do not appear to be needed:
 - ~~javax.annotation-api 1.3.2~~
 - jaxb-api 2.4.0-b180725.0427
 - jaxb-runtime 2.4.0-b180725.0644
+
+## datasources
+
+The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/datasources/pom.xml).
+Those that are struck through have been removed from the `ci` branch:
+
+- pdq-common 1.0.0-Beta
+- ~~mysql-connector-java 5.1.30~~
+- postgresql 9.3-1102-jdbc41
+- jcs 1.3  (used in datasources/legacy/services/rest/RESTRelation.java)
+- javax.ws.rs-api 2.0
+- ~~jackson-databind 2.2.3~~
+- jackson-jaxrs-json-provider 2.2.3
+- jackson-dataformat-xml 2.2.3
+- jersey-client 2.11
+
+
+
 
 ## pdq-planner
 
