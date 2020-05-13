@@ -37,6 +37,16 @@ Those that are struck through have been removed from the `ci` branch:
 - jackson-dataformat-xml 2.2.3
 - jersey-client 2.11
 
+## reasoning
+
+The following are listed in [`pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/reasoning/pom.xml).
+Those that are struck through have been removed from the `ci` branch:
+
+- pdq-common 1.0.0-Beta
+- pdq-datasources 1.0.0-Beta
+- ~~jcommander 1.35~~
+- ~~mysql-connector-java 5.1.30~~
+
 
 
 
