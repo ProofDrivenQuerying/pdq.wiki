@@ -52,14 +52,15 @@ The first one is the `pdq` database that can be used to store the results of PDQ
 The set-up of this database is described in the [user start guide](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ).
 
 There is an additional database that might be relevant for developers,  the `tpch` database.
-This is only a test database used in some of the PDQ regression tests.
+This is a test database and is used to test some core PDQ functionality as well as in regression tests.
   
 It can be created following these instructions (after the ones of the `pdq` database) in a shell (Win32 console, Terminal (macOS), Linux console, ...):
  1. Run `createuser -U postgres --pwprompt --superuser admin` to create a new user (or "role") named `admin` with "superuser" privileges (and type `admin` as password)
- 1. Extract the files provided by Gabor [[we should upload them somewhere, for instance in a "dependencies" release]]
- 1. Change all the paths in `tpch-build-db.sql` specifying the full path of the `tpch` folder extracted in the previous point
+ 1. Run `createdb --owner=admin -U postgres tpch` to create a new database named tpch
+ 1. Download and extract the following files: [pdq-tpch-test-data.zip](https://unioxfordnexus-my.sharepoint.com/:u:/g/personal/some3327_ox_ac_uk/ESytqq-8oyJNtF_dRq6aTrYBNtVacXhL5yP51Rf11A4v_A?e=1Lruh0)
+ 1. Change all the paths in `tpch-build-db.sql` specifying the full path of the `pdq-tpch-test-data` folder extracted in the previous point
  1. Run `psql -U admin -W tpch` to connect to the `tpch` DB
- 1. Run `\i tpch/sql/tpch-build-db.sql` (with `tphc` being the path of the `tpch` folder extracted before), to populate the DB
+ 1. Run `\i path/to/tpch-build-db.sql` (with `path/to` being the path of the `pdq-tpch-test-data` folder extracted before), to populate the DB
  1. Run `\d+` to check if the previous point worked as expected.  
 This should print a list of relations with 14 rows, 8 of _Type_ `table` and 6 of _Type_ `sequence`, all with `admin` as _Owner_. It should be similar to the following one:
 
