@@ -115,19 +115,39 @@ mvn test -f [sub-project-name]
 where `[sub-project-name]` is one of {`common`, `reasoning`, `cost`, `planner`, `runtime`, `datasources`}
 
 #### Manual installation (without Maven)
-External dependencies are managed by Maven automatically.
+External dependencies are managed by Maven automatically. The following is a list of external dependencies used by PDQ, which you should ensure are on the CLASSPATH:
 
-If you wish to build the projects outside Maven, make sure the following are on the CLASSPATH:
+| groupId                          | artifactId                  | version            |
+|----------------------------------|-----------------------------|--------------------|
+| com.beust                        | jcommander                  | 1.35               |
+| com.fasterxml.jackson.core       | jackson-databind            | 2.2.3              |
+| com.fasterxml.jackson.dataformat | jackson-dataformat-xml      | 2.2.3              |
+| com.fasterxml.jackson.jaxrs      | jackson-jaxrs-json-provider | 2.2.3              |
+| com.google.guava                 | guava                       | 16.0.1             |
+| javax.ws.rs                      | javax.ws.rs-api             | 2                  |
+| javax.xml.bind                   | jaxb-api                    | 2.4.0-b180725.0427 |
+| junit                            | junit                       | 4.11               |
+| net.sf.jgrapht                   | jgrapht                     | 0.8.3              |
+| org.apache.commons               | commons-collections4        | 4                  |
+| org.apache.commons               | commons-lang3               | 3.3.1              |
+| org.apache.jcs                   | jcs                         | 1.3                |
+| org.apache.logging.log4j         | log4j-1.2-api               | 2.13.3             |
+| org.glassfish.jaxb               | jaxb-runtime                | 2.4.0-b180725.0644 |
+| org.glassfish.jersey.core        | jersey-client               | 2.11               |
+| org.mockito                      | mockito-core                | 3.3.3              |
+| org.postgresql                   | postgresql                  | 42.2.12            |
 
-| sub-project | Internal dependencies | External dependencies |
-|:--|--|--|
-| `common` | | `junit-4.11`, `log4j2-1.2`, `guava-16`, `commons-lang3-3.3.1`, `commons-collections4-4.0`, `jgrapht-0.8.3`, `commons-io-2.4` |
-| `cost` | `common` | |
-| `datasources` | `common` | _MySQL_, _PostgreSQL_, `org.apache.jcs`, `javax.ws.rs`, `com.fasterxml.jackson.core`, `com.fasterxml.jackson.jaxrs`, `com.fasterxml.jackson.dataformat`, `org.glassfish.jersey.core`, `org.glassfish.jersey.core`|
-| `planner` | `common` | `derby-10.10`, `mysql-connector-5.1.30` |
-| `runtime` | `common` | `jcommander-1.35` |
-| `reasoning` | `common` | `derby-10.10.1.1`, `mysql-connector-5.1.30` |
-| `regression` | `runtime`, `planner` | `jcommander-1.35` |
+The following table lists dependencies by PDQ module:
+
+
+| Module      | Internal                  | External                                                                                                                                                                                   |
+|-------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| common      |                           | jcommander, guava, jaxb-api, junit, commons-collections4, commons-lang3, log4j-1.2-api, jaxb-runtime, mockito-core, postgresql                                                             |
+| datasources | common                    | jackson-databind, jackson-dataformat-xml, jackson-jaxrs-json-provider, guava, javax.ws.rs-api, jaxb-api, junit, commons-lang3, jcs, log4j-1.2-api, jersey-client, mockito-core, postgresql |
+| reasoning   | common, datasources       | guava, junit, commons-collections4, log4j-1.2-api, mockito-core                                                                                                                            |
+| cost        | common                    | guava, jaxb-api, junit, log4j-1.2-api, mockito-core                                                                                                                                        |
+| planner     | common, cost, reasoning   | guava, junit, jgrapht, commons-collections4, commons-lang3, mockito-core                                                                                                                   |
+| runtime     | common, cost, datasources | guava, log4j-1.2-api, jersey-client                                                                                                                                                        |
 
 
 ## Rules
