@@ -11,7 +11,7 @@ Those that are struck through have been removed from the `ci` branch:
 - ~~derby 10.13.1.1~~
 - ~~derbyclient 10.13.1.1~~
 - junit 4.11
-- log4j-1.2-api 2.0-rc1
+- log4j-1.2-api 2.13.3
 - guava 16.0.1
 - commons-lang3 3.3.1
 - commons-collections4 4.0
@@ -32,10 +32,19 @@ Those that are struck through have been removed from the `ci` branch:
 - postgresql 9.3-1102-jdbc41
 - jcs 1.3  (used in datasources/legacy/services/rest/RESTRelation.java)
 - javax.ws.rs-api 2.0
-- ~~jackson-databind 2.2.3~~
+- jackson-databind 2.2.3
 - jackson-jaxrs-json-provider 2.2.3
 - jackson-dataformat-xml 2.2.3
 - jersey-client 2.11
+
+and the following that are also in an upstream PDQ dependency:
+
+- jaxb-api
+- junit
+- log4j-1.2-api
+- guava
+- mockito-core
+- commons-lang3
 
 ## reasoning
 
@@ -47,11 +56,27 @@ Those that are struck through have been removed from the `ci` branch:
 - ~~jcommander 1.35~~
 - ~~mysql-connector-java 5.1.30~~
 
+and the following that are also in an upstream PDQ dependency:
+
+- junit
+- log4j-1.2-api
+- guava
+- mockito-core
+- commons-collections4
+
 ## cost
 
 The following are listed in [`cost/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/cost/pom.xml) and are all necessary:
 
 - pdq-common 1.0.0-Beta
+
+and the following that are also in an upstream PDQ dependency:
+
+- jaxb-api
+- junit
+- log4j-1.2-api
+- guava
+- mockito-core
 
 
 ## planner
@@ -66,6 +91,15 @@ The following are listed in [`planner/pom.xml`](https://github.com/michaelbenedi
 In addition the following was required, that was removed from `common`
 - jgrapht 0.8.3
 
+and the following that are also in an upstream PDQ dependency:
+
+- junit
+- guava
+- mockito-core
+- commons-collections4
+- commons-lang3
+
+
 ## runtime
 
 The following are listed in [`runtime/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/runtime/pom.xml). Those that are struck through have been removed from the `ci` branch:
@@ -75,3 +109,9 @@ The following are listed in [`runtime/pom.xml`](https://github.com/michaelbenedi
 - pdq-datasources 1.0.0-Beta
 - ~~jcs 1.3~~
 - ~~jcommander 1.35~~
+
+and the following that are also in an upstream PDQ dependency:
+
+- guava
+- jersey-client
+- log4j-1.2-api
