@@ -15,7 +15,7 @@ Those that are struck through have been removed from the `ci` branch:
 - guava 16.0.1
 - commons-lang3 3.3.1
 - commons-collections4 4.0
-- mockito-all 1.9.5
+- mockito-core 1.9.5
 - ~~jgrapht 0.8.3~~
 - ~~commons-io 2.4~~
 - ~~javax.annotation-api 1.3.2~~
