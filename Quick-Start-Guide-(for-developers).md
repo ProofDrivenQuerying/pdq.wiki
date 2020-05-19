@@ -86,7 +86,7 @@ This should print a list of relations with 14 rows, 8 of _Type_ `table` and 6 of
  1. Run `\q` to logout
 
 
-### Usage
+### Finishing installation
 
 To install the project, run
 
@@ -115,6 +115,7 @@ mvn test -f [sub-project-name]
 where `[sub-project-name]` is one of {`common`, `reasoning`, `cost`, `planner`, `runtime`, `datasources`}
 
 #### Manual installation (without Maven)
+
 External dependencies are managed by Maven automatically. The following is a list of external dependencies used by PDQ, which you should ensure are on the CLASSPATH:
 
 | groupId                          | artifactId                  | version            |
