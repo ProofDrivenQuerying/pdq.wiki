@@ -151,11 +151,9 @@ The following table lists dependencies by PDQ module:
 | runtime     | common, cost, datasources | guava, log4j-1.2-api, jersey-client                                                                                                                                                        |
 
 
-## Rules
+## Branches
 
- 1. `master` is the official, most stable version. No one works directly on it.
- 1. Do not put multiple problems in one issue. If a topic begins to diverge, form a new issue.
-
+ 1. `master` is the official, most stable version. 
 
 ## Reference
 
