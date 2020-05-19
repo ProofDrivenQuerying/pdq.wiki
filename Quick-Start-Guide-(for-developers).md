@@ -114,7 +114,7 @@ mvn test -f [sub-project-name]
 
 where `[sub-project-name]` is one of {`common`, `reasoning`, `cost`, `planner`, `runtime`, `datasources`}
 
-#### Manual installation (without Maven)
+### Manual installation (without Maven)
 
 External dependencies are managed by Maven automatically. The following is a list of external dependencies used by PDQ, which you should ensure are on the CLASSPATH:
 
