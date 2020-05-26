@@ -133,6 +133,7 @@ External dependencies are managed by Maven automatically. The following is a lis
 | org.apache.commons               | commons-lang3               | 3.3.1              |
 | org.apache.jcs                   | jcs                         | 1.3                |
 | org.apache.logging.log4j         | log4j-1.2-api               | 2.13.3             |
+| org.apache.logging.log4j         | log4j-core                  | 2.13.3             |
 | org.glassfish.jaxb               | jaxb-runtime                | 2.4.0-b180725.0644 |
 | org.glassfish.jersey.core        | jersey-client               | 2.11               |
 | org.mockito                      | mockito-core                | 3.3.3              |
@@ -143,12 +144,12 @@ The following table lists dependencies by PDQ module:
 
 | Module      | Internal                  | External                                                                                                                                                                                   |
 |-------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| common      |                           | jcommander, guava, jaxb-api, junit, commons-collections4, commons-lang3, log4j-1.2-api, jaxb-runtime, mockito-core, postgresql                                                             |
-| datasources | common                    | jackson-databind, jackson-dataformat-xml, jackson-jaxrs-json-provider, guava, javax.ws.rs-api, jaxb-api, junit, commons-lang3, jcs, log4j-1.2-api, jersey-client, mockito-core, postgresql |
-| reasoning   | common, datasources       | guava, junit, commons-collections4, log4j-1.2-api, mockito-core                                                                                                                            |
-| cost        | common                    | guava, jaxb-api, junit, log4j-1.2-api, mockito-core                                                                                                                                        |
+| common      |                           | jcommander, guava, jaxb-api, junit, commons-collections4, commons-lang3, log4j-1.2-api, log4j-core, jaxb-runtime, mockito-core, postgresql                                                             |
+| datasources | common                    | jackson-databind, jackson-dataformat-xml, jackson-jaxrs-json-provider, guava, javax.ws.rs-api, jaxb-api, junit, commons-lang3, jcs, log4j-1.2-api, log4j-core, jersey-client, mockito-core, postgresql |
+| reasoning   | common, datasources       | guava, junit, commons-collections4, log4j-1.2-api, log4j-core, mockito-core                                                                                                                            |
+| cost        | common                    | guava, jaxb-api, junit, log4j-1.2-api, log4j-core, mockito-core                                                                                                                                        |
 | planner     | common, cost, reasoning   | guava, junit, jgrapht, commons-collections4, commons-lang3, mockito-core                                                                                                                   |
-| runtime     | common, cost, datasources | guava, log4j-1.2-api, jersey-client                                                                                                                                                        |
+| runtime     | common, cost, datasources | guava, log4j-1.2-api, log4j-core, jersey-client                                                                                                                                                        |
 
 
 ## Branches
