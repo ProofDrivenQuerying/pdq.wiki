@@ -31,7 +31,10 @@ See
 https://github.com/michaelbenedikt/pdq/wiki/Parameter-files 
 
 If you do want the external database, you will need to set up the database in Postgres.
-SAY SOMETHING ABOUT VERSION OF POSTGRES
+PDQ works with [all supported Postgres versions](https://www.postgresql.org/support/versioning/) (9.5, 9.6, 10, 11, 12), and we currently test PDQ against Postgres 9.5 and 12.  Postgres 11 or newer will be required if you are installing on Windows 10.
+You can use [these instructions](https://www.postgresql.org/download/) for getting Postgres for your system.
+
+
 It can be created following these instructions in a shell (Win32 console, Terminal (macOS), Linux console, ...):
  1. Set (the specific command depends on the OS used) the variable `PGDATA` to the path where to store the data (for instance `pdq`)
  1. Run `initdb -U postgres -A trust` to initialize the DB
