@@ -184,7 +184,7 @@ The `reasoningType` can be one of:
 |      Parameter        | Description      | Default value |
 |:---------------------:|------------------|:-------------:|
 | `expectedCardinality` | The expected cardinality of a plan execution result.<br />This can be used for instance when there is way to execute the input query to obtain the ground truth. | `-1` |
-| `skipRuntime` | If true, skip the runtime test.<br />This can be used for case for actually testing runtime can be costly (e.g. web services). | `false` |
+| `skipRuntime` | If true, skip the runtime test.<br />This can be used in the case where testing runtime can be too costly (e.g. web services). | `false` |
 
 #### Runtime 
 
