@@ -118,7 +118,7 @@ For example, the TGD ∀ e n  [ Employee(e)  ➞ ∃ d WorksIn(e,d)] would be ca
 		</head>
 	</dependency>
 
-As a convenience, we allow the name attribute to be omitted from a variable.
+Note that _as a convenience, we allow the name attribute to be omitted from a variable._
 This means that the variable is distinct from all other variables in the dependency.
 For example:
 
@@ -222,6 +222,8 @@ The example above would be written in XML as:
 			<variable name="e" />
 		</head>
 	</query>
+
+As with dependencies, the variable name can be omitted, which means that it is distinct from all others.
 
 ## Plans
 
