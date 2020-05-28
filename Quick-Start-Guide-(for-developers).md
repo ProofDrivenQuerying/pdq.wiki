@@ -55,35 +55,48 @@ There is an additional database that might be relevant for developers,  the `tpc
 This is a test database and is used to test some core PDQ functionality as well as in regression tests.
   
 It can be created following these instructions (after the ones of the `pdq` database) in a shell (Win32 console, Terminal (macOS), Linux console, ...):
- 1. Run `createuser -U postgres --pwprompt --superuser admin` to create a new user (or "role") named `admin` with "superuser" privileges (and type `admin` as password)
- 1. Run `createdb --owner=admin -U postgres tpch` to create a new database named tpch
- 1. Download and extract the following files: [pdq-tpch-test-data.zip](https://unioxfordnexus-my.sharepoint.com/:u:/g/personal/some3327_ox_ac_uk/ESytqq-8oyJNtF_dRq6aTrYBNtVacXhL5yP51Rf11A4v_A?e=1Lruh0)
- 1. Change all the paths in `tpch-build-db.sql` specifying the full path of the `pdq-tpch-test-data` folder extracted in the previous point
- 1. Run `psql -U admin -W tpch` to connect to the `tpch` DB
- 1. Run `\i path/to/tpch-build-db.sql` (with `path/to` being the path of the `pdq-tpch-test-data` folder extracted before), to populate the DB
- 1. Run `\d+` to check if the previous point worked as expected.  
-This should print a list of relations with 14 rows, 8 of _Type_ `table` and 6 of _Type_ `sequence`, all with `admin` as _Owner_. It should be similar to the following one:
+1. Run `createuser -U postgres --pwprompt --superuser admin` to create a new user (or "role") named `admin` with "superuser" privileges (and type `admin` as password)
+1. Run `createdb --owner=admin -U postgres tpch` to create a new database named tpch
+1. Download and extract the following files: [pdq-tpch-test-data.zip](https://unioxfordnexus-my.sharepoint.com/:u:/g/personal/some3327_ox_ac_uk/ESytqq-8oyJNtF_dRq6aTrYBNtVacXhL5yP51Rf11A4v_A?e=1Lruh0)
+1. Change all the paths in `tpch-build-db.sql` specifying the full path of the `pdq-tpch-test-data` folder extracted in the previous point
+1. Run `psql -U admin -W tpch` to connect to the `tpch` DB
+1. Run `\i path/to/tpch-build-db.sql` (with `path/to` being the path of the `pdq-tpch-test-data` folder extracted before), to populate the DB
+1. Create the three views used for some PDQ testing:
+    ```
+    CREATE VIEW region_nation AS SELECT n.n_nationkey as nation_key, n_name as nation_name, r.r_regionkey as region_key, r_name as region_name FROM nation as n, region as r WHERE n.n_regionkey = r.r_regionkey;
+    ```
+    ```
+    CREATE VIEW order_customer AS SELECT c.c_name as cname, c.c_address as caddress, c.c_nationkey as cnation, c.c_acctbal as cactbal, o.o_orderpriority as opriority, o.o_clerk as oclerk, p.p_name as pname, p.p_brand as pbrand, p.p_type as ptype, l.l_extendedprice as lextendedprice, l.l_discount as ldiscount, l.l_tax as ltax, l.l_returnflag as lflag FROM customer as c, orders as o, lineitem as l, part as p WHERE o.o_orderkey = l.l_orderkey AND o.o_custkey = c.c_custkey AND l.l_partkey = p.p_partkey;
+    ```
+    ```
+    CREATE VIEW order_supplier AS SELECT s.s_name as sname, s.s_address as saddress, s.s_nationkey as snation, s.s_acctbal as sactbal, o.o_orderpriority as opriority, o.o_clerk as oclerk, p.p_name as pname, p.p_brand as pbrand, p.p_type as ptype, l.l_extendedprice as lextendedprice, l.l_discount as ldiscount, l.l_tax as ltax, l.l_returnflag as lflag FROM supplier as s, orders as o, lineitem as l, part as p WHERE o.o_orderkey = l.l_orderkey AND l.l_partkey = p.p_partkey AND l.l_suppkey = s.s_suppkey;
+    ```
+1. Run `\d+` to check if the previous two points worked as expected.  
+This should print a list of relations with 17 rows, 8 of _Type_ `table`, 6 of _Type_ `sequence`, and 3 of _Type_ `view`, all with `admin` as _Owner_. It should be similar to the following one:
 
-| Schema |          Name          |   Type   | Owner |    Size    | Description |
-|--------|------------------------|----------|-------|------------|-------------|
-| public | customer               | table    | admin | 29 MB      |             |
-| public | customer_c_custkey_seq | sequence | admin | 8192 bytes |             |
-| public | lineitem               | table    | admin | 950 MB     |             |
-| public | nation                 | table    | admin | 8192 bytes |             |
-| public | nation_n_nationkey_seq | sequence | admin | 8192 bytes |             |
-| public | orders                 | table    | admin | 216 MB     |             |
-| public | orders_o_orderkey_seq  | sequence | admin | 8192 bytes |             |
-| public | part                   | table    | admin | 32 MB      |             |
-| public | part_p_partkey_seq     | sequence | admin | 8192 bytes |             |
-| public | partsupp               | table    | admin | 143 MB     |             |
-| public | region                 | table    | admin | 8192 bytes |             |
-| public | region_r_regionkey_seq | sequence | admin | 8192 bytes |             |
-| public | supplier               | table    | admin | 1848 kB    |             |
-| public | supplier_s_suppkey_seq | sequence | admin | 8192 bytes |             |
+    | Schema |          Name          |   Type   | Owner |    Size    | Description |
+    |--------|------------------------|----------|-------|------------|-------------|
+    | public | customer               | table    | admin | 29 MB      |             |
+    | public | customer_c_custkey_seq | sequence | admin | 8192 bytes |             |
+    | public | lineitem               | table    | admin | 950 MB     |             |
+    | public | nation                 | table    | admin | 8192 bytes |             |
+    | public | nation_n_nationkey_seq | sequence | admin | 8192 bytes |             |
+    | public | order_customer         | view     | admin | 0 bytes    |             |
+    | public | order_supplier         | view     | admin | 0 bytes    |             |
+    | public | orders                 | table    | admin | 216 MB     |             |
+    | public | orders_o_orderkey_seq  | sequence | admin | 8192 bytes |             |
+    | public | part                   | table    | admin | 32 MB      |             |
+    | public | part_p_partkey_seq     | sequence | admin | 8192 bytes |             |
+    | public | partsupp               | table    | admin | 143 MB     |             |
+    | public | region                 | table    | admin | 8192 bytes |             |
+    | public | region_nation          | view     | admin | 0 bytes    |             |
+    | public | region_r_regionkey_seq | sequence | admin | 8192 bytes |             |
+    | public | supplier               | table    | admin | 1848 kB    |             |
+    | public | supplier_s_suppkey_seq | sequence | admin | 8192 bytes |             |
 
- 7. Run `ALTER ROLE admin WITH NOSUPERUSER;` to remove "superuser" privileges of the `admin` role
- 1. Run `\du` to confirm
- 1. Run `\q` to logout
+1. Run `ALTER ROLE admin WITH NOSUPERUSER;` to remove "superuser" privileges of the `admin` role
+1. Run `\du` to confirm
+1. Run `\q` to logout
 
 
 ### Finishing installation
