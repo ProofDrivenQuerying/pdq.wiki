@@ -47,7 +47,10 @@ and the only implemented reasoning algorithm is the Chase.
 ## ![Regression](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/pulse.svg) Regression 
 
 The `regression` sub-project features the packages and classes for regression testing in the code.
-The particular subproject or subprojects being tested (planner, runtime, end-to-end=planner and then runtime) are specified using a command line argument. The input files will be the inputs appropriate to that subproject (e.g. a plan xml file for the runtime, which must be called `expected-plan.xml`). For planner, there is also an expected-plan.xml file, which describes the output that is expected. The actual output of the planner will be compared with the expected output via some acceptance criterion.
+The particular subproject or subprojects being tested (planner, runtime, end-to-end=planner and then runtime) are specified using a command line argument. The input files will be the inputs appropriate to that subproject (e.g. a plan xml file for the runtime, which must be called `expected-plan.xml`). 
+
+For planner, in addition to the usual inputs to the planner (e.g. a query) there is also an expected-plan.xml file, which describes the output that is expected. The actual output of the planner will be compared with the expected output via some acceptance criterion. The criteria currently are based on the cost function being used in the planner: the cost function is applied to the output plan and also to the prior plan in expected-plan.xml. The comparison will require either an exact match of the cost, or an `approximate match' (within one order of magnitude). This currently depends upon what optimizations are enabled in the PDQ planner.
+ 
 For runtime, there is no expected output file, only an expected cardinality, which is given in the parameters file (case. properties).
 
 ## ![Runtime](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/zap.svg) Runtime 
