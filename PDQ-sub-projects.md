@@ -12,7 +12,7 @@
  - the [`reasoning`](#-reasoning) sub-project has two modalities:
     + takes as input a **schema** and some **facts** and produces as output the **chase** of the input program and data
     + takes as input a **schema** and a **query** and produces as output **the certain answers of the query**
- - the [`regression`](#-regression) takes as input a **folder** and a **command** (_planner_, _runtime_ or _end-to-end_), executes the specific **command** and produces as output the specific output of the **command**
+ - the [`regression`](#-regression) takes as input a **folder** and is passed as an argument (-m) a **mode** (_planner_, _runtime_ or _end-to-end_). It executes the corresponding module or modules producing the output
  - the [`gui`](#-gui) sub-project runs the **PDQ** _Graphical User Interface_
 
 ## ![Common](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg) Common
