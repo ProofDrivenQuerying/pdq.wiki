@@ -56,7 +56,7 @@ For planner, in addition to the usual inputs to the planner (e.g. a query) there
 For runtime, there is no expected output file, only an expected cardinality, which is given in the parameters file (case. properties).
 
 Running regression with planner mode overwrites the expected-plan.xml file. Running regression with the runtime
-does not record the output at all, since the output is not compared exactly.
+does not record the actual plan output at all, since the output is not compared exactly. As with planner regression, there is information about whether the tests pass, and this is sent to standard output.
 
 
 
