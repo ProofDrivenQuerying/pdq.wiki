@@ -12,7 +12,11 @@ But they do not contain any information about how to perform an access at runtim
 that describe this, with different specifications supported for database-based relations, main-memory relations (data files that are read into memory) and for relations
 accessed via web services. These files would typically be written only once per datasource. Assuming
 datasource description files are available, PDQ users would not need to be aware of the details of these specifications.
-For each access method m contained in a schema.xml file, there should be a file m.xml that contains the datasource details needed to invoke m.
+For each access method **m** contained in a schema.xml file, there should be a file **m.xml** that contains the datasource details needed to invoke **m**.
+
+The PDQ runtime will look for these methods in a directory that is listed in the case.properties file. By default
+the directory is called 'accesses'.
+
 
 
 ###  Relational database concrete access method descriptions
