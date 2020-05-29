@@ -62,7 +62,7 @@ how the lookup is implemented. For planning purposes, the abstract description i
 For runtime purposes, we will require an additional data source description file that describes the 'concrete implementation' of each access method.
 
 
-A \<view\> element is structured identically with a \<relation\>. The only difference between a view element
+A **\<view\> **element is structured identically with a \<relation\>. The only difference between a view element
 and a relation is that a view element will have associated **view definition dependencies** in
 the \<dependencies\> list.
 
