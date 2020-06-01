@@ -1,7 +1,7 @@
 # Running regression tests
 To run regression tests you need to execute the class `PDQ.java`, which lies in the `regression` project, as an application. The command line parameters should be:
 ```
- >  PDQ -m [mode] -i [folder]
+ >  PdqRegression -m [mode] -i [folder]
 ```
 Folder: either a folder with a `schema.xml` and `query.xml` file in it, or a root directory containing many of such subfolders.
 
