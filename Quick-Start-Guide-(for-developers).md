@@ -164,6 +164,24 @@ The following table lists dependencies by PDQ module:
 | planner     | common, cost, reasoning   | guava, junit, jgrapht, commons-collections4, commons-lang3, mockito-core                                                                                                                   |
 | runtime     | common, cost, datasources | guava, log4j-1.2-api, log4j-core, jersey-client                                                                                                                                                        |
 
+## Logging
+
+PDQ uses `log4j` for logging.  By default, little information will be written to logs, but this is configurable by editing the relevant `log4j2.xml` files which can be found in
+```
+<component>/main/src/resources/log4j2.xml
+```
+for each `<component>` of `common`, `planner`, `cost`, `reasoning`, `regression`, `runtime` and `gui`.
+
+These files contain a line:
+```
+<Logger name="uk.ac.ox.cs.pdq" level="WARN">
+```
+where `level` can be set to one of `ALL`, `DEBUG`, `INFO`, `WARN`, `ERROR`, `FATAL`, or `OFF`, depending on the output level you prefer.
+
+Log files are written to
+```
+<component>/log/pdq.log
+```
 
 ## Branches
 
