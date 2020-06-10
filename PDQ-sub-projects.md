@@ -41,13 +41,13 @@ An example of the use of the API to extract schema information is:
                 Properties properties = new Properties();`
 		properties.put("url", "jdbc:postgresql://localhost/");`
 		properties.put("database", "tpch");`
-		`properties.put("username", "root");`
-		`properties.put("username", "postgres");`
-		`properties.put("password", "root");`
-		`properties.put("driver","org.postgresql.Driver");		`
-		`PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();`
-		`disco.setProperties(properties);`
-		`this.schema = disco.discover();`
+		properties.put("username", "root");`
+		properties.put("username", "postgres");`
+		properties.put("password", "root");`
+		properties.put("driver","org.postgresql.Driver");		`
+		PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();`
+		disco.setProperties(properties);`
+		this.schema = disco.discover();`
 	`}`
 
 
