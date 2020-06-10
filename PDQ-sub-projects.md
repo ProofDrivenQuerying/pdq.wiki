@@ -30,9 +30,7 @@ The `datasources` sub-project features the web services and dbms connector libra
 a number of uses.
 
 One use is to read in metadata from a DBMS, populating a schema object, which can be serialized to a schema.xml
-file or used within the application for planning, reasoning, or runtime. Similarly, the sub-project
-contains an API to extract cardinality information
-from a DBMS to populate a catalog object, which can be serialized as a catalog.properties file or used directly.
+file or used within the application for planning, reasoning, or runtime. S
 Only Postgres and MySQL are supported for such extraction.
 An example of the use of the API to extract schema information is:
 
@@ -49,6 +47,17 @@ An example of the use of the API to extract schema information is:
 		`disco.setProperties(properties);`
 		`this.schema = disco.discover();`
 	`}`
+
+
+
+There is currently no code for building catalog objects with cardinality information (or a catalog.properties file) -- this has
+to be created offline. 
+
+For web services, there is no code that processes standard descriptions, but the sub-project contains code that 
+processes our own meta-data about web services and their association with access method identifiers.
+
+The access information about a DBMS or a webservice is utilized by the runtime project to implement primitive access commands.
+
 
 ## ![GUI](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg) GUI 
 
