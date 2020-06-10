@@ -7,13 +7,14 @@
 ### Overview
 
  - the [`common`](#-common) sub-project and the [`datasources`](#-datasources) can only be used as _libraries_
+ - the [`cost`](#-cost) sub-project has functionality for estimating the cost of a plan 
+ - the [`gui`](#-gui) sub-project runs the **PDQ** _Graphical User Interface_
  - the [`planner`](#-planner) sub-project takes as input a **schema** and a **query** and produces as output a **plan**
- - the [`runtime`](#-runtime) sub-project takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
  - the [`reasoning`](#-reasoning) sub-project has two modalities:
     + takes as input a **schema** and some **facts** and produces as output the **chase** of the input program and data
     + takes as input a **schema** and a **query** and produces as output **the certain answers of the query**
  - the [`regression`](#-regression) takes as input a **folder** and is passed as an argument (-m) a **mode** (_planner_, _runtime_ or _end-to-end_). It executes the corresponding module or modules producing the output
- - the [`gui`](#-gui) sub-project runs the **PDQ** _Graphical User Interface_
+ - the [`runtime`](#-runtime) sub-project takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
 
 ## ![Common](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg) Common
 
