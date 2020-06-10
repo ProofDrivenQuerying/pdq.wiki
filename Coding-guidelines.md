@@ -1,4 +1,4 @@
-This page gather coding guideline we should agree on when PDQ for the project. During code reviews, the reviewer should ensure these guidelines are respected. 
+This page gathers coding guidelines we should agree on when PDQ for the project. During code reviews, the reviewer should ensure these guidelines are respected. 
 
 
 # Code-level documentation
