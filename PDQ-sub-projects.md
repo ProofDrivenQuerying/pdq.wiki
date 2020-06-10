@@ -26,16 +26,40 @@ The `cost` sub-project features the packages and classes for plan cost estimatio
 
 ## ![Datasources](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/database.svg) Datasources
 
-The `datasources` sub-project features the web services and dbms connector libraries.
+The `datasources` sub-project features the web services and dbms connector libraries, which have
+a number of uses.
+
+One use is to read in metadata from a DBMS, populating a schema object, which can be serialized to a schema.xml
+file or used within the application for planning, reasoning, or runtime. Similarly, the sub-project
+contains an API to extract cardinality information
+from a DBMS to populate a catalog object, which can be serialized as a catalog.properties file or used directly.
+Only Postgres and MySQL are supported for such extraction.
+An example of the use of the API to extract schem information is:
+
+
+ */
+	public PostgresqlSchemaDiscoveryTest() throws BuilderException {
+		Properties properties = new Properties();
+		properties.put("url", "jdbc:postgresql://localhost/");
+		properties.put("database", "tpch");
+		properties.put("username", "root");
+		properties.put("username", "postgres");
+		properties.put("password", "root");
+		properties.put("driver","org.postgresql.Driver");		
+		int i = 0;
+		PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();
+		disco.setProperties(properties);
+		this.schema = disco.discover();
+	}
 
 ## ![GUI](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg) GUI 
 
-The `gui` sub-project contains the **PDQ** _Graphical User Interface_
+The `gui` sub-project contains the **PDQ** _Graphical User Interface_ a Java console app
 
 ## ![Planner](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/list-ordered.svg) Planner 
 
 The `planner` sub-project features classes and algorithms for planning purposes.
-The project has a number of of planning algorithms.
+The project implements a number of of planning algorithms.
 
 
 ## ![Reasoning](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/light-bulb.svg) Reasoning 
