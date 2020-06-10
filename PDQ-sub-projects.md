@@ -37,20 +37,20 @@ Only Postgres and MySQL are supported for such extraction.
 An example of the use of the API to extract schem information is:
 
 
- /**
-	public PostgresqlSchemaDiscoveryTest() throws BuilderException {
-		Properties properties = new Properties();
-		properties.put("url", "jdbc:postgresql://localhost/");
-		properties.put("database", "tpch");
-		properties.put("username", "root");
-		properties.put("username", "postgres");
-		properties.put("password", "root");
-		properties.put("driver","org.postgresql.Driver");		
-		int i = 0;
-		PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();
-		disco.setProperties(properties);
-		this.schema = disco.discover();
-	}
+ 
+> 	public PostgresqlSchemaDiscoveryTest() throws BuilderException {
+> 		Properties properties = new Properties();
+> 		properties.put("url", "jdbc:postgresql://localhost/");
+> 		properties.put("database", "tpch");
+> 		properties.put("username", "root");
+> 		properties.put("username", "postgres");
+> 		properties.put("password", "root");
+> 		properties.put("driver","org.postgresql.Driver");		
+> 		int i = 0;
+> 		PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();
+> 		disco.setProperties(properties);
+> 		this.schema = disco.discover();
+> 	}
 
 ## ![GUI](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg) GUI 
 
