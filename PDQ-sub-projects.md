@@ -34,7 +34,7 @@ file or used within the application for planning, reasoning, or runtime. Similar
 contains an API to extract cardinality information
 from a DBMS to populate a catalog object, which can be serialized as a catalog.properties file or used directly.
 Only Postgres and MySQL are supported for such extraction.
-An example of the use of the API to extract schem information is:
+An example of the use of the API to extract schema information is:
 
 
 `public PostgresqlSchemaDiscoveryTest() throws BuilderException {`
@@ -45,14 +45,6 @@ An example of the use of the API to extract schem information is:
 		`properties.put("username", "postgres");`
 		`properties.put("password", "root");`
 		`properties.put("driver","org.postgresql.Driver");		`
-		`int i = 0;`
-		`for(String n: this.relationNames) {`
-			`TmpRelation r = new TmpRelation();`
-			`r.attributes = this.attributesNames[i];`
-			`r.bindings = new AccessMethodDescriptor(this.bindingPositions[i]);`
-			`this.relations.put(n, r);`
-			`i++;`
-		`}`
 		`PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();`
 		`disco.setProperties(properties);`
 		`this.schema = disco.discover();`
