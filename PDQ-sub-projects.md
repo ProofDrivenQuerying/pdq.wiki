@@ -58,7 +58,8 @@ An example of the use of the API to extract schema information is:
 There is currently no code for building catalog objects with cardinality information (or a catalog.properties file) -- this has
 to be created offline. 
 
-For web services, there is no code that processes standard descriptions, but the sub-project contains code that 
+For web services, there is no code that processes standard descriptions of services.
+But the datasources sub-project contains code that 
 processes our own meta-data about web services and their association with access method identifiers.
 
 The access information about a DBMS or a webservice is utilized by the runtime project to implement primitive access commands.
@@ -99,4 +100,4 @@ does not record the actual plan output at all, since the output is not compared 
 
 ## ![Runtime](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/zap.svg) Runtime 
 
-The `runtime` sub-project features packages and classes with runtime execution of queries and plans. This project also contains schema and relation wrappers, to access underlying data sources such as RDBMSs and webservices.
+The `runtime` sub-project features packages and classes to support runtime execution of plans. This can be used in conjunction with the planner (that is, one creates a plan from the planner and then runs it with the runtime), or standalone.  The runtime implements the main operators of the plan language, such as joins. For accessing data it implements the descriptions of access methods, where the specification of those descriptions is in the datasources package. For example, if a datasource has an access method associated with a webservice, a datasource description describes how to generate an associate url; the runtime code will make a call to that url and process the resulting output, converting it into tuples.
