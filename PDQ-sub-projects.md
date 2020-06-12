@@ -55,7 +55,7 @@ An example of the use of the API to extract schema information is:
 
 
 
-There is currently no code for building catalog objects with cardinality information (or a catalog.properties file) -- this has
+There is currently no code for building catalog objects with cardinality information (or a [catalog.properties](https://github.com/michaelbenedikt/pdq/wiki/Input-files#datasource-catalog) file) -- this has
 to be created offline. 
 
 For web services, there is no code that processes standard descriptions of services.
