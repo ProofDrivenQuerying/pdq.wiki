@@ -41,17 +41,17 @@ An example of the use of the API to extract schema information is:
 
 `public PostgresqlSchemaDiscoveryTest() throws BuilderException {`
 
-                Properties properties = new Properties();`
-		properties.put("url", "jdbc:postgresql://localhost/");`
-		properties.put("database", "tpch");`
-		properties.put("username", "root");`
-		properties.put("username", "postgres");`
-		properties.put("password", "root");`
+                Properties properties = new Properties();
+		properties.put("url", "jdbc:postgresql://localhost/");
+		properties.put("database", "tpch");
+		properties.put("username", "root");
+		properties.put("username", "postgres");
+		properties.put("password", "root");
 		properties.put("driver","org.postgresql.Driver");		`
-		PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();`
-		disco.setProperties(properties);`
-		this.schema = disco.discover();`
-	`}`
+		PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();
+		disco.setProperties(properties);
+		this.schema = disco.discover();
+	}
 
 
 
