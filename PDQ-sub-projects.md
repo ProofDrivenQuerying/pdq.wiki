@@ -26,7 +26,10 @@ relational database management system.
 
 ## ![Cost](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/dashboard.svg) Cost
 
-The `cost` sub-project features the packages and classes for plan cost estimation
+The `cost` sub-project features the packages and classes for plan cost estimation.
+Many of the cost functions will make use of statistical information, with some simple statistics
+being recorded in a [catalog.properties](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files#catalog-files)
+file.
 
 ## ![Datasources](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/database.svg) Datasources
 
