@@ -6,7 +6,7 @@ in a catalog file: this is used by the cost and planner modules. These files are
 
 
 
-This portion of the guide explains the format of the user-level input files.
+This portion of the guide explains the format of the** user-level input files**.
 
 
 
