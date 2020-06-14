@@ -77,7 +77,7 @@ The `gui` sub-project contains the **PDQ** _Graphical User Interface_ a Java con
 ## ![Planner](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/list-ordered.svg) Planner 
 
 The `planner` sub-project features classes and algorithms for planning purposes.
-The project implements a number of planning algorithm. All of these algorithms make use of the functions from the reasoning sub-project to generate consequences of the input query and to check whether a plan is logically equivalent to the original query. They also make use of the cost functions
+The project implements a number of planning algorithms. All of these algorithms make use of the functions from the reasoning sub-project to generate consequences of the input query and to check whether a plan is logically equivalent to the original query. They also make use of the cost estimation functions
 in the cost sub-project to estimate the cost of a plan.
 
 
@@ -85,7 +85,7 @@ in the cost sub-project to estimate the cost of a plan.
 
 The `reasoning` sub-project features classes and algorithms for reasoning purposes, particularly getting the answers to a conjunctive query that are entailed by a dataset and constraints.
 Currently, the only constraints supported are tuple-generating dependencies,
-and the only implemented reasoning algorithm is the chase. Reasoning makes use of the common sub-project, and in particular depends on the ``reasoning database'' infrastructure. Reasoning can be done on top of either the home made main-memory database or an external RDMS.
+and the only implemented reasoning algorithm is the chase. Reasoning makes use of the common sub-project, and in particular depends on the `reasoning database` infrastructure. Reasoning can be done on top of either the home made main-memory database or an external RDMS.
 
 ## ![Regression](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/pulse.svg) Regression 
 
