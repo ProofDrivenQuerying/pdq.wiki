@@ -36,8 +36,8 @@ file.
 The `datasources` sub-project features the web services and dbms connector libraries, which have
 a number of uses.
 
-One use is to read in metadata from a DBMS, populating a schema object, which can be serialized to a schema.xml
-file or used within the application for planning, reasoning, or runtime. S
+One use of the datasource package is to read in metadata from a DBMS, populating a schema object, which can be serialized to a schema.xml
+file or used within the application for planning, reasoning, or runtime. 
 Only Postgres and MySQL are supported for such extraction.
 An example of the use of the API to extract schema information is:
 
@@ -65,8 +65,10 @@ For web services, there is no code that processes standard descriptions of servi
 But the datasources sub-project contains code that 
 processes our own meta-data about web services and their association with access method identifiers.
 
-The access information about a DBMS or a webservice is utilized by the runtime project to implement primitive access commands.
-
+A more important piece of functionality in the datasources sub-project concerns stroing access information about a DBMS or a webservice, which  is utilized by the runtime project to implement primitive access commands.
+An example of a webservice access description can be found [here](https://github.com/michaelbenedikt/pdq/wiki/Datasource-and-access-metadata-files#web-service-concrete-access-descriptions).
+The datasources project has the code that parses these descriptions, creating corresponding objects, which are used
+by the runtime.
 
 ## ![GUI](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg) GUI 
 
