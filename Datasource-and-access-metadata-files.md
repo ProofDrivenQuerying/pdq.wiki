@@ -4,7 +4,7 @@ DQ's executables are run with two types of files:
   - [data source/access metadata input files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files) . The  access meta-data describe lower-level details of how to access source data. They are are needed by the runtime module in order to execute plans. Statistical information on sources used in costing plans is stored
 in a catalog file: this is used by the cost and planner modules. These files are configured once per source.
 
-This part of the guide describes the data source and access metadata.
+This part of the guide describes the **data source and access metadata**.
 
 Schema files give high-level information about relations and access methods available on a relation.
 This is sufficient for the PDQ planning module.
