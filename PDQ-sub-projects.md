@@ -45,7 +45,7 @@ An example of the use of the API to extract schema information is:
 
 `public PostgresqlSchemaDiscoveryTest() throws BuilderException {
 
-                ``Properties properties = new Properties();
+                `Properties properties = new Properties();
 		properties.put("url", "jdbc:postgresql://localhost/");
 		properties.put("database", "tpch");
 		properties.put("username", "root");
