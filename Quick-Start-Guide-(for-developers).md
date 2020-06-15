@@ -36,13 +36,7 @@ This will compile all components of PDQ and, if you have Java and Maven installe
 
 You can use your favourite IDE and your preferred Git client.
 
-[Here](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ) we report some basic information about Maven, Eclipse and Git.
-
-[Here](https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub)) we report a specific step-by-step guide on how to setup Eclipse.
-
-And [here](https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-git-merge-with-Eclipse) we report some troubleshooting information for Eclipse.
-
-[[we should check all these page to be sure they are still useful]]
+[Here](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ) we report some basic information about Maven and Git, and provide some details about setting up Eclipse.
 
 ### Set-up the Database(s)
 
@@ -195,5 +189,4 @@ Log files are written to
  - **Master branch of PDQ** https://github.com/michaelbenedikt/pdq
  - **GitHub Help** https://help.github.com
  - **Roles of Maven, Eclipse and Git in PDQ** https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ
- - **Integrating Maven, Eclipse and Git(hub)** https://github.com/michaelbenedikt/pdq/wiki/Integrating-Maven,-Eclipse-and-Git(hub)
  - **Resolving conflicts after git merge with Eclipse** https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-git-merge-with-Eclipse 

@@ -1,37 +1,86 @@
-Git, Maven, Eclipse are serving completely orthogonal purposes in PDQ, and none of them are actually necessary/essential to PDQ. Integrating them should make our life easier, i.e. one can use all the functionalities provided by both Maven and Git, seemlessly within Eclipse and in command-line. 
+## IDEs such as Eclipse or IntelliJ
 
-## Eclipse 
-Eclipse is an IDE, in other words an advanced text editor. In addition to syntax colouring, it integrates various development tools, such as Git, Maven, but also refactoring and a plethora of plugins.
-Note that *nothing* in PDQ depends on Eclipse. You can perfectly code in your favourite text editor.
+[Eclipse](https://www.eclipse.org/) and [IntelliJ](https://www.jetbrains.com/idea/) are IDEs (integrated development environments): advanced text editors that give you many features that make developing software easier, such as:
+
+1. Syntax highlighting
+1. Static analysis (to catch bugs in your code as you are writing it)
+1. Tool integrations such as for Git and Maven (see below)
+1. Advanced refactoring
+1. Many other plugins
+
+Note that *nothing* in PDQ depends on an IDE. You can code perfectly well in your favourite text editor.
+
+### Importing the projects to Eclipse
+
+The following instructions explain how to import PDQ into Eclipse, which is very similar to the process for importing into other IDEs such as IntelliJ.
+
+From Eclipse menu bar, open `File > Import`.
+Then, on the popup window, choose `Git > Projects from Git`
+
+From the following window, we can either import from a local repository or directly from GitHub.
+Here we describe the former.
+
+Choose `Existing local repository`, then `Add`. Now you get to select where your repository is stored locally.
+Tick the box corresponding to `/path/to/git/folder/pdq/.git`, press `Finish`, then select `pdq`.
+
+The next window lets you decide which level of the project hierarchy you want to import into Eclipse.
+Choose the top level (Working tree...), and `Import as general project`.
+
+The next window will ask how you want to name the project in Eclipse.
+Leave it as `pdq` and press `Finish`.
+
+Now go back to the Eclipse menu bar's `File > Import`, and choose `Maven > Existing Maven Projects`.
+
+In the next windows, set the `Root directory` to `/path/to/git/folder/pdq`, then check all PDQ sub-projects.
+
+Voila. You are done.
 
 ## Git
-Git is for tracking changes in the sources, with a different philosophy than _SVN_ which we used so far.
-I am not going to detail, but again there is *nothing* in PDQ depending on Git: one can download the file once (e.g. as a ZIP file from GitHub) and built without ever installing or using Git.
+
+Git is a version control system that tracks changes in the source code of PDQ.
+It is perfectly possible to download PDQ as a zip file and use it without ever interacting with Git.
+However, Git is required for developers as it is the mechanism by which new code gets pushed to the GitHub repository.
+
+### Making changes on branches
+
+If you are using Git, from now on you never have to create additional "copies" of the project anywhere.
+You can create and switch branches, either from Eclipse or from the command line.
+Note that, even if you switch branches from command line (i.e. outside Eclipse), Eclipse will recognise and update the branch display near each project (although this often takes a few seconds).
+
+When switching branches from Eclipse, you have to right click on any of the projects, and tell which branch you want to switch to. This will switch branch for all the projects at the same time, even if you right-clicked on a single project.
 
 ## Maven
-Maven is an assembly tool, which we originally started to use mainly for dependency management but, provided you are not afraid of managing dependencies yourself, you can perfectly build and run the projects without Maven.
-In fact, that is what Eclipse does constantly when you develop. As you type code and save your class, compilation occurs with Maven taking a part of it.
 
-As mentioned about we use it in PDQ to manage all dependencies (required JAR libraries). 
-This means that there is *no library* stored in git nor in individual PDQ sub-projects for that matter.
+Maven is a build automation tool for Java projects and one of its main features is dependency management.
+Again, it is entirely possible to use PDQ without Maven if you are willing to manage the dependencies yourself.
+If you use an IDE you will likely get all the benefits of using Maven without realising it: the IDE will interact with Maven on your behalf.
+
+PDQ developers use Maven to manage all dependencies (the other Java libraries on which PDQ relies).
+This means that there is *no compiled library* stored in git nor in individual PDQ sub-projects.
 If you see one, post an issue about it: it should not be there.
 
-### How does Maven work (in PDQ):
+### How does Maven work (in PDQ)
 
-1. Each sub-project has a `pom.xml` file at its root, we contain various information about that sub-project, some ids, version number, dependencies (internal and external), and build instructions (what to build, how and where). If you are familiar with Ant, think of it as the `build.xml`.
+1. Each sub-project has a `pom.xml` file at its root which contain various information about that sub-project including the version number, plugins, dependencies (internal and external), and build instructions (what to build, how and where). If you are familiar with Ant, think of it as the `build.xml`.
 1. In addition, there is a `pom.xml` file at the root of the tree hierarchy, under `pdq/`, which instructs that all these sub-projects form a single entity: PDQ. When you run `mvn install` on the top `pom.xml`, it will simply run `mvn install` on all `pom.xml` of the sub-projects, in the correct order.
 1. When you run `mvn install` on a sub-project, it does the following:
 
     1. It looks at the dependencies listed in the pom. These are simply listed as IDs, e.g. the Guava library shows as:
- 	```
- 	<groupId>com.google.guava</groupId>
- 	<artifactId>guava</artifactId>
- 	<version>16.0.1</version>
- 	```
-	Maven checks in its local repository (a directory under `~/.m2/`) if the corresponding JAR is present.
-	If not, it will download it from a remote server, and store it locally there.
- 	On subsequent builds, it will never download guava again, unless for instance, you decide to use a newer version.
+    ```xml
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+    </dependency>
+    ```
+    Maven checks in its local repository (a directory under `~/.m2/`) if the corresponding JAR is present.
+    If not, it will download it from a remote server, and store it locally there.
+     On subsequent builds, it will never download guava again, unless for instance, you decide to use a newer version.
 
-    2. Once all the dependencies are available locally, the sources are compiled, the unit tests are run, and a JAR is put under the project's `target/` directory with the version specified in the pom. When you went to have a newer version of PDQ, you update the pom, and JARs will be built under a new name, in the `target/`.
+    1. Once all the dependencies are available locally, the sources are compiled, the unit tests are run, and a JAR is put under the project's `target/` directory with the version specified in the pom. When you went to have a newer version of PDQ, you update the pom, and JARs will be built under a new name, in the `target/`.
     2. There are other things Maven does, but I think this is enough for lesson 1 😉
 
+## External resources
+
+[Importing a maven project into eclipse from git](http://stackoverflow.com/questions/4869815/importing-a-maven-project-into-eclipse-from-git)
+
+If you get an error installing the m2e-git connector, a possible way to correct it is [here](http://stackoverflow.com/questions/20439376/maven-m2e-egit-install-failure-under-kepler)
