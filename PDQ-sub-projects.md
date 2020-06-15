@@ -18,9 +18,10 @@
 
 ## ![Common](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/archive.svg) Common
 
-The `common` sub-project features the packages and classes used across the whole application.
-It features high-level interfaces and basic code for handling FOL formulas, relation algebra, etc.
-It also contains the data management used internally in PDQ for reasoning. This includes
+The `common` sub-project features the packages and classes used across all of the other PDQ subprojects.
+It features high-level interfaces and basic code for handling FOL formulas, and basic database objects like tuples and relations. It contains the java representation of PDQ's plan language, an extension of relational algebra with support for access methods.
+
+The most involved part of the common subproject is the data management infrastructure used internally in PDQ for reasoning. This includes
 a simple database manager that implements a fragment of SQL, and an interface to an external
 relational database management system.
 
@@ -33,8 +34,8 @@ file.
 
 ## ![Datasources](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/database.svg) Datasources
 
-The `datasources` sub-project features the web services and dbms connector libraries, which have
-a number of uses.
+The `datasources` sub-project features both metadata discovery tools and classes representing
+descriptions of access method implementations, via web services and dbms connector libraries.
 
 One use of the datasource package is to read in metadata from a DBMS, populating a schema object, which can be serialized to a schema.xml
 file or used within the application for planning, reasoning, or runtime. 
