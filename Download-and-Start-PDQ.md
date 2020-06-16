@@ -99,6 +99,9 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-p`<br />`--plan`   | True  | Path to the input plan definition file. |
 
+The output will cost will be sent to standard output.
+
+
 #### Planner
 
 | Option | Required | Description |
@@ -132,6 +135,9 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 |--------|:--------:|-------------|
 | `-i`<br />`--input`  | True  | Path to the regression test case directories. |
 | `-m`<br />`--mode`   | True  | Run the `planner`, the `runtime` or an end-to-end test. |
+
+Regression does not use a command line parameter for the output. Any generated outputs will use a specified name (e.g. generated-plan.xml),
+in the same directory where the inputs lie.
 
 The format of the input files mentioned above is described [here](https://github.com/michaelbenedikt/pdq/wiki/Input-files), while the output file format is described [here](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
 
