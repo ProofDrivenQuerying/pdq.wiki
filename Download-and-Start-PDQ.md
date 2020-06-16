@@ -105,7 +105,7 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 |--------|:--------:|-------------|
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-q`<br />`--query`  | True  | Path to the input query definition file. |
-
+| `-o`<br />`--output` | False | Path to the file name to store the output plan. |
 #### Runtime
 
 | Option | Required | Description |
@@ -122,6 +122,7 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-f`<br />`--facts`  | False | Path to the folder containing files with data for the given relation.<br />(the files must be named "[RelationName].csv") |
 | `-q`<br />`--query`  | False | Path to the input query definition file. |
+| `-o`<br />`--output` | False | Path to the file name to store the reasoner output (chase or certain answers). |
 
 > Note that you must include either facts or a query.
 
