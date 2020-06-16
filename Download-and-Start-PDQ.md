@@ -99,7 +99,7 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-p`<br />`--plan`   | True  | Path to the input plan definition file. |
 
-The output will cost will be sent to standard output.
+The output cost will be sent to the console and to any other logging destinations that are enabled.
 
 
 #### Planner
