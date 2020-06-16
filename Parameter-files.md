@@ -5,7 +5,7 @@ PDQ's executables are run with two types of files:
 in a catalog file: this is used by the cost and planner modules. These files are configured once per source.
 
 
-This portion of the guide explains the format of the parameter files.
+This portion of the guide explains the format of the **parameter files.**
 
 
 Each project comes with its own `pdq-<project>.properties` files, read when the program starts up, and which contains project-specific information. 
