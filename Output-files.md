@@ -22,4 +22,3 @@ Using the `-o`/`--output` parameter the user can specify the path to the output 
 The output of the Runtime execution is saved as CSV file, following the standard conventions.
 
 
-## Reasoner output files
