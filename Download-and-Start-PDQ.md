@@ -133,7 +133,7 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 | `-i`<br />`--input`  | True  | Path to the regression test case directories. |
 | `-m`<br />`--mode`   | True  | Run the `planner`, the `runtime` or an end-to-end test. |
 
-The format of the files mentioned above is described in [a dedicated page](https://github.com/michaelbenedikt/pdq/wiki/Input-files).
+The format of the input files mentioned above is described [here](https://github.com/michaelbenedikt/pdq/wiki/Input-files), while the output file format is described [here](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
 
 
 ### Running via the GUI
