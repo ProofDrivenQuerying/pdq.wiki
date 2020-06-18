@@ -10,7 +10,6 @@
 ### 📃 [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
-  - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
   - [Creating and running the executable jar file](https://github.com/michaelbenedikt/pdq/wiki/Creating-and-running-the-PDQ-jar-file)
   - [PDQ WebApp architecture and deployment](https://github.com/michaelbenedikt/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)

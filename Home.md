@@ -90,7 +90,6 @@ Please choose your topic from the following list or from the sidebar on the righ
 ### [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
-  - [Versioning](https://github.com/michaelbenedikt/pdq/wiki/Versioning-guidelines)
   - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
 
 ### [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)

@@ -65,19 +65,66 @@ If you see one, post an issue about it: it should not be there.
 1. In addition, there is a `pom.xml` file at the root of the tree hierarchy, under `pdq/`, which instructs that all these sub-projects form a single entity: PDQ. When you run `mvn install` on the top `pom.xml`, it will simply run `mvn install` on all `pom.xml` of the sub-projects, in the correct order.
 1. When you run `mvn install` on a sub-project, it does the following:
 
-    1. It looks at the dependencies listed in the pom. These are simply listed as IDs, e.g. the Guava library shows as:
+    It looks at the dependencies listed in the pom. These are simply listed as IDs, e.g. the Guava library shows as:
+
     ```xml
     <dependency>
         <groupId>com.google.guava</groupId>
         <artifactId>guava</artifactId>
     </dependency>
     ```
+
     Maven checks in its local repository (a directory under `~/.m2/`) if the corresponding JAR is present.
     If not, it will download it from a remote server, and store it locally there.
-     On subsequent builds, it will never download guava again, unless for instance, you decide to use a newer version.
+    On subsequent builds, it will never download guava again, unless for instance, you decide to use a newer version.
 
-    1. Once all the dependencies are available locally, the sources are compiled, the unit tests are run, and a JAR is put under the project's `target/` directory with the version specified in the pom. When you went to have a newer version of PDQ, you update the pom, and JARs will be built under a new name, in the `target/`.
-    2. There are other things Maven does, but I think this is enough for lesson 1 😉
+    Once all the dependencies are available locally, the sources are compiled, the unit tests are run, and a JAR is put under the project's `target/` directory with the version specified in the pom. When you went to have a newer version of PDQ, you update the pom, and JARs will be built under a new name, in the `target/`.
+
+### Maven ID management
+
+In addition to version, Maven needs certain identifiers to *name* projects and sub-projects:
+
+* Group Id: is an ID that allows gathering components under a single umbrella. You can think of is as a namespace. The one we use in PDQ is `uk.ac.ox.cs.pdq`
+* Artifact Id: is an ID for individual component, typically projects and sub-projects. In our case, the top level pdq project has Artifact Id `pdq`, and each individual sub-project `pdq-<sub-project-name>`
+
+These actually never need to be changed, but they  are important as they are used by Maven for (internal) dependency management. They will also be used as global identifier, if we want to have PDQ available on some public repository one day.
+
+### Editing `pom.xml`
+
+For routine development of PDQ it should be rare to make changes to the pom.xml, but the following would require changes to be made:
+
+* Adding a new dependency to a sub project:
+
+    If the dependency is already used in PDQ, but not in the sub project, it should be specified in the `<dependencies>` block, e.g.
+
+    ```xml
+    <!-- In pdq/sub-project/pom.xml -->
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+    </dependency>
+    ```
+
+    If the dependency is new to PDQ, you must also specify it in the base `pom.xml` in the `<dependencyManagement>` block, *with a version number*, as well as in the sub project's `pom.xml` *without a version number* (as above), e.g.:
+
+    ```xml
+    <!-- In pdq/pom.xml -->
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>16.0.1</version>
+    </dependency>
+    ```
+
+* Changing a plugin or dependency version. All version information is kept in the top level `pom.xml` and only requires changing there.
+
+* Changing the version number of PDQ. Every `pom.xml` including at the top level and in sub projects declares a version number. These should (probably) all be changed at once.
+
+* Refactoring the main class entry point for a sub project. If, for instance, you changed `PdqRegression` to `RegressionPdq` you would need to update the `pom.xml` in `pdq/regression` and update:
+
+    ```xml
+    <mainClass>uk.ac.ox.cs.pdq.regression.RegressionPdq</mainClass>
+    ```
 
 ## External resources
 
