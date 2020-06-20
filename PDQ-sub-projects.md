@@ -44,20 +44,20 @@ Only Postgres and MySQL are supported for such extraction.
 An example of the use of the API to extract schema information is:
 
 
-```java public PostgresqlSchemaDiscoveryTest() throws BuilderException {`     
-
+```java 
+public PostgresqlSchemaDiscoveryTest() throws BuilderException {
                 Properties properties = new Properties();
 		properties.put("url", "jdbc:postgresql://localhost/");
 		properties.put("database", "tpch");
 		properties.put("username", "root");
 		properties.put("username", "postgres");
 		properties.put("password", "root");
-		properties.put("driver","org.postgresql.Driver");		``
+		properties.put("driver","org.postgresql.Driver");		
 		PostgresqlSchemaDiscoverer disco = new PostgresqlSchemaDiscoverer();
 		disco.setProperties(properties);
 		this.schema = disco.discover();
 	}
-
+```
 
 
 There is currently no code for building catalog objects with cardinality information (or a [catalog.properties](https://github.com/michaelbenedikt/pdq/wiki/Input-files#datasource-catalog) file) -- this has
