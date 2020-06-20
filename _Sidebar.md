@@ -5,7 +5,7 @@
   - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
   - [Parameter files](https://github.com/michaelbenedikt/pdq/wiki/Parameter-files)
   - [User-level Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files)
-  - [Datasource and access metadata files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files)
+  - [Datasource and access metadata files](https://github.com/michaelbenedikt/pdq/wiki/Datasource-and-access-metadata-files)
   - [Output files](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
 ### 📃 [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
