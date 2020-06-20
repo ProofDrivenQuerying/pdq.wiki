@@ -44,7 +44,7 @@ Only Postgres and MySQL are supported for such extraction.
 An example of the use of the API to extract schema information is:
 
 
-`public PostgresqlSchemaDiscoveryTest() throws BuilderException {`     
+```java public PostgresqlSchemaDiscoveryTest() throws BuilderException {`     
 
                 Properties properties = new Properties();
 		properties.put("url", "jdbc:postgresql://localhost/");
