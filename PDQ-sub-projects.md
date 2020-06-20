@@ -30,7 +30,11 @@ relational database management system.
 The `cost` sub-project features the packages and classes for plan cost estimation.
 Many of the cost functions will make use of statistical information, with some simple statistics
 being recorded in a [catalog.properties](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files#catalog-files)
-file.
+file. The main entry point will take as input a plan.xml file (in the format described
+[here](https://github.com/michaelbenedikt/pdq/wiki/Input-files#plans). The type of estimation algorithm used and the filename holding the catalog information can be pass in [optional parameters](https://github.com/michaelbenedikt/pdq/wiki/Parameter-files). Alternatively, the user can specify a 
+ "configuration file" -- that is, a 
+case.properties files, which will include entries telling what kind of estimation function is being used
+and a pointer to the catalog file.
 
 ## ![Datasources](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/database.svg) Datasources
 
