@@ -1,5 +1,6 @@
-The git repository contains the code for a rest api that wraps some of the PDQ functionality, a web-based GUI,
-and some demonstration webservices that are used as datasources by the GUI.  Here we comment on how these can be installed for those who are interested in modifyingany of them.  Currently the PDQ demo is running at pdq-webapp.cs.ox.ac.uk, using a server with tomcat running on port 80 (locally it is also available from port 8080). 
+The git repository contains the code for a REST api that wraps some of the PDQ functionality, 
+ some demonstration webservices that are used as datasources for testing the PDQ runtime, and a web-based GUI
+that makes use of both the REST API and the demonstration services.  Here we comment on how these can be installed for those who are interested in modifyingany of them.  Currently the PDQ demo is running at pdq-webapp.cs.ox.ac.uk, using a server with tomcat running on port 80 (locally it is also available from port 8080). 
 
 We need 3 webapps on this server:
  - The pdqWebapp project usually deployed as "webapp". This contains example web service implementations used by unit tests and both GUIs.
