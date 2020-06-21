@@ -16,6 +16,6 @@
 
 ### 👩‍💻 [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
   - [Developer Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
-  - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
+  - [Roles of Maven, Eclipse, and Git in PDQ](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Running regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-regression-tests)
   - [PDQ software dependencies](https://github.com/michaelbenedikt/pdq/wiki/Dependencies)
