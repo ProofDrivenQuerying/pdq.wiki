@@ -67,7 +67,8 @@ In the example below, an access method XML_WEB_ACCESS_METHOD is described in a f
 The file describes the attributes returned by the service and their mapping to attributes in the relation.
 It also describes which attributes are inputs -- in this case, it is only nationkey.
 The template or the post-parameter can be used to describe how the input values are passed.
-The different inputs are referred to by their index; in the example there is only one input, with index 0, and it is passed as a value through post.
+The different inputs are referred to by their index within the set of all inputs; in the example there is only one input attribute, and
+thus only one index, namely 0. The value for this attribute is passed as a value through post.
 
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
