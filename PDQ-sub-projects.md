@@ -103,7 +103,8 @@ For runtime, there is no expected output file, only an expected cardinality, whi
 Running regression with planner mode overwrites the expected-plan.xml file. Running regression with the runtime
 does not record the actual plan output at all, since the output is not compared exactly. As with planner regression, there is information about whether the tests pass, and this is sent to standard output.
 
-
+A run of regression produces a summary file which encodes the time of the run, placed in a subdirectory TestResults/current
+relative to the directory in which the application is run.
 
 ## ![Runtime](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/zap.svg) Runtime 
 
