@@ -60,6 +60,9 @@ Here is an example:
 </Access>
 ```
 
+For parameter values that are passed through the query string, rather than via post, one just puts the placeholder {i} in
+the url-template.
+
 ### Web service concrete access descriptions
 
 For each access m implemented by a REST web service, we have an XML document describing how m is implemented.
