@@ -60,8 +60,6 @@ Here is an example:
 </Access>
 ```
 
-For parameter values that are passed through the query string, rather than via post, one just puts the placeholder {i} in
-the url-template.
 
 ### Web service concrete access descriptions
 
@@ -84,6 +82,9 @@ thus only one index, namely 0. The value for this attribute is passed as a value
     <post-parameter name="n_nationkey" value="{0}"/>
 </Access>
 ```
+
+For parameter values that are passed through the query string, rather than via post, one just puts the placeholder {i} in
+the url-template.
 
 
 ### Main memory access descriptions. 
