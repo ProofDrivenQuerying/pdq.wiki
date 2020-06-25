@@ -28,7 +28,7 @@ one finds in JDBC or ODBC. It also describes mappings between attributes in the 
 the attributes of the access method in the schema.xml file, allowing some renaming of attributes.
 Here is an example:
  
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Access access-type="DB_ACCESS_METHOD" name="m1" relation-name="customer">
     <attribute name="c_custkey" type="java.lang.Integer" input="false" mapsToRelationAttribute="c_custkey"/>
@@ -71,7 +71,7 @@ The template or the post-parameter can be used to describe how the input values 
 The different inputs are referred to by their index within the set of all inputs; in the example there is only one input attribute, and
 thus only one index, namely 0. The value for this attribute is passed as a value through post.
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Access access-type="XML_WEB_ACCESS_METHOD" name="mt_4" relation-name="TestRelation1">
     <attribute name="n_name" type="java.lang.String" input="false" mapsToRelationAttribute="name"/>
@@ -93,7 +93,7 @@ An access can be implemented by reading in data from a data file. In this case t
 just gives the name of the file and a mapping of attribute names.
 In the example below, the access method m10 on relation nation is implemented by looking
 up in a file located at ./data/nation_m10.csv : 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Access access-type="IN_MEMORY_ACCESS_METHOD" name="m10" relation-name="nation">
     <attribute name="n_nationkey" type="java.lang.Integer" input="false" mapsToRelationAttribute="n_nationkey"/>
