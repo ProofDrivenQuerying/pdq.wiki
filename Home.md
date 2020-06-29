@@ -96,7 +96,7 @@ to the web services and console GUI.  George Konstantinidis worked on the revisi
 and planner, while Stefano Germano worked on the testing, refactoring, and packaging of the software.
 
 The management of the release of PDQ 1.0, which included setting up continuous integration infrastructure, testing, debugging, and re-factoring, 
-was done by Fergus Cooper.
+was done by Fergus Cooper with assistance from Stefano Germano.
 
 
 ## Navigation
