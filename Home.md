@@ -74,6 +74,31 @@ For more details, here are some references that explain the details of several a
   + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](https://arxiv.org/pdf/1706.07936.pdf)
   + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
 
+## How did PDQ come about?
+
+The PDQ project has been run by Michael Benedikt.
+The developers of the first version of PDQ are Julien Leblay and Efthymia Tsamoura.
+
+The principle developers of the current revamped version of PDQ, PDQ 1.0, are Gabor Gyorkei and Efthymia Tsamoura.
+This version contains:
+  *  a cleaner plan language
+  *  a complete different internal data management architecture for reasoning, including a home-made main memory database so that PDQ can be used without any external DBMS
+  *  a simplified and more robust planning architecture,
+  *  support for more cost functions, including those based on histogram statistics
+  *  a simplified specification language for web service wrappers
+  *  support for the chasebench format for TGDs and queries
+  *  a more robust runtime
+
+The Web GUI and Rest interfaces for PDQ 1.0 was developed by Camilo Ortiz.
+
+Tim Hobson helped in the development of the runtime used in the revised version, and Mark Ridler contributed
+to the web services and console GUI.  George Konstantinidis worked on the revision of the data management architecture
+and planner, while Stefano Germano worked on the testing, refactoring, and packaging of the software.
+
+The management of the release of PDQ 1.0, which included setting up continuous integration infrastructure, testing, debugging, and re-factoring, 
+was done by Fergus Cooper.
+
+
 ## Navigation
 
 Please choose your topic from the following list or from the sidebar on the right.
