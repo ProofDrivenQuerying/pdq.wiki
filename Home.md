@@ -77,7 +77,7 @@ For more details, here are some references that explain the details of several a
 ## How did PDQ come about?
 
 The PDQ project has been run by Michael Benedikt.
-The developers of the first version of PDQ are Julien Leblay and Efthymia Tsamoura.
+The developers of the first version of PDQ were Julien Leblay and Efthymia Tsamoura.
 
 The principle developers of the current revamped version of PDQ, PDQ 1.0, are Gabor Gyorkei and Efthymia Tsamoura.
 This version contains:
