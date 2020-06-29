@@ -15,11 +15,11 @@ We refer the users to the guides of the manufacturers for the specific instructi
 ## Installation
 
 ### Download the source code
-Using the functionalities provided by GitHub, clone or download the sources of the project from [the master branch](https://github.com/michaelbenedikt/pdq).
+Using the functionalities provided by GitHub, clone or download the sources of the project from [the master branch](https://github.com/ProofDrivenQuerying/pdq).
 
 For example, from the command line,
 ```
-$ git clone https://github.com/michaelbenedikt/pdq
+$ git clone https://github.com/ProofDrivenQuerying/pdq
 ```
 More information at https://help.github.com.
 
@@ -36,14 +36,14 @@ This will compile all components of PDQ and, if you have Java and Maven installe
 
 You can use your favourite IDE and your preferred Git client.
 
-[Here](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ) we report some basic information about Maven and Git, and provide some details about setting up Eclipse.
+[Here](https://github.com/ProofDrivenQuerying/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ) we report some basic information about Maven and Git, and provide some details about setting up Eclipse.
 
 ### Set-up the Database(s)
 
 Two databases are relevant to PDQ.
 
 The first one is the `pdq` database that can be used to store the results of PDQ's reasoning process.
-The set-up of this database is described in the [user start guide](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ).
+The set-up of this database is described in the [user start guide](https://github.com/ProofDrivenQuerying/pdq/wiki/Download-and-Start-PDQ).
 
 There is an additional database that might be relevant for developers,  the `tpch` database.
 This is a test database and is used to test some core PDQ functionality as well as in regression tests.
@@ -186,7 +186,7 @@ Log files are written to
  - **Java** https://www.java.com
  - **Apache Maven** https://maven.apache.org
  - **PostgreSQL** https://www.postgresql.org
- - **Master branch of PDQ** https://github.com/michaelbenedikt/pdq
+ - **Master branch of PDQ** https://github.com/ProofDrivenQuerying/pdq
  - **GitHub Help** https://help.github.com
- - **Roles of Maven, Eclipse and Git in PDQ** https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ
- - **Resolving conflicts after git merge with Eclipse** https://github.com/michaelbenedikt/pdq/wiki/Resolving-conficts-after-git-merge-with-Eclipse 
+ - **Roles of Maven, Eclipse and Git in PDQ** https://github.com/ProofDrivenQuerying/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ
+ - **Resolving conflicts after git merge with Eclipse** https://github.com/ProofDrivenQuerying/pdq/wiki/Resolving-conficts-after-git-merge-with-Eclipse 

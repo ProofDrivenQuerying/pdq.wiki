@@ -106,18 +106,18 @@ Please choose your topic from the following list or from the sidebar on the righ
 | 💻 [User Guides](#user-guides) | 📃 [Development guidelines](#development-guidelines) | 👩‍💻 [Developer Guides](#developer-guides) |
 | :---------: | :---------: | :---------: |
 
-### [User Guides](https://github.com/michaelbenedikt/pdq/wiki/User-Guides)
-  - [PDQ sub-projects](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects)
-  - [Download and Start PDQ](https://github.com/michaelbenedikt/pdq/wiki/Download-and-Start-PDQ)
-  - [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files)
-  - [Output files](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
+### [User Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/User-Guides)
+  - [PDQ sub-projects](https://github.com/ProofDrivenQuerying/pdq/wiki/PDQ-sub-projects)
+  - [Download and Start PDQ](https://github.com/ProofDrivenQuerying/pdq/wiki/Download-and-Start-PDQ)
+  - [Input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files)
+  - [Output files](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
 
-### [Development guidelines](https://github.com/michaelbenedikt/pdq/wiki/Development-guidelines)
-  - [Coding](https://github.com/michaelbenedikt/pdq/wiki/Coding-guidelines)
-  - [Testing](https://github.com/michaelbenedikt/pdq/wiki/Testing-guidelines)
-  - [Source control (Git)](https://github.com/michaelbenedikt/pdq/wiki/Git-Process)
+### [Development guidelines](https://github.com/ProofDrivenQuerying/pdq/wiki/Development-guidelines)
+  - [Coding](https://github.com/ProofDrivenQuerying/pdq/wiki/Coding-guidelines)
+  - [Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
+  - [Source control (Git)](https://github.com/ProofDrivenQuerying/pdq/wiki/Git-Process)
 
-### [Developer Guides](https://github.com/michaelbenedikt/pdq/wiki/Developer-Guides)
-  - [Quick Start Guide](https://github.com/michaelbenedikt/pdq/wiki/Quick-Start-Guide-(for-developers))
-  - [Intro to Maven, Eclipse, Github](https://github.com/michaelbenedikt/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
-  - [Running regression tests](https://github.com/michaelbenedikt/pdq/wiki/Running-regression-tests)
+### [Developer Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/Developer-Guides)
+  - [Quick Start Guide](https://github.com/ProofDrivenQuerying/pdq/wiki/Quick-Start-Guide-(for-developers))
+  - [Intro to Maven, Eclipse, Github](https://github.com/ProofDrivenQuerying/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
+  - [Running regression tests](https://github.com/ProofDrivenQuerying/pdq/wiki/Running-regression-tests)

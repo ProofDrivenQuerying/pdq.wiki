@@ -10,7 +10,7 @@ Here the command line instructions are given:
 
 Grab a complete copy of a repository (general command):
 ```
-git clone https://github.com/michaelbenedikt/pdq.git
+git clone https://github.com/ProofDrivenQuerying/pdq.git
 ```
 (this gets the complete copy of the repository, but you will only see a branch if you
 switch to it using git checkout)
@@ -27,7 +27,7 @@ You can grab a specific branch e.g., the master using
 ```
 git fetch origin master
 ```
-or  with the full name, e.g. `git fetch https://github.com/michaelbenedikt/pdq.git master`
+or  with the full name, e.g. `git fetch https://github.com/ProofDrivenQuerying/pdq.git master`
 
 ## A process for making a fix that doesn't require a review (e.g. renaming)
 
@@ -125,7 +125,7 @@ Right now the branch size-estimation has a subproject called cardinality while o
 
 In general we should implement a change at the highest level where it is applicable. However, if the change has been implemented in, say, sizeestimation, and then we find out we want to to make it into review, we either redo the change manually in review (and then merge review into sizeestimation), or use the cherry pick command described [here](http://stackoverflow.com/questions/449541/how-do-you-merge-selective-files-with-git-merge),  which allows you to pick particular commits made in sizeestimation and re-commit them in review but without merging.
 
-An even more proper way of always committing changes anywhere is by creating new branches. See [here](https://github.com/michaelbenedikt/pdq/wiki/Git-Process#a-typical-bug-fix-on-some-branch-master-or-staging-or-other-that--needs-a-review).
+An even more proper way of always committing changes anywhere is by creating new branches. See [here](https://github.com/ProofDrivenQuerying/pdq/wiki/Git-Process#a-typical-bug-fix-on-some-branch-master-or-staging-or-other-that--needs-a-review).
 
 
 ## Additional comments:

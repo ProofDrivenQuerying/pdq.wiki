@@ -1,13 +1,13 @@
 This guide explains step-by-step how to download and run **PDQ**. 
 
-First of all, remember that **PDQ** is composed of [8 sub-projects that can be used independently](https://github.com/michaelbenedikt/pdq/wiki/PDQ-sub-projects).
+First of all, remember that **PDQ** is composed of [8 sub-projects that can be used independently](https://github.com/ProofDrivenQuerying/pdq/wiki/PDQ-sub-projects).
 
 
 ## Downloading
 
 **_Easy!_**
 
-Go to [our Releases page on GitHub](https://github.com/michaelbenedikt/pdq/releases) and download the JAR file.
+Go to [our Releases page on GitHub](https://github.com/ProofDrivenQuerying/pdq/releases) and download the JAR file.
 
 You can choose downloading the full project (`PDQ_v.X.X.X_full.jar`) or just one (or more) of the sub-projects (`PDQ_v.X.X.X_common.jar`, `PDQ_v.X.X.X_cost.jar`, `PDQ_v.X.X.X_datasources.jar`, `PDQ_v.X.X.X_gui.jar`, `PDQ_v.X.X.X_planner.jar`, `PDQ_v.X.X.X_reasoning.jar`, `PDQ_v.X.X.X_regression.jar`, `PDQ_v.X.X.X_runtime.jar`).
 
@@ -28,7 +28,7 @@ large amounts of data you will probably want to use the external DBMS.
 
 Note that whether or not the in-memory database is used or not is controlled by a parameter, `useInternalDatabaseManager` which defaults to true (i.e. use the in-memory by default).
 See
-https://github.com/michaelbenedikt/pdq/wiki/Parameter-files 
+https://github.com/ProofDrivenQuerying/pdq/wiki/Parameter-files 
 
 If you do want the external database, you will need to set up the database in Postgres.
 PDQ works with [all supported Postgres versions](https://www.postgresql.org/support/versioning/) (9.5, 9.6, 10, 11, 12), and we currently test PDQ against Postgres 9.5 and 12.  Postgres 11 or newer will be required if you are installing on Windows 10.
@@ -139,7 +139,7 @@ The output cost will be sent to the console and to any other logging destination
 Regression does not use a command line parameter for the output. Any generated outputs will use a specified name (e.g. generated-plan.xml),
 in the same directory where the inputs lie.
 
-The format of the input files mentioned above is described [here](https://github.com/michaelbenedikt/pdq/wiki/Input-files), while the output file format is described [here](https://github.com/michaelbenedikt/pdq/wiki/Output-files)
+The format of the input files mentioned above is described [here](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files), while the output file format is described [here](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
 
 
 ### Running via the GUI

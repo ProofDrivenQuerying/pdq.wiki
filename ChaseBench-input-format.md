@@ -6,7 +6,7 @@ Some of this information can also be found on the
 
 Note that this format is only relevant for the `reasoning` module.
 
-As reported in the [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files) document, we can have different input files for describing **schemas**, **dependencies**, **facts** and **queries**.
+As reported in the [Input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files) document, we can have different input files for describing **schemas**, **dependencies**, **facts** and **queries**.
 
 
 ## Schema
@@ -25,7 +25,7 @@ R {
 }
 ```
 
-We refer to the _relations_ description in the [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files#relations) document for a detailed description.
+We refer to the _relations_ description in the [Input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files#relations) document for a detailed description.
 
 
 ## Dependency
@@ -44,7 +44,7 @@ is straightforwardly expressed as:
 R(?x, ?y), S(?z,1,?y) -> S(?y, 2, ?z) .
 ```
 
-We refer to the _dependencies_ description in the [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files#dependencies) document for a detailed description.
+We refer to the _dependencies_ description in the [Input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files#dependencies) document for a detailed description.
 
 
 ## Data
@@ -84,4 +84,4 @@ is straightforwardly expressed as:
 q01(?e) <-  WorkedIn(22, ?d), WorkedIn(?e, ?d) .
 ```
 
-We refer to the _queries_ description in the [Input files](https://github.com/michaelbenedikt/pdq/wiki/Input-files#queries) document for a detailed description.
+We refer to the _queries_ description in the [Input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files#queries) document for a detailed description.

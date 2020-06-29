@@ -2,7 +2,7 @@
 
 ## common
 
-The following are listed in [`common/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/common/pom.xml).
+The following are listed in [`common/pom.xml`](https://github.com/ProofDrivenQuerying/pdq/blob/master/common/pom.xml).
 Those that are struck through have been removed from the `ci` branch:
 
 - jcommander 1.35
@@ -24,7 +24,7 @@ Those that are struck through have been removed from the `ci` branch:
 
 ## datasources
 
-The following are listed in [`datasources/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/datasources/pom.xml).
+The following are listed in [`datasources/pom.xml`](https://github.com/ProofDrivenQuerying/pdq/blob/master/datasources/pom.xml).
 Those that are struck through have been removed from the `ci` branch:
 
 - pdq-common 1.0.0-Beta
@@ -48,7 +48,7 @@ and the following that are also in an upstream PDQ dependency:
 
 ## reasoning
 
-The following are listed in [`reasoning/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/reasoning/pom.xml).
+The following are listed in [`reasoning/pom.xml`](https://github.com/ProofDrivenQuerying/pdq/blob/master/reasoning/pom.xml).
 Those that are struck through have been removed from the `ci` branch:
 
 - pdq-common 1.0.0-Beta
@@ -66,7 +66,7 @@ and the following that are also in an upstream PDQ dependency:
 
 ## cost
 
-The following are listed in [`cost/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/cost/pom.xml) and are all necessary:
+The following are listed in [`cost/pom.xml`](https://github.com/ProofDrivenQuerying/pdq/blob/master/cost/pom.xml) and are all necessary:
 
 - pdq-common 1.0.0-Beta
 
@@ -81,7 +81,7 @@ and the following that are also in an upstream PDQ dependency:
 
 ## planner
 
-The following are listed in [`planner/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/planner/pom.xml). Those that are struck through have been removed from the `ci` branch:
+The following are listed in [`planner/pom.xml`](https://github.com/ProofDrivenQuerying/pdq/blob/master/planner/pom.xml). Those that are struck through have been removed from the `ci` branch:
 
 - pdq-common 1.0.0-Beta
 - pdq-cost 1.0.0-Beta
@@ -102,7 +102,7 @@ and the following that are also in an upstream PDQ dependency:
 
 ## runtime
 
-The following are listed in [`runtime/pom.xml`](https://github.com/michaelbenedikt/pdq/blob/master/runtime/pom.xml). Those that are struck through have been removed from the `ci` branch:
+The following are listed in [`runtime/pom.xml`](https://github.com/ProofDrivenQuerying/pdq/blob/master/runtime/pom.xml). Those that are struck through have been removed from the `ci` branch:
 
 - pdq-common 1.0.0-Beta
 - pdq-cost 1.0.0-Beta

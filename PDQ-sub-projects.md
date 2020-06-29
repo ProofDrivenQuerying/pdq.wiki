@@ -29,9 +29,9 @@ relational database management system.
 
 The `cost` sub-project features the packages and classes for plan cost estimation.
 Many of the cost functions will make use of statistical information, with some simple statistics
-being recorded in a [catalog.properties](https://github.com/michaelbenedikt/pdq/wiki/Datasource-files#catalog-files)
+being recorded in a [catalog.properties](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-files#catalog-files)
 file. The main entry point will take as input a plan.xml file (in the format described
-[here](https://github.com/michaelbenedikt/pdq/wiki/Input-files#plans). The type of estimation algorithm used and the filename holding the catalog information is passed within a [parameters file](https://github.com/michaelbenedikt/pdq/wiki/Parameter-files).
+[here](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files#plans). The type of estimation algorithm used and the filename holding the catalog information is passed within a [parameters file](https://github.com/ProofDrivenQuerying/pdq/wiki/Parameter-files).
 
 ## ![Datasources](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/database.svg) Datasources
 
@@ -60,7 +60,7 @@ public PostgresqlSchemaDiscoveryTest() throws BuilderException {
 ```
 
 
-There is currently no code for building catalog objects with cardinality information (or a [catalog.properties](https://github.com/michaelbenedikt/pdq/wiki/Input-files#datasource-catalog) file) -- this has
+There is currently no code for building catalog objects with cardinality information (or a [catalog.properties](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files#datasource-catalog) file) -- this has
 to be created offline. 
 
 For web services, there is no code that processes standard descriptions of services.
@@ -68,7 +68,7 @@ But the datasources sub-project contains code that
 processes our own meta-data about web services and their association with access method identifiers.
 
 A more important piece of functionality in the datasources sub-project concerns stroing access information about a DBMS or a webservice, which  is utilized by the runtime project to implement primitive access commands.
-An example of a webservice access description can be found [here](https://github.com/michaelbenedikt/pdq/wiki/Datasource-and-access-metadata-files#web-service-concrete-access-descriptions).
+An example of a webservice access description can be found [here](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files#web-service-concrete-access-descriptions).
 The datasources project has the code that parses these descriptions, creating corresponding objects, which are used
 by the runtime.
 
