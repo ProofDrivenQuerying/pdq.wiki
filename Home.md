@@ -82,7 +82,7 @@ The developers of the first version of PDQ were Julien Leblay and Efthymia Tsamo
 The principle developers of the current revamped version of PDQ, PDQ 1.0, are Gabor Gyorkei and Efthymia Tsamoura.
 This version contains:
   *  a cleaner plan language
-  *  a complete different internal data management architecture for reasoning, including a home-made main memory database so that PDQ can be used without any external DBMS
+  *  a complete differently internal data management architecture for reasoning, including a home-made main memory database so that PDQ can be used without any external DBMS
   *  a simplified and more robust planning architecture,
   *  support for more cost functions, including those based on histogram statistics
   *  a simplified specification language for web service wrappers
