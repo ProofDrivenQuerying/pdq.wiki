@@ -93,7 +93,7 @@ This version contains:
 The Web GUI and Rest interfaces for PDQ 1.0 were developed by Camilo Ortiz.
 
 Tim Hobson helped in the development of the runtime of PDQ 1.0, while Mark Ridler contributed
-to the web services and console GUI.  George Konstantinidis worked on the revision of the data management architecture
+to the web service wrapper infrastructure and console GUI.  George Konstantinidis worked on the revision of the data management architecture
 and planner, while Stefano Germano worked on the testing, refactoring, and packaging of the software.
 
 The management of the release of PDQ 1.0, which included setting up continuous integration infrastructure, testing, debugging, and re-factoring, 
