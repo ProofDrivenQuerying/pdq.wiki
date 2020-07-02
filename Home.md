@@ -7,7 +7,8 @@
 
 ## What is **PDQ**?
 
-**PDQ (Proof-Driven Querying)** is a platform for generating _query plans_ over semantically-interconnected data sources with diverse access interfaces.
+**PDQ (Proof-Driven Querying)** is a platform for dealing with a number of problems involving reasoning and data
+access. For example, it can be used for generating _query plans_ over semantically-interconnected data sources with diverse access interfaces.
 
 ## What is **PDQ** for?
 
