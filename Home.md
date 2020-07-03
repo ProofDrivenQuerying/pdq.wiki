@@ -103,22 +103,3 @@ was done by Fergus Cooper with assistance from Stefano Germano.
 ## Navigation
 
 Please choose your topic from the sidebar on the right.
-
-| 💻 [User Guides](#user-guides) | 📃 [Development guidelines](#development-guidelines) | 👩‍💻 [Developer Guides](#developer-guides) |
-| :---------: | :---------: | :---------: |
-
-### [User Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/User-Guides)
-  - [PDQ sub-projects](https://github.com/ProofDrivenQuerying/pdq/wiki/PDQ-sub-projects)
-  - [Download and Start PDQ](https://github.com/ProofDrivenQuerying/pdq/wiki/Download-and-Start-PDQ)
-  - [Input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files)
-  - [Output files](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
-
-### [Development guidelines](https://github.com/ProofDrivenQuerying/pdq/wiki/Development-guidelines)
-  - [Coding](https://github.com/ProofDrivenQuerying/pdq/wiki/Coding-guidelines)
-  - [Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
-  - [Source control (Git)](https://github.com/ProofDrivenQuerying/pdq/wiki/Git-Process)
-
-### [Developer Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/Developer-Guides)
-  - [Quick Start Guide](https://github.com/ProofDrivenQuerying/pdq/wiki/Quick-Start-Guide-(for-developers))
-  - [Intro to Maven, Eclipse, Github](https://github.com/ProofDrivenQuerying/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
-  - [Running regression tests](https://github.com/ProofDrivenQuerying/pdq/wiki/Running-regression-tests)
