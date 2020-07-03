@@ -9,13 +9,23 @@ First of all, remember that **PDQ** is composed of [8 sub-projects that can be u
 
 Go to [our Releases page on GitHub](https://github.com/ProofDrivenQuerying/pdq/releases) and download the JAR file.
 
-You can choose downloading the full project (`PDQ_v.X.X.X_full.jar`) or just one (or more) of the sub-projects (`PDQ_v.X.X.X_common.jar`, `PDQ_v.X.X.X_cost.jar`, `PDQ_v.X.X.X_datasources.jar`, `PDQ_v.X.X.X_gui.jar`, `PDQ_v.X.X.X_planner.jar`, `PDQ_v.X.X.X_reasoning.jar`, `PDQ_v.X.X.X_regression.jar`, `PDQ_v.X.X.X_runtime.jar`).
+You can download the following executable jar files that contain all dependencies:
 
-And they can even be used as libraries!
+* `pdq-planner-x.y.z-executable.jar`
+* `pdq-reasoning-x.y.z-executable.jar`
+* `pdq-runtime-x.y.z-executable.jar`
+* `pdq-main-x.y.z-executable.jar`
 
-> Note that we recommend to download the full project (`PDQ_v.X.X.X_full.jar`).  
-> Note that the JARs of the sub-projects overlap (for instance `runtime` contains also `common` and `datasources` since it depends on them)
+> We recommend you download the full project (`pdq-main-x.y.z-executable.jar`) which packages the whole of PDQ, and lets you run each component.
 
+You can also download the following libraries if you wish to include PDQ functionality in your project:
+
+* `pdq-common-x.y.z.jar`
+* `pdq-cost-x.y.z.jar`
+* `pdq-datasources-x.y.z.jar`
+* `pdq-planner-x.y.z.jar`
+* `pdq-reasoning-x.y.z.jar`
+* `pdq-runtime-x.y.z.jar`
 
 ## Database set-up
 
@@ -50,20 +60,19 @@ You can access **PDQ** functionality in 2 different ways:
  - [any functionality via the command-line](#running-via-command-line)
  - [planning and runtime functionality via the GUI](#running-via-the-gui)
 
-Note that in the following we refer to the JAR of the full project (`PDQ_v.X.X.X_full.jar`), although each command can be executed by the specific sub-project it refers to.
+Note that in the following we refer to the JAR of the full project (`pdq-main-x.y.z-executable.jar`), although each command can be executed by the specific sub-project it refers to.
 
 ### Accessing any PDQ functionality via command-line
 
 To run via command-line, open your favourite shell and run the following command:
 
 ```
-java -jar PDQ_v.X.X.X_full.jar [<MODULE> <OPTIONS>]
+java -jar pdq-main-x.y.z-executable.jar [<MODULE> <OPTIONS>]
 ```
 
 > Note that if you do not specify any `<MODULE>`, the GUI will start
 
 Where `<MODULE>` is one of:
-
 
 - `cost`
   + To estimate the cost
@@ -75,6 +84,8 @@ Where `<MODULE>` is one of:
   + To perform the planning and/or run the plan
 - `reasoning`
   + To perform the chase
+- `gui`
+  + To run the GUI
 
 There are `<OPTIONS>` common to all the `<MODULE>`:
 
