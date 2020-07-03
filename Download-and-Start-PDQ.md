@@ -45,14 +45,14 @@ It can be created following these instructions in a shell (Win32 console, Termin
 
 ## Running
 
-You can run **PDQ** in 2 different ways:
+You can access **PDQ** functionality in 2 different ways:
 
- - [via command-line](#running-via-command-line)
- - [via the GUI](#running-via-the-gui)
+ - [any functionality via the command-line](#running-via-command-line)
+ - [planning and runtime functionality via the GUI](#running-via-the-gui)
 
 Note that in the following we refer to the JAR of the full project (`PDQ_v.X.X.X_full.jar`), although each command can be executed by the specific sub-project it refers to.
 
-### Running via command-line
+### Accessing any PDQ functionality via command-line
 
 To run via command-line, open your favourite shell and run the following command:
 
@@ -144,11 +144,12 @@ The format of the input files mentioned above is described [here](https://github
 
 ### Running via the GUI
 
+The GUI can be run via the command line as described above.
+
 This is the initial screen of **PDQ**:
 
 ![PDQ GUI](https://www.cs.ox.ac.uk/projects/pdq/Screenshot_PDQ.png)
 
-To make it appear, just double-click on the JAR file (if you have Java associated with JAR files, otherwise run it from command-line, [as explained above](#running-via-the-gui)).
 
-Then follow [the video available in the **PDQ** webpage](https://www.cs.ox.ac.uk/projects/pdq#ui).
-
+This gives access to the ability to plan and to run plans. Wee the video available in the **PDQ** webpage](https://www.cs.ox.ac.uk/projects/pdq#ui)
+for details.
