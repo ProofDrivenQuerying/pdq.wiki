@@ -102,7 +102,7 @@ was done by Fergus Cooper with assistance from Stefano Germano.
 
 ## Navigation
 
-Please choose your topic from the following list or from the sidebar on the right.
+Please choose your topic from the following list or from below or from the sidebar on the right.
 
 | 💻 [User Guides](#user-guides) | 📃 [Development guidelines](#development-guidelines) | 👩‍💻 [Developer Guides](#developer-guides) |
 | :---------: | :---------: | :---------: |
