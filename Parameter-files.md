@@ -71,9 +71,7 @@ The `cardinalityEstimationType` can be one of:
 | `NAIVE` | Naive cardinality estimation, based on external defined constant join/selectivity reduction factors |
 
 
-#### Datasources
 
-[[I believe we should put the DB options, but they are in the `common` package]]
 
 #### Planner 
 
