@@ -74,7 +74,9 @@ by the runtime.
 
 ## ![GUI](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/device-desktop.svg) GUI 
 
-The `gui` sub-project contains the **PDQ** _Graphical User Interface_ a Java console app
+The `gui` sub-project contains the **PDQ** _Graphical User Interface_ a Java console app.
+There is also a web-based GUI, and you can find a demo of it
+[here](http://pdq-webapp.cs.ox.ac.uk/react-ui/).
 
 ## ![Planner](https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/list-ordered.svg) Planner 
 
