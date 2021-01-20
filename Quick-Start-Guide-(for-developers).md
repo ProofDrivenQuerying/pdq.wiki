@@ -51,7 +51,7 @@ This is a test database and is used to test some core PDQ functionality as well 
 It can be created following these instructions (after the ones of the `pdq` database) in a shell (Win32 console, Terminal (macOS), Linux console, ...):
 1. Run `createuser -U postgres --pwprompt --superuser admin` to create a new user (or "role") named `admin` with "superuser" privileges (and type `admin` as password)
 1. Run `createdb --owner=admin -U postgres tpch` to create a new database named tpch
-1. Download and extract the following files: [pdq-tpch-test-data.zip](https://unioxfordnexus-my.sharepoint.com/:u:/g/personal/some3327_ox_ac_uk/ESytqq-8oyJNtF_dRq6aTrYBNtVacXhL5yP51Rf11A4v_A?e=1Lruh0)
+1. Download and extract the following files: [pdq-tpch-test-data.zip](https://www.cs.ox.ac.uk/projects/pdq/share/pdq-tpch-test-data.zip)
 1. Change all the paths in `tpch-build-db.sql` specifying the full path of the `pdq-tpch-test-data` folder extracted in the previous point
 1. Run `psql -U admin -W tpch` to connect to the `tpch` DB
 1. Run `\i path/to/tpch-build-db.sql` (with `path/to` being the path of the `pdq-tpch-test-data` folder extracted before), to populate the DB
