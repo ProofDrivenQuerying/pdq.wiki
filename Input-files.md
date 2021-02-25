@@ -236,6 +236,9 @@ For example, here is a plan annotated with a cost of 10. The plan does an access
 using an access method that requires no input. The output of the access is a set of rows in Udirectory, which
 are renamed to be c0 and c2. This output is used to make an access to relation Profinfo, using an access method that requires a value for position 0 of Profinfo.
 
+Note that currently we include in each <relation> element occurring within the plan
+a list of all the attributes and all the access methods on that relation.
+
 
 ```\<?xml version="1.0" encoding="UTF-8" standalone="yes"?\>
     <RelationalTermWithCost type="DependentJoinTerm">
