@@ -121,4 +121,6 @@ RE:Udirectory		CA:3
 
 ```
 
-It says that the scenario deals with 2 relations. 
+It says that the scenario deals with 2 relations, and it provides some (unrealistic) cardinality
+information about each.  The relations have one access method each, and it provides information about the
+number of returned tuples per access.
