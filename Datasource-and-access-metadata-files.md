@@ -110,7 +110,7 @@ Each relation may also have a catalog.properties file giving some statistical in
 For a relation that is stored in a database, PDQ can extract these files from reading the database manager's catalog
 automatically. But for web services there must be rewritten by hand.
 
-Here is an example catalog file for a web service:
+Here is an example catalog file for an example university schema, which might be implemented by a web service:
 
 ```
 
