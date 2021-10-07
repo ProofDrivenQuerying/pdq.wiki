@@ -61,7 +61,6 @@ The `costType` can be one of:
 | `COUNT_NUMBER_OF_ACCESSED_RELATIONS` | Estimates the cost as the sum of all accesses in a plan |
 | `TEXTBOOK` | Estimates the cost through some externally defined cost function.<br/>Currently, this defaults to the white box cost functions relying on textbox cost estimation techniques |
 | `BLACKBOX_DB` | Estimates the cost by translating the query to SQL and asking its cost to a database |
-| `INVERSE_LENGTH` | Experimental: estimates the cost as the number of atoms in a plan |
 | `NUMBER_OF_OUTPUT_TUPLES_PER_ACCESS` | Estimates the cost as the sum of the estimated result size per invocation associated to each access method used in a plan |
 
 The `cardinalityEstimationType` can be one of:
