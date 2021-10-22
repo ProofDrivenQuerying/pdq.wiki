@@ -108,3 +108,11 @@ Here is a set of simple rules:
  - `log.info`: use for messages that are always useful, e.g. events marking the beginning and the end of a important tasks.
  - `log.debug`: use for messages that carrying more details than `log.info`, that is useful for debugging but typically to detailed for common use.
  - `log.trace`: use for very fine-grained printing, e.g. what people would usually use `System.out.println` for. These should basically not be committed.
+
+In the log4j2.xml the following logger level types are used
+- `level="ALL"` = Logs all the below mentioned types in a log file.
+- `level="FATAL"` = Logs all where `log.fatal` is used into a log file.
+- `level="ERROR"` = Logs all where `log.error` is used into a log file.
+- `level="WARNING"` = Logs all where `log.warning` is used into a log file.
+- `level="INFO"` = Logs all where `log.info` is used into a log file.
+- `level="DEBUG"` = Logs all where `log.debug` is used into a log file.
