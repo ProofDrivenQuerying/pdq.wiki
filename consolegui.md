@@ -1,4 +1,4 @@
-### [Home](https://github.com/ProofDrivenQuerying/pdq/wiki)
+
 
 ### 💻 [User Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/User-Guides)
   - [PDQ sub-projects](https://github.com/ProofDrivenQuerying/pdq/wiki/PDQ-sub-projects)
