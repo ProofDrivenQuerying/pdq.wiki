@@ -2,7 +2,7 @@
 # Console Gui how to run
 
 
-## How to run the console (non-Web) Gui **PDQ**?
+## How to run the console (non-Web) Gui
 
 **Console Gui** Has three ways to start 
 1. from the command line pdq-main
