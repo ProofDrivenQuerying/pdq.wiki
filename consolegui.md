@@ -1,10 +1,15 @@
 ![PDQ logo](https://www.cs.ox.ac.uk/projects/pdq/images/pdq-logo.svg)
-# Console Gui how to run
+# How to run PDQ's "Consule Gui:
 
 
 ## How to run the console (non-Web) Gui
 
-**Console Gui** Has three ways to start 
+PDQ has two GUI packages. One is a webgui, which uses rest services to access PDQ's planning functionality.
+There is an instance of this GUI currently running at Oxford, but developers can make use of it and extend it.
+There is also a **Console Gui** available as a java application. This is more convenient for running locally. Like the web gui
+it is only for planning. But it supports customization of the various planning parameters that is not available in the web guit.
+
+There are three ways to start the console gui:
 1. from the command line pdq-main
 2. compile pdq-gui into a jar and run as a executable 
 3. run via your favorite IDE
