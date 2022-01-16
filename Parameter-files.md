@@ -90,7 +90,7 @@ The `cardinalityEstimationType` can be one of:
 | `successDominanceType` | Type of success dominance checks to use. Only required in conjunction with DAG planning algorithms | `OPEN` |
 | `followUpHandling` | Specifies how follow-up joins should be handled.<br />(only applies to DAG planning algorithms) | `MINIMAL` |
 | `iterativeExecutorType` | Type of iterative executor to use (only applies to DAG planning algorithms) | `MULTITHREADED` |
-| `dagThreads` | Number of threads to use in the first phase of a parallel DAG planning algorithm | `50` |
+| `dagThreads` | Number of threads to use in the parallel DAG planning algorithm (where different threads explore different subplans/subproofs in the  search space) | `10` |
 | `depthThreshold` | Threshold for the DEPTH_THROTTLING validator | `2` |
 | `useInternalDatabase` | If true, we will use an Internal database manager instead of the external one. | `true` |
 | `dagThreadTimeout` | DAG thread timeout value. should be smaller then the main reasoning timeout | `120000` |
