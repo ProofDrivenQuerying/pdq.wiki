@@ -11,8 +11,8 @@
  - the [`gui`](#-gui) sub-project runs the **PDQ** _Graphical User Interface_
  - the [`planner`](#-planner) sub-project takes as input a **schema** and a **query** and produces as output a **plan**
  - the [`reasoning`](#-reasoning) sub-project has two modalities:
-    + takes as input a **schema** and some **facts** and produces as output the **chase** of the input program and data
-    + takes as input a **schema** and a **query** and produces as output **the certain answers of the query**
+    + takes as input a **schema** an external list of **facts** and produces as output the **chase** of the input program and data
+    + takes as input a **schema** some **facts** and a **query** and produces as output **the certain answers of the query**
  - the [`regression`](#-regression) takes as input a **folder** and is passed as an argument (-m) a **mode** (_planner_, _runtime_ or _end-to-end_). It executes the corresponding module or modules producing the output
  - the [`runtime`](#-runtime) sub-project takes as input a **schema** , a **plan** and **executable access method descriptors** and it runs the plan, producing as output the **answers** to the **query**
 
