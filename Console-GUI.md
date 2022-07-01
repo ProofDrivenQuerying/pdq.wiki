@@ -5,7 +5,7 @@ This is more convenient for running locally.
 Like the Web-GUI it is only for planning.
 But it supports customization of the various planning parameters that is not available in the Web-GUI.
 
-[[ADD SCREENSHOT HERE]]
+![PDQ GUI](https://www.cs.ox.ac.uk/projects/pdq/Screenshot_PDQ.png)
 
 ### How to run the Console-GUI
 
