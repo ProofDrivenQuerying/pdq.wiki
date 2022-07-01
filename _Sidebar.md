@@ -1,6 +1,8 @@
 ### [Home](https://github.com/ProofDrivenQuerying/pdq/wiki)
 
+
 ### 💻 [User Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/User-Guides)
+
   - [PDQ sub-projects](https://github.com/ProofDrivenQuerying/pdq/wiki/PDQ-sub-projects)
   - [Download and Start PDQ](https://github.com/ProofDrivenQuerying/pdq/wiki/Download-and-Start-PDQ)
   - [Files](https://github.com/ProofDrivenQuerying/pdq/wiki/Files)
@@ -8,16 +10,22 @@
     - [User-level Input](https://github.com/ProofDrivenQuerying/pdq/wiki/User-level-Input-files)
     - [Datasource and access metadata](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files)
     - [Output](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
-  - [Console GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/consolegui)
-  - [Web GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/webgui)
+  - GUI info
+    - [Console](https://github.com/ProofDrivenQuerying/pdq/wiki/consolegui)
+    - [Web](https://github.com/ProofDrivenQuerying/pdq/wiki/webgui)
+
+
 ### 📃 [Development guidelines](https://github.com/ProofDrivenQuerying/pdq/wiki/Development-guidelines)
+
   - [Coding](https://github.com/ProofDrivenQuerying/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
   - [Source control (Git)](https://github.com/ProofDrivenQuerying/pdq/wiki/Git-Process)
   - [Creating and running the executable jar file](https://github.com/ProofDrivenQuerying/pdq/wiki/Creating-and-running-the-PDQ-jar-file)
   - [PDQ WebApp architecture and deployment](https://github.com/ProofDrivenQuerying/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)
 
+
 ### 👩‍💻 [Developer Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/Developer-Guides)
+
   - [Developer Quick Start Guide](https://github.com/ProofDrivenQuerying/pdq/wiki/Quick-Start-Guide-(for-developers))
   - [Roles of Maven, Eclipse, and Git in PDQ](https://github.com/ProofDrivenQuerying/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Running regression tests](https://github.com/ProofDrivenQuerying/pdq/wiki/Running-regression-tests)
