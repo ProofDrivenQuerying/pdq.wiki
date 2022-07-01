@@ -12,7 +12,7 @@
     - [Output](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
   - [GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/GUI)
     - [Console](https://github.com/ProofDrivenQuerying/pdq/wiki/consolegui)
-    - [Web](https://github.com/ProofDrivenQuerying/pdq/wiki/webgui)
+    - [Web](https://github.com/ProofDrivenQuerying/pdq/wiki/Web-GUI)
 
 
 ### 📃 [Development guidelines](https://github.com/ProofDrivenQuerying/pdq/wiki/Development-guidelines)
