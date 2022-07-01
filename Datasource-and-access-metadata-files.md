@@ -4,26 +4,25 @@ This part of the guide describes the **data source and access metadata**.
 
 Schema files give high-level information about relations and access methods available on a relation.
 This is sufficient for the PDQ planning module.
-But they do not contain any information about how to perform an access at runtime. PDQ has separate specification files
-that describe this, with different specifications supported for database-based relations, main-memory relations (data files that are read into memory) and for relations
-accessed via web services. These files would typically be written only once per datasource. Assuming
-datasource description files are available, PDQ users would not need to be aware of the details of these specifications.
-For each access method **m** contained in a schema.xml file, there should be a file **m.xml** that contains the datasource details needed to invoke **m**.
+But they do not contain any information about how to perform an access at runtime.
+PDQ has separate specification files that describe this, with different specifications supported for database-based relations, main-memory relations (data files that are read into memory) and for relations accessed via web services.
+These files would typically be written only once per datasource.
+Assuming datasource description files are available, PDQ users would not need to be aware of the details of these specifications.
+For each access method `m` contained in a `schema.xml` file, there should be a file `m.xml` that contains the datasource details needed to invoke `m`.
 
-The PDQ runtime will look for these methods in a directory that is listed in the case.properties file. By default
-the directory is called 'accesses'.
-
-
+The PDQ runtime will look for these methods in a directory that is listed in the `case.properties` file. By default the directory is called 'accesses'.
 
 ###  Relational database concrete access method descriptions
 
 A very simple datasource description describes a relation stored in a relational database.
-The data source description has some basic connectivity information for the DB (see the key-value
-pairs contained in \<dbproperties\> below); this is analogous to what
+The data source description has some basic connectivity information for the DB (see the key-value pairs contained in `<dbproperties>` below); this is analogous to what
 one finds in JDBC or ODBC. It also describes mappings between attributes in the real DB and
-the attributes of the access method in the schema.xml file, allowing some renaming of attributes.
-Here is an example:
- 
+the attributes of the access method in the `schema.xml` file, allowing some renaming of attributes.
+
+
+<details>
+  <summary>Show an example</summary>
+
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Access access-type="DB_ACCESS_METHOD" name="m1" relation-name="customer">
@@ -56,16 +55,20 @@ Here is an example:
 </Access>
 ```
 
+</details>
 
 ### Web service concrete access descriptions
 
-For each access m implemented by a REST web service, we have an XML document describing how m is implemented.
-In the example below, an access method XML_WEB_ACCESS_METHOD is described in a file myaccess.xml.
+For each access `m` implemented by a REST web service, we have an XML document describing how m is implemented.
+In the example below, an access method `XML_WEB_ACCESS_METHOD` is described in a file `myaccess.xml`.
 The file describes the attributes returned by the service and their mapping to attributes in the relation.
-It also describes which attributes are inputs -- in this case, it is only nationkey.
+It also describes which attributes are inputs -- in this case, it is only `nationkey`.
 The template or the post-parameter can be used to describe how the input values are passed.
-The different inputs are referred to by their index within the set of all inputs; in the example there is only one input attribute, and
-thus only one index, namely 0. The value for this attribute is passed as a value through post.
+The different inputs are referred to by their index within the set of all inputs; in the example there is only one input attribute, and thus only one index, namely `0`.
+The value for this attribute is passed as a value through post.
+
+<details>
+  <summary>Show an example</summary>
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -79,16 +82,21 @@ thus only one index, namely 0. The value for this attribute is passed as a value
 </Access>
 ```
 
-For parameter values that are passed through the query string, rather than via post, one just puts the placeholder {i} in
-the url-template.
+</details>
 
+For parameter values that are passed through the query string, rather than via post, one just puts the placeholder `{i}` in the url-template.
 
 ### Main memory access descriptions. 
 
-An access can be implemented by reading in data from a data file. In this case the implementation description
-just gives the name of the file and a mapping of attribute names.
-In the example below, the access method m10 on relation nation is implemented by looking
-up in a file located at ./data/nation_m10.csv : 
+An access can be implemented by reading in data from a data file.
+In this case the implementation description just gives the name of the file and a mapping of attribute names.
+
+<details>
+  <summary>Show an example</summary>
+
+In the example below, the access method `m10` on relation nation is implemented by looking
+up in a file located at `./data/nation_m10.csv`
+
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Access access-type="IN_MEMORY_ACCESS_METHOD" name="m10" relation-name="nation">
@@ -100,11 +108,16 @@ up in a file located at ./data/nation_m10.csv :
 </Access>
 ```
 
+</details>
+
 ### Catalog files
 
 Each relation may also have a catalog.properties file giving some statistical information used to cost plans.
-For a relation that is stored in a database, PDQ can extract these files from reading the database manager's catalog
-automatically. But for web services there must be rewritten by hand.
+For a relation that is stored in a database, PDQ can extract these files from reading the database manager's catalog automatically.
+But for web services there must be rewritten by hand.
+
+<details>
+  <summary>Show an example</summary>
 
 Here is an example catalog file for an example university schema, which might be implemented by a web service:
 
@@ -117,6 +130,7 @@ RE:Udirectory		CA:3
 
 ```
 
-It says that the scenario deals with 2 relations, and it provides some (unrealistic) cardinality
-information about each.  The relations have one access method each, and it provides information about the
-number of returned tuples per access.
+It says that the scenario deals with 2 relations, and it provides some (unrealistic) cardinality information about each.
+The relations have one access method each, and it provides information about the number of returned tuples per access.
+
+</details>
