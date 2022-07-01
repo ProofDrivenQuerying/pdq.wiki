@@ -19,22 +19,28 @@ Parameters are specific for each sub-project, in the following we provide the de
 
 #### Common
 
+<details>
+  <summary>Show all parameters</summary>
+
 |           Parameter          | Description                                                                       | Default value |
 |:----------------------------:|-----------------------------------------------------------------------------------|:-------------:|
-| `seed`                       | Randomizer seed shared by all randomizer across the PDQ libraries                 | `0`             |
-| `timeout`                    | Time limit (in ms)                                                                | `∞`             |
-|                              |                                                                                   |               |
+| `seed`                       | Randomizer seed shared by all randomizer across the PDQ libraries                 | `0`           |
+| `timeout`                    | Time limit (in ms)                                                                | `∞`           |
 | `databaseDriver`             | Canonical name of the driver class for the internal database used by the reasoner |               |
 | `connectionUrl`              | Connection URL for the internal database used by the reasoner                     |               |
 | `databaseName`               | Name of the internal database used by the reasoner                                |               |
 | `databaseUser`               | Username for the internal database used by the reasoner                           |               |
 | `databasePassword`           | Password for the internal database used by the reasoner                           |               |
-| `numberOfThreads`            | The number of threads and connections to access the database                      | `10`            |
-| `useInternalDatabaseManager` | True in case the internal database manager should be used                         | `true`          |
-| `factsAreUnique`             | The database should have a constraint for making every fact unique                | `false`         |
+| `numberOfThreads`            | The number of threads and connections to access the database                      | `10`          |
+| `useInternalDatabaseManager` | True in case the internal database manager should be used                         | `true`        |
+| `factsAreUnique`             | The database should have a constraint for making every fact unique                | `false`       |
 
+</details>
 
 #### Cost
+
+<details>
+  <summary>Show all parameters</summary>
 
 |          Parameter          | Description                                                                                                                                                                                                               | Default value |
 |:---------------------------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------:|
@@ -63,10 +69,13 @@ The `cardinalityEstimationType` can be one of:
 |:---------------------------:|-------------|
 | `NAIVE` | Naive cardinality estimation, based on external defined constant join/selectivity reduction factors |
 
+</details>
 
 
+#### Planner
 
-#### Planner 
+<details>
+  <summary>Show all parameters</summary>
 
 |      Parameter        | Description      | Default value |
 |:---------------------:|------------------|:-------------:|
@@ -149,8 +158,12 @@ The `iterativeExecutorType` can be one of:
 |:---------------------------:|-------------|
 | `MULTITHREADED` | Multi-threaded executor for runningDAG planning rounds in parallel |
 
+</details>
 
-#### Reasoning 
+#### Reasoning
+
+<details>
+  <summary>Show all parameters</summary>
 
 |      Parameter        | Description      | Default value |
 |:---------------------:|------------------|:-------------:|
@@ -170,19 +183,28 @@ The `reasoningType` can be one of:
 | `KTERMINATION_CHASE` | Restricted chase, where the number of rule firing rounds is bounded by a constant `K` |
 | `PARALLEL_EGD_CHASE` | Runs the parallel EGD chase algorithm |
 
-#### Regression 
+</details>
+
+#### Regression
+
+<details>
+  <summary>Show all parameters</summary>
 
 |      Parameter        | Description      | Default value |
 |:---------------------:|------------------|:-------------:|
 | `expectedCardinality` | The expected cardinality of a plan execution result.<br />This can be used to record the cardinality that was obtained before. Note that often there is no way to execute the input query to obtain the ground truth. | `-1` |
 | `skipRuntime` | If true, skip the runtime test.<br />This can be used in the case where testing runtime can be too costly (e.g. web services). | `false` |
 
-#### Runtime 
+</details>
+
+#### Runtime
+
+<details>
+  <summary>Show all parameters</summary>
 
 |      Parameter        | Description      | Default value |
 |:---------------------:|------------------|:-------------:|
 | `tuplesLimit` | The maximum number of output tuples | |
 | `accessDirectory` | Relative or absolute location of the access directory | |
 
-
-
+</details>
