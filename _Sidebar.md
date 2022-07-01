@@ -10,7 +10,7 @@
     - [User-level Input](https://github.com/ProofDrivenQuerying/pdq/wiki/User-level-Input-files)
     - [Datasource and access metadata](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files)
     - [Output](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
-  - GUI info
+  - [GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/GUI)
     - [Console](https://github.com/ProofDrivenQuerying/pdq/wiki/consolegui)
     - [Web](https://github.com/ProofDrivenQuerying/pdq/wiki/webgui)
 
