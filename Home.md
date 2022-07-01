@@ -4,11 +4,14 @@
  - [What is **PDQ**?](#what-is-pdq)
  - [What is **PDQ** for?](#what-is-pdq-for)
  - [How does **PDQ** work?](#how-does-pdq-work)
+ - [How did **PDQ** come about?](#how-did-pdq-come-about)
+
 
 ## What is **PDQ**?
 
 **PDQ (Proof-Driven Querying)** is a platform for dealing with a number of problems involving reasoning and data
 access. For example, it can be used for generating _query plans_ over semantically-interconnected data sources with diverse access interfaces.
+
 
 ## What is **PDQ** for?
 
@@ -22,6 +25,7 @@ For example, **PDQ** can provide a solution for querying data available through 
 **PDQ** works by generating query plans from proofs that a query is answerable. The **PDQ** planner performs optimization via exploring a space of proofs, with each proof corresponding to a different plan.
 
 The scenarios above require reasoning with queries and constraints. Included in  **PDQ** is a module for deriving logical consequences of a database under a set of integrity constraints, where the constraints take the form of logical formulas known as dependencies. This module can be used stand-alone, allowing **PDQ** to be utilized to solve other problems involving reasoning with dependencies, such as data exchange.
+
 
 ## How does **PDQ** work?
 
@@ -74,6 +78,7 @@ For more details, here are some references that explain the details of several a
 - _When Can We Answer Queries Using Result-bounded Data Interfaces_ - Antoine Amarilli and Michael Benedikt<br/>PODS 2018
   + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/file-pdf.svg"/> Paper](https://arxiv.org/pdf/1706.07936.pdf)
   + [<img src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/note.svg"/> Slides]()
+
 
 ## How did PDQ come about?
 
