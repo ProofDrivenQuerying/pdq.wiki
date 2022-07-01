@@ -18,4 +18,6 @@ When you run the gui it will create a hidden folder called .pdq which stores all
 
 Before the application starts is does a check to see if a .pdq folder is present if not it will unzip the defaults.zip and create a new .pdq folder.
 
+A video of the GUI in action can be found on the [PDQ project page at Oxford](http://www.cs.ox.ac.uk/projects/pdq/home.html)
+
 
