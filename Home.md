@@ -80,7 +80,7 @@ For more details, here are some references that explain the details of several a
 The PDQ project has been run by Michael Benedikt.
 The developers of the first version of PDQ were Julien Leblay and Efthymia Tsamoura.
 
-The principle developers of the current revamped version of PDQ, PDQ 1.0, are Gabor Gyorkei and Efthymia Tsamoura.
+The principle developers of the current revamped version of PDQ, PDQ 2.0, are Gabor Gyorkei and Efthymia Tsamoura.
 This version contains:
   *  a cleaner plan language
   *  a completely differently internal data management architecture for reasoning, including a home-made main memory database so that PDQ can be used without any external DBMS
@@ -90,13 +90,13 @@ This version contains:
   *  support for the chasebench format for TGDs and queries
   *  a more robust runtime
 
-The Web GUI and Rest interfaces for PDQ 1.0 were developed by Camilo Ortiz.
+The Web GUI and Rest interfaces for PDQ 2.0 were developed by Camilo Ortiz.
 
-Tim Hobson helped in the development of the runtime of PDQ 1.0, while Mark Ridler contributed
+Tim Hobson helped in the development of the runtime of PDQ 2.0, while Mark Ridler contributed
 to the web service wrapper infrastructure and console GUI.  George Konstantinidis worked on the revision of the data management architecture
 and planner, while Stefano Germano worked on the testing, refactoring, and packaging of the software.
 
-The management of the release of PDQ 1.0, which included setting up continuous integration infrastructure, testing, debugging, and re-factoring, 
+The management of the release of PDQ 2.0, which included setting up continuous integration infrastructure, testing, debugging, and re-factoring, 
 was done by Fergus Cooper with assistance from Stefano Germano.
 
 
