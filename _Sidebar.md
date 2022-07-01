@@ -11,7 +11,7 @@
     - [Datasource and access metadata](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files)
     - [Output](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
   - [GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/GUI)
-    - [Console](https://github.com/ProofDrivenQuerying/pdq/wiki/consolegui)
+    - [Console](https://github.com/ProofDrivenQuerying/pdq/wiki/Console-GUI)
     - [Web](https://github.com/ProofDrivenQuerying/pdq/wiki/Web-GUI)
 
 
