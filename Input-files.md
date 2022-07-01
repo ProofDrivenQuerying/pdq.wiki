@@ -1,14 +1,6 @@
-PDQ's executables are run with three types of files: 
-  - [parameter files](#parameter-files), which comes as _Java properties_ (`key=value`) files, for controlling the program's behaviour.
-  - [user-level input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files), which describe a scenario that a user would like to run -- e.g. finding a plan for a query, running a plan. These typically come in _XML_. There are different input files for describing **schemas**, **queries**, and **plans**.
-  - [data source/access metadata input files](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files) . The  access meta-data describe lower-level details of how to access source data. They are are needed by the runtime module in order to execute plans. Statistical information on sources used in costing plans is stored
-in a catalog file: this is used by the cost and planner modules. These files are configured once per source.
-
-
+PDQ's executables are run with [three types of files](https://github.com/ProofDrivenQuerying/pdq/wiki/Files).
 
 This portion of the guide explains the format of the **user-level input files**.
-
-
 
  A `schema` file is *always* required for each PDQ subproject, while other files such as `query` or `plan` 
  may also be required depending on the particular component. For example,  `planner` expects a query and a schema, outputting a plan, while `runtime` expects a plan and a schema, outputting data.
@@ -61,17 +53,9 @@ Note that these access method descriptions in the schema file are **abstract**, 
 how the lookup is implemented. For planning purposes, the abstract description is all that is needed.
 For runtime purposes, we will require an additional data source description file that describes the 'concrete implementation' of each access method.
 
-
 A **\<view\>**  element is structured identically with a \<relation\>. The only difference between a view element
 and a relation is that a view element will have associated **view definition dependencies** in
 the \<dependencies\> list.
-
-
-
-
-
-
-
 
 #### Dependencies
 Dependencies describe integrity constraints on the relations. 
@@ -285,7 +269,6 @@ Schema and catalog files provide metadata for datasources. These sources could b
 via web services or an SQL API. But data can also be described directly in PDQ's only input format.
 PDQ uses a straightforward CSV format for data: each line describes a row, and a row is described by listing
 the values of each attribute separated by commas.  
-
 
 ## Alternative syntax for schema and query information
 
