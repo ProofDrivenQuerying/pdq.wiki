@@ -26,6 +26,6 @@
 ### 📃 [Development guidelines](https://github.com/ProofDrivenQuerying/pdq/wiki/Development-guidelines)
 
   - [Coding](https://github.com/ProofDrivenQuerying/pdq/wiki/Coding-guidelines)
-  - [Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
+  - [Unit Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
   - [Source control (Git)](https://github.com/ProofDrivenQuerying/pdq/wiki/Git-Process)
   - [Web-App architecture/deployment](https://github.com/ProofDrivenQuerying/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)
