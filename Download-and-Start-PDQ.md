@@ -2,7 +2,6 @@ This guide explains step-by-step how to download and run **PDQ**.
 
 First of all, remember that **PDQ** is composed of [8 sub-projects that can be used independently](https://github.com/ProofDrivenQuerying/pdq/wiki/PDQ-sub-projects).
 
-
 ## Downloading
 
 **_Easy!_**
@@ -29,29 +28,25 @@ You can also download the following libraries if you wish to include PDQ functio
 
 ## Database set-up
 
-
-The only relevant installation after downloading the software is if you are using PDQ with a large enough dataset
-that you require external storage. Internally PDQ makes use of a database that stores the results of PDQ's reasoning process. By default 
-PDQ stores all data in-memory, and if you use PDQ only for planning it probably suffices to use the in-memory DBMS.
-Alternatively, PDQ can use the external DBMS postgres. When reasoning with
-large amounts of data you will probably want to use the external DBMS. 
+The only relevant installation after downloading the software is if you are using PDQ with a large enough dataset that you require external storage.
+Internally PDQ makes use of a database that stores the results of PDQ's reasoning process.
+By default  PDQ stores all data in-memory, and if you use PDQ only for planning it probably suffices to use the in-memory DBMS.
+Alternatively, PDQ can use the external DBMS postgres.
+When reasoning with large amounts of data you will probably want to use the external DBMS. 
 
 Note that whether or not the in-memory database is used or not is controlled by a parameter, `useInternalDatabaseManager` which defaults to true (i.e. use the in-memory by default).
-See
-https://github.com/ProofDrivenQuerying/pdq/wiki/Parameter-files 
+See https://github.com/ProofDrivenQuerying/pdq/wiki/Parameter-files 
 
 If you do want the external database, you will need to set up the database in Postgres.
-PDQ works with [all supported Postgres versions](https://www.postgresql.org/support/versioning/) (9.5, 9.6, 10, 11, 12), and we currently test PDQ against Postgres 9.5 and 12.  Postgres 11 or newer will be required if you are installing on Windows 10.
+PDQ works with [all supported Postgres versions](https://www.postgresql.org/support/versioning) (9.5, 9.6, 10, 11, 12), and we currently test PDQ against Postgres 9.5 and 12. 
+Postgres 11 or newer will be required if you are installing on Windows 10.
 You can use [these instructions](https://www.postgresql.org/download/) for getting Postgres for your system.
-
 
 It can be created following these instructions in a shell (Win32 console, Terminal (macOS), Linux console, ...):
  1. Set (the specific command depends on the OS used) the variable `PGDATA` to the path where to store the data (for instance `pdq`)
  1. Run `initdb -U postgres -A trust` to initialize the DB
  1. Run `pg_ctl -l logfile start` to start the a PostgreSQL server (if it is not already running)
  1. Run `createdb -U postgres pdq`
-
-
 
 ## Running
 
@@ -87,6 +82,9 @@ Where `<MODULE>` is one of:
 - `gui`
   + To run the GUI
 
+<details>
+  <summary>Show available options</summary>
+ 
 There are `<OPTIONS>` common to all the `<MODULE>`:
 
 | Option | Required | Description |
@@ -112,7 +110,6 @@ And other `<OPTIONS>` specific for each `<MODULE>`:
 
 The output cost will be sent to the console and to any other logging destinations that are enabled.
 
-
 #### Planner
 
 | Option | Required | Description |
@@ -120,6 +117,7 @@ The output cost will be sent to the console and to any other logging destination
 | `-s`<br />`--schema` | True  | Path to the input schema definition file. |
 | `-q`<br />`--query`  | True  | Path to the input query definition file. |
 | `-o`<br />`--output` | False | Path to the file name to store the output plan. |
+
 #### Runtime
 
 | Option | Required | Description |
@@ -147,20 +145,12 @@ The output cost will be sent to the console and to any other logging destination
 | `-i`<br />`--input`  | True  | Path to the regression test case directories. |
 | `-m`<br />`--mode`   | True  | Run the `planner`, the `runtime` or an end-to-end test. |
 
-Regression does not use a command line parameter for the output. Any generated outputs will use a specified name (e.g. generated-plan.xml),
-in the same directory where the inputs lie.
+Regression does not use a command line parameter for the output. Any generated outputs will use a specified name (e.g. generated-plan.xml), in the same directory where the inputs lie.
 
 The format of the input files mentioned above is described [here](https://github.com/ProofDrivenQuerying/pdq/wiki/Input-files), while the output file format is described [here](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
 
+</details>
 
-### Running via the GUI
+### Running via the GUIs
 
-The GUI can be run via the command line as described above.
-
-This is the initial screen of **PDQ**:
-
-![PDQ GUI](https://www.cs.ox.ac.uk/projects/pdq/Screenshot_PDQ.png)
-
-
-This gives access to the ability to plan and to run plans. Wee the video available in the **PDQ** webpage](https://www.cs.ox.ac.uk/projects/pdq#ui)
-for details.
+Check [the specific page about the GUIs](https://github.com/ProofDrivenQuerying/pdq/wiki/GUI).
