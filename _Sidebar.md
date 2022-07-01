@@ -8,7 +8,7 @@
   - [Files](https://github.com/ProofDrivenQuerying/pdq/wiki/Files)
     - [Parameter](https://github.com/ProofDrivenQuerying/pdq/wiki/Parameter-files)
     - [User-level Input](https://github.com/ProofDrivenQuerying/pdq/wiki/User-level-Input-files)
-    - [Datasource and access metadata](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files)
+    - [Datasource/access metadata](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files)
     - [Output](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
   - [GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/GUI)
     - [Console](https://github.com/ProofDrivenQuerying/pdq/wiki/Console-GUI)
