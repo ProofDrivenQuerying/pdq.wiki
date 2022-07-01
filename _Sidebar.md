@@ -8,6 +8,7 @@
   - [Datasource and access metadata files](https://github.com/ProofDrivenQuerying/pdq/wiki/Datasource-and-access-metadata-files)
   - [Output files](https://github.com/ProofDrivenQuerying/pdq/wiki/Output-files)
   - [Console GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/consolegui)
+  - [Web GUI info](https://github.com/ProofDrivenQuerying/pdq/wiki/webgui)
 ### 📃 [Development guidelines](https://github.com/ProofDrivenQuerying/pdq/wiki/Development-guidelines)
   - [Coding](https://github.com/ProofDrivenQuerying/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
