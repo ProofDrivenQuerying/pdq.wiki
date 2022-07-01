@@ -18,7 +18,7 @@
 ### 👩‍💻 [Developer Guides](https://github.com/ProofDrivenQuerying/pdq/wiki/Developer-Guides)
 
   - [Developer Quick Start Guide](https://github.com/ProofDrivenQuerying/pdq/wiki/Quick-Start-Guide-(for-developers))
-  - [Roles of Maven, Eclipse, and Git in PDQ](https://github.com/ProofDrivenQuerying/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
+  - [Maven, Eclipse, and Git in PDQ](https://github.com/ProofDrivenQuerying/pdq/wiki/Roles-of-Maven,-Eclipse-and-Git-in-PDQ)
   - [Running regression tests](https://github.com/ProofDrivenQuerying/pdq/wiki/Running-regression-tests)
   - [PDQ software dependencies](https://github.com/ProofDrivenQuerying/pdq/wiki/Dependencies)
 
@@ -28,5 +28,4 @@
   - [Coding](https://github.com/ProofDrivenQuerying/pdq/wiki/Coding-guidelines)
   - [Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
   - [Source control (Git)](https://github.com/ProofDrivenQuerying/pdq/wiki/Git-Process)
-  - [Creating and running the executable jar file](https://github.com/ProofDrivenQuerying/pdq/wiki/Creating-and-running-the-PDQ-jar-file)
-  - [PDQ WebApp architecture and deployment](https://github.com/ProofDrivenQuerying/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)
+  - [Web-App architecture/deployment](https://github.com/ProofDrivenQuerying/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)
