@@ -29,3 +29,9 @@
   - [Unit Testing](https://github.com/ProofDrivenQuerying/pdq/wiki/Testing-guidelines)
   - [Source control (Git)](https://github.com/ProofDrivenQuerying/pdq/wiki/Git-Process)
   - [Web-App architecture/deployment](https://github.com/ProofDrivenQuerying/pdq/wiki/Architecture-and-deployment-of-the-PDQ-webapp)
+
+
+### 🧪 [Experiments](https://github.com/ProofDrivenQuerying/pdq/wiki/Experiments)
+
+  - [Regression tests](https://github.com/ProofDrivenQuerying/pdq/wiki/Regression-tests)
+  - [ChaseBench benchmarks](https://github.com/ProofDrivenQuerying/pdq/wiki/ChaseBench-benchmarks)
