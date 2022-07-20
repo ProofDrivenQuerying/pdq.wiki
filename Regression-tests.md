@@ -9,6 +9,19 @@ The main aim of these tests is to verify the correctness of our software.
 - [GitHub Runners](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#runners)
 - [Our regression machinery](https://github.com/ProofDrivenQuerying/pdq/tree/master/regression)
 
+### 🗃 Data
+
+#### Planner
+
+[18 examples available in our repository]( https://github.com/ProofDrivenQuerying/pdq/tree/master/regression/test/planner/dag/MandatoryPass).  
+All the detailed information about them are available in our repository (in particular in the `INFO.txt` files available in the folders of each example).  
+Here are some key point:
+
+- They have different schemas, although some of them share the same schema
+- Only some of them contain data, so most of them cannot be run (they are designed only for planning)
+- The parameters used for each of them are available in the properties files of their respective folders
+- The expected plans are available in their respective folder but the have an average of `24±14` operators
+
 ### 📊 Results
 
 These tests are automatically run nightly, and their results can be found [here](https://github.com/ProofDrivenQuerying/pdq/actions/workflows/regression-tests.yml).
