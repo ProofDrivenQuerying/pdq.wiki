@@ -9,6 +9,10 @@ The main aim of these tests is to verify the correctness of our software.
 - [GitHub Runners](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#runners)
 - [Our regression machinery](https://github.com/ProofDrivenQuerying/pdq/tree/master/regression)
 
+For each test we list the cost -- according to the cost function used as the default.
+We also list the set of accesses used.
+The tests mostly use an "approximate check" to see if the cost of the plan matches the cost of the previously found one.
+
 ### 🗃 Data
 
 #### Planner
