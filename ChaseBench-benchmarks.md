@@ -1,6 +1,7 @@
 ### 💠 Aim
 
-The main aim of these benchmarks is to verify that the new version (v2.0) performs better (i.e., passes more tests) than the previous one on [ChaseBench](https://github.com/dbunibas/chasebench).
+The main aim of these benchmarks is to analyze the performance of the new version of PDQ (v2.0).  We see in particular
+that it performs better (i.e., passes more tests) than the previous one on [ChaseBench](https://github.com/dbunibas/chasebench).
 
 ### ⚙ Setup
 
@@ -12,7 +13,8 @@ A preliminary run of the ChaseBench benchmarks involved:
 - A time limit of 300 minutes
 - A memory limit of 30 GB
 
-> Please note that the setup is different from the one used in ChaseBench, so the specific values cannot be compared directly.
+> Please note that the configuration above is different from the one used in ChaseBench, since the machine used there is no longer available.
+So the specific values cannot be compared directly.
 
 ### 📊 Results
 
@@ -48,7 +50,7 @@ Legend:
 | _Chase time_ |  `9 - 9 - 28`  | `105 - 717 - 310` | `756 - ~ - 10920`  | `~ - ~ - ~` |
 | _Total time_ | `16 - 15 - 37` |  `156 - ~ - 424`  | `1269 - ~ - 17515` | `~ - ~ - ~` |
 
-> Please note that these are approximate values. We simply want to verify whether PDQ 2.0 can complete the tests or not.
+> Please note that these values are rounded off. They do suffice to determine when PDQ 2.0 can complete the tests or not.
 
 As can be seen, at least one technique is able to complete the chase in a reasonable amount of time (less than 13 minutes), except for _"Deep 300"_ and _"LUBM 1k"_, and it is able to complete all the queries as well for most of them.  
 It is worth noting that the previous version of PDQ, as reported in [the official ChaseBench results](https://dbunibas.github.io/chasebench/times.pdf), was only able to complete one single benchmark (_"Deep 100"_) within a time limit of 180 minutes.
