@@ -160,7 +160,6 @@ Here is a summary of the relevant part of one of the most recent logs at the tim
 Run export JARFILE=$(ls target/*-jar-with-dependencies.jar)
 Creating log file: /home/runner/work/pdq/pdq/regression/TestResults/regression/2022-07-14T03:47:29.765.txt
 Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_001' using java: 14.0.2
-WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
 Executing plan 1414013111
 plan 1414013111 finished.
 PASS
@@ -224,11 +223,11 @@ PASS
 	Found 20 results as expected
 Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/simple/rest_002' using java: 14.0.2
 Executing plan 9832[19](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:20)454
-JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/CountryFree }
+Calling web service JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/CountryFree }
 Received 2 amount of records.
-JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput?n_nationkey=1 }
+Calling web service JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput?n_nationkey=1 }
 Received 1 amount of records.
-JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput?n_nationkey=2 }
+Calling web service JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput?n_nationkey=2 }
 Received 1 amount of records.
 plan 983[21](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:22)9[45](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:46)4 finished.
 PASS
