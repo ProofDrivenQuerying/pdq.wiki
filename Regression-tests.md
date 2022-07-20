@@ -22,9 +22,16 @@ Here are some key point:
 - The parameters used for each of them are available in the properties files of their respective folders
 - The expected plans are available in their respective folder but the have an average of `24±14` operators
 
+#### Runtime
+
+[2 examples available in our repository]( https://github.com/ProofDrivenQuerying/pdq/tree/master/regression/test/runtime/simple).  
+All the detailed information about them are available in our repository (in particular in the `INFO.txt` files available in the folders of each example).  
+
 ### 📊 Results
 
 These tests are automatically run nightly, and their results can be found [here](https://github.com/ProofDrivenQuerying/pdq/actions/workflows/regression-tests.yml).
+
+#### Planner
 
 Here is a summary of the relevant part of one of the most recent logs at the time of writing (#421):
 
@@ -140,3 +147,94 @@ Using ApproximateCostAcceptanceCheck: PASS
 </details>
 
 As can be seen, they all run in a few seconds.
+
+
+#### Runtime
+
+Here is a summary of the relevant part of one of the most recent logs at the time of writing (#421):
+
+<details>
+  <summary>Show the log</summary>
+
+```log
+Run export JARFILE=$(ls target/*-jar-with-dependencies.jar)
+Creating log file: /home/runner/work/pdq/pdq/regression/TestResults/regression/2022-07-14T03:47:29.765.txt
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_001' using java: 14.0.2
+WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+Executing plan 1414013111
+plan 1414013111 finished.
+PASS
+	Found 200000 results as expected
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_002' using java: 14.0.2
+Executing plan 259319861
+plan 259319861 finished.
+PASS
+	Found 800000 results as expected
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_003' using java: 14.0.2
+Executing plan 1622135821
+java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.stream.SpinedBuffer.<init>(SpinedBuffer.java:[10](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:11)7)
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.initPartialTraversalState(StreamSpliterators.java:291)
+	at java.base/java.util.stream.StreamSpliterators$AbstractWrappingSpliterator.doAdvance(StreamSpliterators.java:158)
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.tryAdvance(StreamSpliterators.java:300)
+	at uk.ac.ox.cs.pdq.runtime.exec.spliterator.SymmetricMemoryHashJoin$SymmetricMemoryHashJoinSpliterator.tryAdvance(SymmetricMemoryHashJoin.java:158)
+	at uk.ac.ox.cs.pdq.runtime.exec.spliterator.SymmetricMemoryHashJoin$SymmetricMemoryHashJoinSpliterator.tryAdvance(SymmetricMemoryHashJoin.java:[12](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:13)0)
+	at java.base/java.util.Spliterator.forEachRemaining(Spliterator.java:326)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:9[13](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:14))
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
+	at uk.ac.ox.cs.pdq.runtime.exec.spliterator.ExecutablePlan.execute(ExecutablePlan.java:51)
+	at uk.ac.ox.cs.pdq.runtime.Runtime.evaluatePlan(Runtime.java:209)
+	at uk.ac.ox.cs.pdq.regression.PdqRegression.doRuntime(PdqRegression.java:233)
+	at uk.ac.ox.cs.pdq.regression.PdqRegression.runRegression(PdqRegression.java:174)
+	at uk.ac.ox.cs.pdq.regression.PdqRegression.<init>(PdqRegression.java:457)
+	at uk.ac.ox.cs.pdq.regression.PdqRegression.main(PdqRegression.java:406)
+java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.stream.SpinedBuffer.<init>(SpinedBuffer.java:107)
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.initPartialTraversalState(StreamSpliterators.java:291)
+	at java.base/java.util.stream.StreamSpliterators$AbstractWrappingSpliterator.doAdvance(StreamSpliterators.java:158)
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_015' using java: [14](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:15).0.2
+Executing plan 74442126
+plan 74442126 finished.
+PASS
+	No result sets found
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_0[16](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:17)' using java: 14.0.2
+Executing plan 658885585
+plan 658885585 finished.
+PASS
+	Found 3 results as expected
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/MemoryExamples/case_001' using java: 14.0.2
+Executing plan 1699493335
+plan 1699493335 finished.
+PASS
+	Found 200000 results as expected
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/MemoryExamples/case_005' using java: 14.0.2
+Executing plan 775763299
+plan 775763299 finished.
+PASS
+	No result sets found
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/simple/rest_001' using java: 14.0.2
+Executing plan 485741465
+JerseyWebTarget { https://www.ebi.ac.uk/chembl/api/data/activity.json }
+Received 20 amount of records.
+plan 485741465 finished.
+PASS
+	Found 20 results as expected
+Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/simple/rest_002' using java: 14.0.2
+Executing plan 9832[19](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:20)454
+JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/CountryFree }
+Received 2 amount of records.
+JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput?n_nationkey=1 }
+Received 1 amount of records.
+JerseyWebTarget { http://pdq-webapp.cs.ox.ac.uk:8080/webapp/servlets/servlet/NationInput?n_nationkey=2 }
+Received 1 amount of records.
+plan 983[21](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:22)9[45](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:46)4 finished.
+PASS
+	Found 2 results as expected
+```
+
+</details>
+
+As can be seen, besides some limits of the GitHub Action VM, PDQ is able to retrieve the expected results.
