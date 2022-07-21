@@ -38,7 +38,7 @@ These tests are automatically run nightly, and their results can be found [here]
 #### Planner
 
 Here is a summary of the relevant part of one of the most recent logs at the time of writing (#421).
-See ### ⚙ Setup for an explanation of the output.
+See [Set Up](https://github.com/ProofDrivenQuerying/pdq/wiki/Regression-tests#-setup) for an explanation of the output.
 
 <details>
   <summary>Show the log</summary>
