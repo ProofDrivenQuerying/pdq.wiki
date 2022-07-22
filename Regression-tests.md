@@ -24,7 +24,7 @@ Here are some key point:
 - They have different schemas, although some of them share the same schema
 - Only some of them contain data, so most of them cannot be run (they are designed only for planning)
 - The parameters used for each of them are available in the properties files of their respective folders
-- The expected plans are available in their respective folder but they have an average of `24±14` operators
+- The "expected plans" represent the results of prior runs. When available, they can be found in their respective folder. They have an average of 24 operators with a deviation of ±14.
 
 #### Runtime
 
