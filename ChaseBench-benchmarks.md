@@ -23,35 +23,35 @@ So the specific values cannot be compared directly.
 
 Legend:
 
-- All values are expressed in seconds and are shown in the format: `EXTERNAL - INTERNAL - LOGICAL`.
+- All values are expressed in seconds and are shown in the format: `EXTERNAL - INTERNAL`.
 - If a value is missing (due to a failure, a timeout, or a memout), the symbol `~` is shown.
 - _Chase time_: reasoning until termination time.
 - _Total time_: chase time + query answering time.
 
 |     **Deep** |     _100_      |     _200_     |    _300_    |
 | -----------: | :------------: | :-----------: | :---------: |
-| _Chase time_ | `9 - 46 - 56`  | `~ - 643 - ~` | `~ - ~ - ~` |
-| _Total time_ | `16 - 48 - 63` |  `~ - ~ - ~`  | `~ - ~ - ~` |
+| _Chase time_ | `9 - 46`  | `~ - 643` | `~ - ~` |
+| _Total time_ | `16 - 48` |  `~ - ~`  | `~ - ~` |
 
 |  **Doctors** |     _10k_      |     _100k_      |     _500k_     |      _1m_       |
 | -----------: | :------------: | :-------------: | :------------: | :-------------: |
-| _Chase time_ |  `1 - 1 - 2`   | `11 - 180 - 16` | `61 - ~ - 128` | `121 - ~ - 376` |
-| _Total time_ | `28 - 13 - 32` |   `~ - ~ - ~`   |  `~ - ~ - ~`   |   `~ - ~ - ~`   |
+| _Chase time_ |  `1 - 1`   | `11 - 180` | `61 - ~` | `121 - ~` |
+| _Total time_ | `28 - 13` |   `~ - ~`   |  `~ - ~`   |   `~ - ~`   |
 
 | **DoctorsFD** |    _10k_    |     _100k_     |      _500k_      |       _1m_        |
 | ------------: | :---------: | :------------: | :--------------: | :---------------: |
-|  _Chase time_ | `1 - 1 - 1` |  `6 - 5 - 9`   |  `27 - 92 - 72`  | `52 - 341 - 193`  |
-|  _Total time_ | `3 - 2 - 3` | `14 - 15 - 23` | `55 - 138 - 137` | `106 - 460 - 338` |
+|  _Chase time_ | `1 - 1` |  `6 - 5`   |  `27 - 92`  | `52 - 341`  |
+|  _Total time_ | `3 - 2` | `14 - 15` | `55 - 138` | `106 - 460` |
 
 |   **iBench** |   _Ontology256_   |     _STB128_     |
 | -----------: | :---------------: | :--------------: |
-| _Chase time_ | `235 - 431 - 963` | `101 - 55 - 256` |
-| _Total time_ | `399 - ~ - 1231`  | `190 - ~ - 379`  |
+| _Chase time_ | `235 - 431` | `101 - 55` |
+| _Total time_ | `399 - ~`  | `190 - ~`  |
 
 |     **LUBM** |      _1_       |       _10_        |       _100_        |    _1k_     |
 | -----------: | :------------: | :---------------: | :----------------: | :---------: |
-| _Chase time_ |  `9 - 9 - 28`  | `105 - 717 - 310` | `756 - ~ - 10920`  | `~ - ~ - ~` |
-| _Total time_ | `16 - 15 - 37` |  `156 - ~ - 424`  | `1269 - ~ - 17515` | `~ - ~ - ~` |
+| _Chase time_ |  `9 - 9`  | `105 - 717` | `756 - ~`  | `~ - ~` |
+| _Total time_ | `16 - 15` |  `156 - ~`  | `1269 - ~` | `~ - ~` |
 
 > Please note that these values are rounded off. They do suffice to determine when PDQ 2.0 can complete the tests or not.
 
