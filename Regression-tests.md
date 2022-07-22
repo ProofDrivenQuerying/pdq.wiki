@@ -159,7 +159,7 @@ As can be seen, they all run in a few seconds.
 Here is a summary of the relevant part of one of the most recent logs at the time of writing (#421):
 
 <details>
-  <summary>Show the log</summary>
+  <summary>Show the log, with minor edits for readability</summary>
 
 ```log
 Run export JARFILE=$(ls target/*-jar-with-dependencies.jar)
