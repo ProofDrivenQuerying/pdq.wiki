@@ -202,4 +202,4 @@ PASS
 
 </details>
 
-As can be seen, besides some limits of the GitHub Action VM, PDQ is able to retrieve the expected results.
+As can be seen, PDQ is able to retrieve the expected results.
