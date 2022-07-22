@@ -7,7 +7,10 @@ that it performs better (i.e., passes more tests) than the previous one on [Chas
 
 A preliminary run of the ChaseBench benchmarks involved:
 
-- A Linux machine with 32 cores and 252 GB of RAM running Fedora 5.10.8-200.fc33.x86_64
+- Linux machine
+  - 32 cores
+  - 252 GB of RAM
+  - Fedora 5.10.8-200.fc33.x86_64
 - PostgreSQL 14.3
 - [Our ChaseBench machinery](https://github.com/ProofDrivenQuerying/pdq/tree/master/regression/main/src/uk/ac/ox/cs/pdq/regression/junit/chasebench)
 - A time limit of 300 minutes
