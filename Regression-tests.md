@@ -6,6 +6,9 @@ The main aim of these tests is to verify the correctness of our software.
 ### ⚙ Setup
 
 - [GitHub Actions](https://github.com/ProofDrivenQuerying/pdq/blob/master/.github/workflows/regression-tests.yml)
+  - Ubuntu 20.04.4 LTS
+  - Java 11/14
+  - PostgreSQL 9.5/12
 - [GitHub Runners](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#runners)
 - [Our regression machinery](https://github.com/ProofDrivenQuerying/pdq/tree/master/regression)
 
