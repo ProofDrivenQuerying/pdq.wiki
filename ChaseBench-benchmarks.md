@@ -9,7 +9,7 @@ A preliminary run of the ChaseBench benchmarks involved:
 
 - A Linux machine with 32 cores and 252 GB of RAM running Fedora 5.10.8-200.fc33.x86_64
 - PostgreSQL 14.3
-- Our ChaseBench machinery [[ADD THE PERMALINK TO THE `regression/ChaseBench` folder after we merge the 'regression-chasebench' branch]]
+- [Our ChaseBench machinery](https://github.com/ProofDrivenQuerying/pdq/tree/master/regression/main/src/uk/ac/ox/cs/pdq/regression/junit/chasebench)
 - A time limit of 300 minutes
 - A memory limit of 30 GB
 
