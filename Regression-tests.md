@@ -12,10 +12,6 @@ The main aim of these tests is to verify the correctness of our software.
 - [GitHub Runners](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#runners)
 - [Our regression machinery](https://github.com/ProofDrivenQuerying/pdq/tree/master/regression)
 
-For each test we list the cost -- according to the cost function used as the default.
-We also list the set of accesses used.
-The tests mostly use an "approximate check" to see if the cost of the plan matches the cost of the previously found one.
-
 ### 🗃 Data
 
 #### Planner
@@ -41,7 +37,10 @@ These tests are automatically run nightly, and their results can be found [here]
 #### Planner
 
 Here is a summary of the relevant part of one of the most recent logs at the time of writing (#421).
-See [Set Up](https://github.com/ProofDrivenQuerying/pdq/wiki/Regression-tests#-setup) for an explanation of the output.
+
+For each test we list the cost -- according to the cost function used as the default.
+We also list the set of accesses used.
+The tests mostly use an "approximate check" to see if the cost of the plan matches the cost of the previously found one.
 
 <details>
   <summary>Show the log</summary>
