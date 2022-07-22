@@ -165,48 +165,6 @@ Here is a summary of the relevant part of one of the most recent logs at the tim
   <summary>Show the log, with minor edits for readability</summary>
 
 ```log
-Run export JARFILE=$(ls target/*-jar-with-dependencies.jar)
-Creating log file: /home/runner/work/pdq/pdq/regression/TestResults/regression/2022-07-14T03:47:29.765.txt
-Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_001' using java: 14.0.2
-Executing plan 1414013111
-plan 1414013111 finished.
-PASS
-	Found 200000 results as expected
-Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_002' using java: 14.0.2
-Executing plan 259319861
-plan 259319861 finished.
-PASS
-	Found 800000 results as expected
-Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_003' using java: 14.0.2
-Executing plan 1622135821
-java.lang.OutOfMemoryError: Java heap space
-	at java.base/java.util.stream.SpinedBuffer.<init>(SpinedBuffer.java:[10](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:11)7)
-	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.initPartialTraversalState(StreamSpliterators.java:291)
-	at java.base/java.util.stream.StreamSpliterators$AbstractWrappingSpliterator.doAdvance(StreamSpliterators.java:158)
-	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.tryAdvance(StreamSpliterators.java:300)
-	at uk.ac.ox.cs.pdq.runtime.exec.spliterator.SymmetricMemoryHashJoin$SymmetricMemoryHashJoinSpliterator.tryAdvance(SymmetricMemoryHashJoin.java:158)
-	at uk.ac.ox.cs.pdq.runtime.exec.spliterator.SymmetricMemoryHashJoin$SymmetricMemoryHashJoinSpliterator.tryAdvance(SymmetricMemoryHashJoin.java:[12](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:13)0)
-	at java.base/java.util.Spliterator.forEachRemaining(Spliterator.java:326)
-	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:484)
-	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
-	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:9[13](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:14))
-	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
-	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:578)
-	at uk.ac.ox.cs.pdq.runtime.exec.spliterator.ExecutablePlan.execute(ExecutablePlan.java:51)
-	at uk.ac.ox.cs.pdq.runtime.Runtime.evaluatePlan(Runtime.java:209)
-	at uk.ac.ox.cs.pdq.regression.PdqRegression.doRuntime(PdqRegression.java:233)
-	at uk.ac.ox.cs.pdq.regression.PdqRegression.runRegression(PdqRegression.java:174)
-	at uk.ac.ox.cs.pdq.regression.PdqRegression.<init>(PdqRegression.java:457)
-	at uk.ac.ox.cs.pdq.regression.PdqRegression.main(PdqRegression.java:406)
-java.lang.OutOfMemoryError: Java heap space
-	at java.base/java.util.stream.SpinedBuffer.<init>(SpinedBuffer.java:107)
-	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.initPartialTraversalState(StreamSpliterators.java:291)
-	at java.base/java.util.stream.StreamSpliterators$AbstractWrappingSpliterator.doAdvance(StreamSpliterators.java:158)
-Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_015' using java: [14](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:15).0.2
-Executing plan 74442126
-plan 74442126 finished.
-PASS
-	No result sets found
 Starting case '/home/runner/work/pdq/pdq/regression/test/runtime/DatabaseExamples/case_0[16](https://github.com/ProofDrivenQuerying/pdq/runs/7333215551?check_suite_focus=true#step:11:17)' using java: 14.0.2
 Executing plan 658885585
 plan 658885585 finished.
